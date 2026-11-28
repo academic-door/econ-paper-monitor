@@ -7,12 +7,12 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 83,
-    "missing_authors": 2,
+    "missing_abstract": 82,
+    "missing_authors": 1,
     "weak_date_evidence": 494
   },
-  "recent_candidates": 499,
-  "recent_candidates_before_limit": 499,
+  "recent_candidates": 500,
+  "recent_candidates_before_limit": 500,
   "recent_window_start": "2026-10-31",
   "records": [
     {
@@ -2299,6 +2299,29 @@
       "source_type": "journal",
       "title": "Can human capital save labor? Automation, education, and the global decline in the labor share",
       "url": "https://www.sciencedirect.com/science/article/pii/S0264999326004803?dgcid=api_sd_search-api-endpoint"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.euroecorev.2026.105535",
+      "first_seen": "2026-11-28T17:36:44+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.euroecorev.2026.105535",
+      "journal": "European Economic Review",
+      "official_date": "2026-11-28",
+      "priority": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "How does democracy cause growth?",
+      "url": "https://doi.org/10.1016/j.euroecorev.2026.105535"
     },
     {
       "date_confidence": "C",
@@ -11583,34 +11606,9 @@
       "source_type": "journal",
       "title": "Does digitalization reduce corporate bond financing costs? Evidence from China",
       "url": "https://doi.org/10.1080/00036846.2026.2757785"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1257/jel.64.3.1058",
-      "first_seen": "2026-09-20T12:04:24+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/jel.64.3.1058",
-      "journal": "Journal of Economic Literature",
-      "official_date": "2026-08-31",
-      "priority": [
-        1,
-        0,
-        0,
-        90
-      ],
-      "reasons": [
-        "missing_abstract",
-        "missing_authors",
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": null,
-      "title": "Book Reviews",
-      "url": "https://doi.org/10.1257/jel.64.3.1058"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 5620,
+  "total_candidates_before_limit": 5621,
   "truncated": true
 }
