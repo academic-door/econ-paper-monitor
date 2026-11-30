@@ -1,9 +1,9 @@
 {
   "categories": {
-    "needs_investigation": 3
+    "needs_investigation": 4
   },
-  "checked_at": "2026-11-30T23:34:48.054832+08:00",
-  "source_health_degraded_count": 3,
+  "checked_at": "2026-12-01T03:15:06.123421+08:00",
+  "source_health_degraded_count": 4,
   "source_status_failures": [
     {
       "category": "rate_limited",
@@ -16,13 +16,8 @@
       "source": "priority-toc:jare"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
-      "source": "publisher-detail"
-    },
-    {
       "category": "page_structure_change",
-      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 12 via official-generated; Australian Journal of Agricultural and Resource Economics: 64 via official-generated; Applied Economic Perspectives",
+      "sample_error": "feeds=87/120; European Review of Agricultural Economics: 2 via configured; Environmental and Resource Economics: 20 via configured; Canadian Journal of Agricultural Economics: 12 via official-generate",
       "source": "rss"
     },
     {
@@ -37,6 +32,21 @@
     }
   ],
   "sources": [
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "agricultural-economics",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "Agricultural Economics",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -85,7 +95,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 6
+    "degraded_source_failures": 5
   },
-  "total_degraded": 3
+  "total_degraded": 4
 }
