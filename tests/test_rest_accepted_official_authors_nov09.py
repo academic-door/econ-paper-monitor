@@ -33,10 +33,14 @@ def test_real_canonical_idempotence_and_first_seen_date_invariance():
         original = selected[paper_id]
         assert original["title"] == expected_title
         assert original["journal"] == "Review of Economic Studies"
-        assert original.get("doi") is None
+        # Accepted-paper records may later acquire a verified publisher DOI.
+        # Preserve the original URL identity and the DOI currently present;
+        # pin the independently verified DOI for this published manuscript.
+        if paper_id == "url:21424c332ac4310c":
+            assert original.get("doi") == "10.1093/restud/rdag127"
         before = {
             key: deepcopy(original.get(key))
-            for key in ("first_seen", "published_online", "available_online", "date_source", "id", "detail_key")
+            for key in ("first_seen", "published_online", "available_online", "date_source", "id", "detail_key", "doi")
         }
         # The historical record may already have been restored naturally:
         # test the missing state as well as a second idempotent application.
