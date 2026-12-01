@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 5
+    "needs_investigation": 9
   },
-  "checked_at": "2026-12-01T05:31:45.345336+08:00",
-  "source_health_degraded_count": 5,
+  "checked_at": "2026-12-01T20:20:18.187964+08:00",
+  "source_health_degraded_count": 9,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=5; Journal of Finance: 1; Journal of Financial Economics: 8; Review of Financial Studies: 4; Journal of Development Economics: 14; Economic Development and Cultural Change: 4;",
+      "sample_error": "partial_success failures=6; Journal of Finance: 1; Journal of Financial Economics: 8; Review of Financial Studies: error TimeoutError: The read operation timed out; Journal of Development Economics: e",
       "source": "crossref"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
+      "sample_error": "attempted=4; 2026-12-01 Journal of Public Economics: abstract-route-missing; 2026-12-01 Journal of Public Economics: abstract-route-missing; seen Journal of Public Economics: abstract-route-missing; s",
       "source": "publisher-detail"
     },
     {
@@ -57,6 +57,36 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "american-economic-journal-microeconomics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
+      "source": "American Economic Journal: Microeconomics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "aea-toc",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "international-economic-review",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "International Economic Review",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
@@ -64,6 +94,21 @@
       "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-development-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Development Economics",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -102,6 +147,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "review-of-financial-studies",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Review of Financial Studies",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "theoretical-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Theoretical Economics",
@@ -117,5 +177,5 @@
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 5
+  "total_degraded": 9
 }
