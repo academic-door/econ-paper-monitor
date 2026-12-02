@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-02T19:07:52+00:00",
+  "checked_at": "2026-12-02T20:22:02+00:00",
   "counts": {
-    "degraded": 4,
+    "degraded": 5,
     "healthy": 98,
     "stale": 0,
-    "supplemental-closed": 4,
+    "supplemental-closed": 3,
     "unavailable": 0
   },
   "coverage_counts": {
     "crossref_only": 0,
-    "official_or_specialized": 99,
-    "supplemental": 7,
+    "official_or_specialized": 100,
+    "supplemental": 6,
     "unavailable": 0
   },
   "coverage_debt": {
@@ -57,16 +57,6 @@
         ]
       },
       {
-        "journal": "Environmental and Resource Economics",
-        "journal_id": "environmental-and-resource-economics",
-        "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-        "publisher": "Springer-Verlag",
-        "usable_paths": [
-          "crossref",
-          "openalex-recall"
-        ]
-      },
-      {
         "journal": "Journal of Agricultural and Resource Economics",
         "journal_id": "journal-of-agricultural-and-resource-economics",
         "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
@@ -93,6 +83,15 @@
         "next_action": "add or verify an independent fallback path",
         "usable_paths": [
           "crossref",
+          "openalex-recall"
+        ]
+      },
+      {
+        "journal": "Journal of Economic Behavior and Organization",
+        "journal_id": "journal-of-economic-behavior-and-organization",
+        "next_action": "add or verify an independent fallback path",
+        "usable_paths": [
+          "rss",
           "openalex-recall"
         ]
       },
@@ -147,6 +146,31 @@
       ],
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
+      "journal": "Journal of Economic Behavior and Organization",
+      "journal_id": "journal-of-economic-behavior-and-organization",
+      "last_checked_at": "2026-12-03",
+      "level": "degraded",
+      "publisher": "Elsevier",
+      "registry_age_days": 0,
+      "rss_count": 34,
+      "rss_status": "official-generated",
+      "specialized_paths": [],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -972,14 +996,14 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 10,
-      "crossref_status": "ok",
-      "degradation_reason": null,
+      "crossref_count": 0,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
       "failed_paths": [],
       "journal": "Journal of Economic Behavior and Organization",
       "journal_id": "journal-of-economic-behavior-and-organization",
       "last_checked_at": "2026-12-03",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "Elsevier",
       "registry_age_days": 0,
       "rss_count": 34,
@@ -991,7 +1015,6 @@
       ],
       "usable_paths": [
         "rss",
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -1346,7 +1369,7 @@
       "level": "healthy",
       "publisher": "Wiley / American Finance Association",
       "registry_age_days": 0,
-      "rss_count": 46,
+      "rss_count": 31,
       "rss_status": "official-generated",
       "specialized_paths": [],
       "supplemental_closed_note": null,
@@ -2352,25 +2375,26 @@
     },
     {
       "checked_age_days": 0.0,
-      "coverage": "supplemental",
+      "coverage": "official_or_specialized",
       "crossref_count": 3,
       "crossref_status": "ok",
-      "degradation_reason": "single_path",
+      "degradation_reason": null,
       "failed_paths": [],
       "journal": "Environmental and Resource Economics",
       "journal_id": "environmental-and-resource-economics",
       "last_checked_at": "2026-12-03",
-      "level": "supplemental-closed",
+      "level": "healthy",
       "publisher": "Springer-Verlag",
       "registry_age_days": 0,
-      "rss_count": 0,
+      "rss_count": 20,
       "rss_status": "configured",
       "specialized_paths": [],
-      "supplemental_closed_note": "Springer search.rss 在 CI IP 返回挑战页（ParseError，2026-08-06 复测持续）；本地/住宅 IP 可抓取，Crossref 兜底",
+      "supplemental_closed_note": null,
       "supplemental_paths": [
         "openalex-recall"
       ],
       "usable_paths": [
+        "rss",
         "crossref",
         "openalex-recall"
       ]
@@ -2573,7 +2597,7 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "rate_limited",
+      "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
       "journal": "数量经济技术经济研究",
@@ -2593,6 +2617,7 @@
         "openalex-recall"
       ],
       "usable_paths": [
+        "crossref",
         "cn-journals",
         "cnki-rss",
         "openalex-recall"
@@ -2602,7 +2627,7 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "rate_limited",
+      "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
       "journal": "中国工业经济",
@@ -2622,6 +2647,7 @@
         "openalex-recall"
       ],
       "usable_paths": [
+        "crossref",
         "cn-journals",
         "cnki-rss",
         "openalex-recall"
@@ -3065,31 +3091,6 @@
       "rss_status": "none",
       "specialized_paths": [],
       "supplemental_closed_note": "UChicago 平台未提供 JAERE 的 etoc RSS（jc=jaere 404），Crossref + OpenAlex recall 兜底",
-      "supplemental_paths": [
-        "openalex-recall"
-      ],
-      "usable_paths": [
-        "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "checked_age_days": 0.0,
-      "coverage": "supplemental",
-      "crossref_count": 3,
-      "crossref_status": "ok",
-      "degradation_reason": "single_path",
-      "failed_paths": [],
-      "journal": "Environmental and Resource Economics",
-      "journal_id": "environmental-and-resource-economics",
-      "last_checked_at": "2026-12-03",
-      "level": "supplemental-closed",
-      "publisher": "Springer-Verlag",
-      "registry_age_days": 0,
-      "rss_count": 0,
-      "rss_status": "configured",
-      "specialized_paths": [],
-      "supplemental_closed_note": "Springer search.rss 在 CI IP 返回挑战页（ParseError，2026-08-06 复测持续）；本地/住宅 IP 可抓取，Crossref 兜底",
       "supplemental_paths": [
         "openalex-recall"
       ],
