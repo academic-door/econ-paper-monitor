@@ -11,6 +11,7 @@ from typing import Any
 from common import DATA_DIR, read_json, today_str, write_json
 from dedupe import is_source_navigation_noise
 from metadata_expectations import expected_missing_reason
+from sources import cie_official
 
 
 WEAK_DATE_CONFIDENCE = {"", "C", "D", "F", "unknown"}
@@ -57,9 +58,10 @@ def queue_item(record: dict[str, Any], anchor: date, recent_start: date) -> dict
     reference_date = official_date or first_seen
     recent = bool(reference_date and reference_date >= recent_start)
     missing_abstract = not str(record.get("abstract") or "").strip()
+    cie_preview = not missing_abstract and cie_official.needs_abstract(record)
     missing_authors = not record.get("authors")
     weak_date = str(record.get("date_confidence") or "unknown") in WEAK_DATE_CONFIDENCE
-    if is_source_navigation_noise(record) or not (missing_abstract or missing_authors or weak_date):
+    if is_source_navigation_noise(record) or not (missing_abstract or cie_preview or missing_authors or weak_date):
         return None
 
     expected_gaps: dict[str, str] = {}
@@ -71,6 +73,8 @@ def queue_item(record: dict[str, Any], anchor: date, recent_start: date) -> dict
             expected_gaps["abstract"] = expected
         else:
             reasons.append("missing_abstract")
+    if cie_preview:
+        reasons.append("preview_abstract")
     if missing_authors:
         expected = expected_missing_reason(record, "authors")
         if expected:
@@ -86,7 +90,7 @@ def queue_item(record: dict[str, Any], anchor: date, recent_start: date) -> dict
     if not reasons:
         return None
 
-    actionable_missing_abstract = "missing_abstract" in reasons
+    actionable_missing_abstract = "missing_abstract" in reasons or "preview_abstract" in reasons
     actionable_missing_authors = "missing_authors" in reasons
 
     # Lower values are processed first: fresh records and actionable missing

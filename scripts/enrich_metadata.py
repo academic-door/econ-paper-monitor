@@ -40,6 +40,7 @@ from sources.sciencedirect_jpub import verified_jpub_abstract
 from public_integrity import strong_identity_keys
 from status import load_status, now, record_source, save_status
 from sources.tandf_applied_economics import verified_applied_economics_abstract
+from sources import cie_official
 
 
 MONTHS = {
@@ -957,9 +958,10 @@ def enrich_priority(record: dict[str, Any]) -> tuple[int, int, int, int, float]:
 
 
 def abstract_enrich_priority(record: dict[str, Any]) -> tuple[int, int, float, int]:
-    missing_abstract = 0 if not str(record.get("abstract") or "").strip() else 1
+    cie_recovery = cie_official.needs_abstract(record)
+    missing_abstract = 0 if cie_recovery or not str(record.get("abstract") or "").strip() else 1
     record_url = str(record.get("url") or record.get("source_url") or "")
-    direct_recovery_rank = 0 if (
+    direct_recovery_rank = 0 if cie_recovery or (
         str(record.get("journal") or "") == "中国农村经济"
         and re.search(r"(?:[?&#])contentId=\d+", record_url)
     ) else 1
@@ -974,6 +976,8 @@ def abstract_enrich_priority(record: dict[str, Any]) -> tuple[int, int, float, i
     return (missing_abstract, direct_recovery_rank, detected_rank, core_rank)
 
 def enrich_record(record: dict[str, Any], timeout: int) -> tuple[bool, str]:
+    if cie_official.needs_abstract(record):
+        return cie_official.recover(record, timeout)
     urls = candidate_urls(record)
     if not urls:
         return False, "missing-url"
@@ -1221,6 +1225,8 @@ def merge_abstract_only_fields(record: dict[str, Any], metadata: dict[str, Any])
 def enrich_abstract_record(
     record: dict[str, Any], timeout: int, *, allow_date_metadata: bool = False
 ) -> tuple[bool, str]:
+    if cie_official.needs_abstract(record):
+        return cie_official.recover(record, timeout)
     if str(record.get("abstract") or "").strip() and record.get("authors"):
         return False, "abstract-present"
     changed = False
@@ -1288,6 +1294,8 @@ def enrich_abstract_record(
 
 def update_abstract_attempt_status(record: dict[str, Any], status: str) -> bool:
     """Expose an honest compact state while delayed metadata indexes catch up."""
+    if cie_official.in_scope(record) and cie_official.is_preview(record) and str(record.get("abstract") or "").strip():
+        return False  # An unsuccessful retry must not promote a preview.
     if str(record.get("abstract") or "").strip():
         changed = record.pop("abstract_status", None) is not None
         if record.get("abstract_status_code") != "available":
