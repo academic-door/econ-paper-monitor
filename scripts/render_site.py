@@ -13,6 +13,7 @@ from datetime import UTC, date, datetime, timedelta
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
+from urllib.parse import parse_qs, urlsplit
 
 from common import BEIJING_TZ, DATA_DIR, DOCS_DIR, html_escape, load_journals, normalize_doi, read_json, today_str, write_text
 from dedupe import record_match_keys
@@ -148,6 +149,25 @@ def normalize_attr(value: Any) -> str:
 
 def record_url(record: dict[str, Any]) -> str:
     return record.get("url") or (f"https://doi.org/{record['doi']}" if record.get("doi") else "#")
+
+
+def doi_target(record: dict[str, Any]) -> str:
+    """Use an exact AEA publisher article URL; forthcoming DOIs may not resolve yet."""
+    doi = str(record.get("doi") or "").strip()
+    if not doi:
+        return ""
+    url = str(record.get("url") or "")
+    if doi.casefold().startswith("10.1257/"):
+        try:
+            parsed = urlsplit(url)
+            ids = parse_qs(parsed.query).get("id", [])
+            if (parsed.scheme == "https" and parsed.netloc.casefold() in {"www.aeaweb.org", "aeaweb.org"}
+                    and parsed.path == "/articles" and len(ids) == 1
+                    and ids[0].casefold() == doi.casefold()):
+                return url
+        except ValueError:
+            pass
+    return f"https://doi.org/{doi}"
 
 
 def authors(record: dict[str, Any], limit: int = 5) -> str:
@@ -1475,7 +1495,7 @@ LAZY_LIST_SCRIPT = r"""
     const card = item.card || {};
     const topics = (card.tp || []).map((label) => '<span class="pill">' + escHtml(label) + '</span>').join('');
     const link = card.d
-      ? '<a class="doi" href="https://doi.org/' + escHtml(card.d) + '">' + escHtml(card.d) + '</a>'
+      ? '<a class="doi" href="' + escHtml(card.dh || ("https://doi.org/" + card.d)) + '">' + escHtml(card.d) + '</a>'
       : (card.u ? '<a class="doi" href="' + escHtml(card.u) + '">文章链接</a>' : '');
     const missingDoi = card.d ? '' : '<span class="doi">暂无 DOI</span>';
     const typeTag = card.st ? '<span class="pill">' + escHtml(card.st) + '</span>' : '';
@@ -1713,7 +1733,7 @@ def paper_events(records: list[dict[str, Any]], limit: int | None = None, *, sco
     for record in selected:
         online_today = today_str() in {str(record.get("available_online") or ""), str(record.get("published_online") or "")}
         if record.get("doi"):
-            link_or_doi = f'<a class="doi" href="https://doi.org/{html_escape(record.get("doi"))}">{html_escape(record.get("doi"))}</a>'
+            link_or_doi = f'<a class="doi" href="{html_escape(doi_target(record))}">{html_escape(record.get("doi"))}</a>'
         elif record.get("url"):
             link_or_doi = f'<a class="doi" href="{html_escape(record.get("url"))}">文章链接</a><span class="doi">暂无 DOI</span>'
         else:
@@ -2320,6 +2340,7 @@ def write_lazy_indexes(docs_dir: Path) -> None:
                 "s": secondary_title or "",
                 "a": author_text,
                 "d": record.get("doi") or "",
+                "dh": doi_target(record),
                 "u": record.get("url") or "",
                 "j": public_source_title(record),
                 "tp": [topic_label(topic) for topic in topics[:3] if topic != "china"],
@@ -2837,6 +2858,7 @@ def detail_item(record: dict[str, Any]) -> dict[str, Any]:
         "abstract_zh": record.get("abstract_zh") or "",
         "abstract_status": record.get("abstract_status") or "",
         "doi": record.get("doi") or "",
+        "doi_href": doi_target(record),
         "url": record.get("url") or "",
     }
 
@@ -2856,7 +2878,7 @@ def static_detail_body(item: dict[str, Any]) -> str:
 
     doi = str(item.get("doi") or "")
     doi_html = (
-        f'<a href="https://doi.org/{html_escape(doi)}" target="_blank" rel="noreferrer">DOI：{html_escape(doi)}</a>'
+        f'<a href="{html_escape(item.get("doi_href") or ("https://doi.org/" + doi))}" target="_blank" rel="noreferrer">DOI：{html_escape(doi)}</a>'
         if doi
         else '<span class="muted">暂无 DOI</span>'
     )
@@ -2964,6 +2986,7 @@ def write_detail_data(docs_dir: Path, records: list[dict[str, Any]]) -> None:
             "abstract_zh": record.get("abstract_zh") or "",
             "abstract_status": record.get("abstract_status") or "",
             "doi": record.get("doi") or "",
+            "doi_href": doi_target(record),
             "url": record.get("url") or "",
         }
         # paper.html routes by the first two characters of the 12-char hash
@@ -3031,7 +3054,7 @@ def paper_detail_body() -> str:
         ? `<p class="detail-title-secondary">${escapeHTML(item.title_secondary)}</p>` : '';
       document.title = `${primary} | Econ Papers Daily`;
       const topics = (item.topics || []).map((topic) => `<span class="pill">${escapeHTML(topic)}</span>`).join('');
-      const doi = item.doi ? `<a href="https://doi.org/${encodeURI(item.doi)}" target="_blank" rel="noreferrer">DOI：${escapeHTML(item.doi)}</a>` : '';
+      const doi = item.doi ? `<a href="${escapeHTML(item.doi_href || ("https://doi.org/" + encodeURI(item.doi)))}" target="_blank" rel="noreferrer">DOI：${escapeHTML(item.doi)}</a>` : '';
       const missingDoi = item.doi ? '' : '<span class="muted">暂无 DOI</span>';
       const original = item.url && item.url !== '#' ? `<a class="primary" href="${escapeHTML(item.url)}" target="_blank" rel="noreferrer">打开原文页面</a>` : '';
       const abstract = item.abstract ? `<section class="detail-abstract"><h2>摘要</h2><p>${escapeHTML(item.abstract)}</p></section>` : `<section class="detail-abstract"><h2>摘要</h2><p class="muted">${escapeHTML(abstractMessage(item.abstract_status))}</p></section>`;
