@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from common import (
+from sources import cie_official
     DATA_DIR,
     clean_abstract_text,
     normalize_doi,
@@ -410,7 +411,18 @@ def merge_record(primary: dict[str, Any], alias: dict[str, Any]) -> bool:
         if _value_score(alias.get(field)) > _value_score(primary.get(field)):
             primary[field] = copy.deepcopy(alias[field])
             changed = True
-    if _value_score(alias.get("abstract")) > _value_score(primary.get("abstract")):
+    # A verified CIE full abstract must survive a merge with its CNKI preview.
+    # Keep this metadata upgrade restricted to exact first-party article identity.
+    if (cie_official.needs_abstract(primary) and cie_official.in_scope(alias)
+            and cie_official.article_id(primary.get("url")) == cie_official.article_id(alias.get("url"))
+            and primary.get("title") == alias.get("title")
+            and alias.get("abstract_source") == cie_official.SOURCE
+            and alias.get("abstract_completeness") == "full"
+            and not cie_official.is_preview(alias)):
+        changed = cie_official.apply_verified_abstract(primary, str(alias.get("abstract") or "")) or changed
+    if (_value_score(alias.get("abstract")) > _value_score(primary.get("abstract"))
+            and not (cie_official.in_scope(primary) and primary.get("abstract_source") == cie_official.SOURCE
+                     and cie_official.is_preview(alias))):
         primary["abstract"] = alias.get("abstract")
         for field in ("abstract_source", "abstract_enrichment_status"):
             if alias.get(field):
