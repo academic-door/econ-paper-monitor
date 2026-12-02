@@ -9,12 +9,12 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 100,
+    "missing_abstract": 99,
     "missing_authors": 3,
-    "weak_date_evidence": 492
+    "weak_date_evidence": 493
   },
-  "recent_candidates": 463,
-  "recent_candidates_before_limit": 463,
+  "recent_candidates": 464,
+  "recent_candidates_before_limit": 464,
   "recent_window_start": "2026-11-04",
   "records": [
     {
@@ -1592,6 +1592,29 @@
       "source_type": "journal",
       "title": "Biojet fuel costs and financial performance: A review and quantitative synthesis",
       "url": "https://doi.org/10.1016/j.enpol.2026.115754"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.euroecorev.2026.105536",
+      "first_seen": "2026-12-02T21:31:40+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.euroecorev.2026.105536",
+      "journal": "European Economic Review",
+      "official_date": "2026-12-02",
+      "priority": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Monetary policy and earnings inequality: Evidence from high-frequency administrative data",
+      "url": "https://doi.org/10.1016/j.euroecorev.2026.105536"
     },
     {
       "date_confidence": "C",
@@ -11607,32 +11630,9 @@
       "source_type": null,
       "title": "Optimal inquiry",
       "url": "https://www.econometricsociety.org/publications/theoretical-economics/forthcoming-papers/0000/00/00/Optimal-inquiry/file/6926-46659-1-FC.pdf"
-    },
-    {
-      "date_confidence": "A",
-      "doi": "10.1007/s10887-026-09275-9",
-      "first_seen": "2026-10-22T19:58:57+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1007/s10887-026-09275-9",
-      "journal": "Journal of Economic Growth",
-      "official_date": "2026-10-22",
-      "priority": [
-        1,
-        0,
-        1,
-        42
-      ],
-      "reasons": [
-        "missing_abstract"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Does agricultural endowment slow down structural transformation?—An empirical examination",
-      "url": "https://doi.org/10.1007/s10887-026-09275-9"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 5695,
+  "total_candidates_before_limit": 5696,
   "truncated": true
 }
