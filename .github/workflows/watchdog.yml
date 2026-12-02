@@ -176,3 +176,37 @@ jobs:
       - name: Skip fresh monitor
         if: startsWith(steps.freshness.outputs.decision, 'skip:')
         run: echo "Recent core monitor exists; watchdog fallback skipped."
+      - name: Check missed AI enrichment slot
+        id: ai_recovery
+        if: startsWith(steps.freshness.outputs.decision, 'skip:') && steps.fast.outputs.stale == 'false' && steps.fast.outputs.active == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          AI_RUNS="$(mktemp)"
+          WRITER_RUNS="$(mktemp)"
+          echo 'decision=skip:history-unavailable' >> "$GITHUB_OUTPUT"
+          if ! gh run list --repo "${{ github.repository }}" --workflow ai-enrichment.yml --branch main --limit 30 --json createdAt,status,conclusion > "$AI_RUNS"; then
+            echo "::warning::AI recovery: history unavailable; no dispatch."
+            exit 0
+          fi
+          for workflow in update.yml fast-discovery.yml render-site.yml; do
+            for state in in_progress queued waiting pending requested; do
+              if ! gh run list --repo "${{ github.repository }}" --workflow "$workflow" --branch main --status "$state" --limit 20 --json status >> "$WRITER_RUNS"; then
+                echo "::warning::AI recovery: writer history unavailable; no dispatch."
+                exit 0
+              fi
+            done
+          done
+          COMBINED="$(mktemp)"
+          jq -s 'add // []' "$WRITER_RUNS" > "$COMBINED"
+          DECISION="$(python scripts/assess_ai_recovery.py --usage data/ai_cost_usage.json --writers "$COMBINED" < "$AI_RUNS")"
+          echo "AI enrichment recovery: $DECISION"
+          echo "decision=$DECISION" >> "$GITHUB_OUTPUT"
+      - name: Dispatch missed AI enrichment slot
+        if: steps.ai_recovery.outputs.decision == 'dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run ai-enrichment.yml \
+            --repo "${{ github.repository }}" --ref main -f trigger_source=watchdog
