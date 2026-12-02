@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 7
+    "needs_investigation": 4
   },
-  "checked_at": "2026-12-02T17:13:53.650366+08:00",
-  "source_health_degraded_count": 7,
+  "checked_at": "2026-12-02T18:27:27.994560+08:00",
+  "source_health_degraded_count": 4,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=7; Journal of Finance: 4; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 13; Economic Development and Cultural Change: er",
+      "sample_error": "partial_success failures=3; Journal of Finance: 4; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 13; Economic Development and Cultural Change: 5;",
       "source": "crossref"
     },
     {
@@ -42,21 +42,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "economic-development-and-cultural-change",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Economic Development and Cultural Change",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
@@ -72,41 +57,11 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-economic-history",
+      "journal_id": "journal-of-economic-behavior-and-organization",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Economic History",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-environmental-economics-and-management",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Environmental Economics and Management",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-international-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of International Economics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "source": "Journal of Economic Behavior and Organization",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -147,5 +102,5 @@
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 7
+  "total_degraded": 4
 }
