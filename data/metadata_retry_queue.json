@@ -1,7 +1,7 @@
 {
   "expected_metadata_gap_counts": {
     "abstract:book_review": 4,
-    "abstract:correction_notice": 2,
+    "abstract:correction_notice": 3,
     "abstract:issue_front_matter": 1,
     "authors:issue_front_matter": 1
   },
@@ -11,11 +11,11 @@
   "reason_counts": {
     "missing_abstract": 87,
     "missing_authors": 3,
-    "preview_abstract": 5,
-    "weak_date_evidence": 488
+    "preview_abstract": 4,
+    "weak_date_evidence": 489
   },
-  "recent_candidates": 473,
-  "recent_candidates_before_limit": 473,
+  "recent_candidates": 474,
+  "recent_candidates_before_limit": 474,
   "recent_window_start": "2026-11-03",
   "records": [
     {
@@ -1618,6 +1618,32 @@
       "source_type": "journal",
       "title": "Biojet fuel costs and financial performance: A review and quantitative synthesis",
       "url": "https://doi.org/10.1016/j.enpol.2026.115754"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.euroecorev.2026.105537",
+      "expected_metadata_gaps": {
+        "abstract": "correction_notice"
+      },
+      "first_seen": "2026-12-02T04:36:19+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.euroecorev.2026.105537",
+      "journal": "European Economic Review",
+      "official_date": "2026-12-02",
+      "priority": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Corrigendum to ’Unveiling inflation: Oil shocks, supply chain pressures, and expectations’ European Economic Review 181 (2026) 105192",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0014292126002813?dgcid=api_sd_search-api-endpoint"
     },
     {
       "date_confidence": "C",
@@ -11599,32 +11625,9 @@
       "source_type": "journal",
       "title": "新型产业政策何以提升企业生产率——来自产业链链长制的证据",
       "url": "http://ciejournal.ajcass.com/Magazine/Show?id=123769"
-    },
-    {
-      "date_confidence": "A",
-      "doi": null,
-      "first_seen": "2026-10-27T17:13:14+00:00",
-      "historical_backfill": false,
-      "identity": "url:http://ciejournal.ajcass.com/magazine/show?id=123770",
-      "journal": "中国工业经济",
-      "official_date": "2026-10-30",
-      "priority": [
-        1,
-        0,
-        1,
-        33
-      ],
-      "reasons": [
-        "preview_abstract"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "全球价值链数字化的贸易利益分配效应",
-      "url": "http://ciejournal.ajcass.com/Magazine/Show?id=123770"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 5698,
+  "total_candidates_before_limit": 5699,
   "truncated": true
 }
