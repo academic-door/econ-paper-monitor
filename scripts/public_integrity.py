@@ -13,7 +13,6 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from common import (
-from sources import cie_official
     DATA_DIR,
     clean_abstract_text,
     normalize_doi,
@@ -23,6 +22,7 @@ from sources import cie_official
 )
 from artifact_paths import PATH_FIELDS, repo_relative_path, sanitize_record_paths
 from dedupe import is_source_navigation_noise
+from sources import cie_official
 
 
 LEDGER_PATHS = (
@@ -403,14 +403,6 @@ def merge_record(primary: dict[str, Any], alias: dict[str, Any]) -> bool:
                 primary[field] = earliest
                 changed = True
 
-    for field in ("doi", *RICH_TEXT_FIELDS):
-        if not primary.get(field) and alias.get(field):
-            primary[field] = copy.deepcopy(alias[field])
-            changed = True
-    for field in ("authors", "fields", "ai_tags"):
-        if _value_score(alias.get(field)) > _value_score(primary.get(field)):
-            primary[field] = copy.deepcopy(alias[field])
-            changed = True
     # A verified CIE full abstract must survive a merge with its CNKI preview.
     # Keep this metadata upgrade restricted to exact first-party article identity.
     if (cie_official.needs_abstract(primary) and cie_official.in_scope(alias)
@@ -420,6 +412,14 @@ def merge_record(primary: dict[str, Any], alias: dict[str, Any]) -> bool:
             and alias.get("abstract_completeness") == "full"
             and not cie_official.is_preview(alias)):
         changed = cie_official.apply_verified_abstract(primary, str(alias.get("abstract") or "")) or changed
+    for field in ("doi", *RICH_TEXT_FIELDS):
+        if not primary.get(field) and alias.get(field):
+            primary[field] = copy.deepcopy(alias[field])
+            changed = True
+    for field in ("authors", "fields", "ai_tags"):
+        if _value_score(alias.get(field)) > _value_score(primary.get(field)):
+            primary[field] = copy.deepcopy(alias[field])
+            changed = True
     if (_value_score(alias.get("abstract")) > _value_score(primary.get("abstract"))
             and not (cie_official.in_scope(primary) and primary.get("abstract_source") == cie_official.SOURCE
                      and cie_official.is_preview(alias))):
@@ -462,6 +462,10 @@ def merge_record(primary: dict[str, Any], alias: dict[str, Any]) -> bool:
         changed = True
 
     for field, value in alias.items():
+        if (field in {"abstract_truncated", "abstract_status"} and cie_official.in_scope(primary)
+                and primary.get("abstract_source") == cie_official.SOURCE
+                and primary.get("abstract_completeness") == "full"):
+            continue  # Do not reintroduce stale preview flags from an alias.
         if field.startswith("_") or field in primary or value in (None, "", []):
             continue
         primary[field] = copy.deepcopy(value)
