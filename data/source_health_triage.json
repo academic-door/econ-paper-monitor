@@ -1,16 +1,10 @@
 {
   "categories": {
-    "needs_investigation": 3,
-    "permanently_unavailable": 1
+    "needs_investigation": 3
   },
-  "checked_at": "2026-12-02T13:53:39.635411+08:00",
-  "source_health_degraded_count": 4,
+  "checked_at": "2026-12-02T15:06:05.254103+08:00",
+  "source_health_degraded_count": 3,
   "source_status_failures": [
-    {
-      "category": "needs_investigation",
-      "sample_error": "partial_success successful=5/6; 中国农村经济: 9; 世界经济: 7; 经济研究: 11; 管理世界: 0; 中国工业经济: 9; 数量经济技术经济研究: 9",
-      "source": "cn-journals"
-    },
     {
       "category": "rate_limited",
       "sample_error": "partial_success failures=3; Journal of Finance: 4; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 13; Economic Development and Cultural Change: 5;",
@@ -87,26 +81,11 @@
         "crossref",
         "openalex-recall"
       ]
-    },
-    {
-      "category": "permanently_unavailable",
-      "category_counts": {
-        "permanently_unavailable": 1
-      },
-      "journal_id": "journal-379b4022ce",
-      "sample_error": "CBPT/CNKI returned captcha or validation page; needs authenticated or alternate source",
-      "source": "管理世界",
-      "status_category": "needs_investigation",
-      "status_source": "cn-journals",
-      "usable_paths": [
-        "cnki-rss",
-        "openalex-recall"
-      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 7
+    "degraded_source_failures": 6
   },
-  "total_degraded": 4
+  "total_degraded": 3
 }
