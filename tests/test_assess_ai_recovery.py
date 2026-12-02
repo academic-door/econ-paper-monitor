@@ -21,7 +21,13 @@ def test_only_recover_missing_slot_after_grace():
     assert recovery_decision([], [], now(5, 15), OLD) == "dispatch"
     assert recovery_decision([], [], now(6, 0), OLD) == "skip:peak"
     assert recovery_decision([], [], now(10, 50), OLD) == "dispatch"
-    assert recovery_decision([], [], now(13), OLD) == "skip:outside-recovery-window"
+    # Dec 2 production: FULL/Fast occupied the first two hours of the slot.
+    assert recovery_decision([], [], now(12, 6), OLD) == "dispatch"
+    assert recovery_decision([], [], now(13), OLD) == "dispatch"
+    assert recovery_decision([], [], now(15, 44), OLD) == "dispatch"
+    assert recovery_decision([], [], now(15, 45), OLD) == "skip:outside-recovery-window"
+    assert recovery_decision([], [], now(16, 6), OLD) == "skip:outside-recovery-window"
+    assert recovery_decision([], [], now(0, 15), OLD) == "dispatch"
     assert recovery_decision([], [], now(1, 30), OLD) == "skip:peak"
     assert slot_start(now(0, 15)) == datetime(2026, 12, 1, 22, 5, tzinfo=UTC)
 
@@ -40,3 +46,9 @@ def test_duplicate_automatic_paid_admission():
     assert recovery_decision([], [], now(5), usage) == "skip:durable-paid-slot"
     assert not paid_slot_used(usage, now(10, 50))
     assert not paid_slot_used(OLD, now(5))
+    prior = {"createdAt": "2026-12-02T05:20:12Z", "status": "completed", "conclusion": "success"}
+    assert recovery_decision([prior], [], now(13), usage) == "dispatch"
+    assert recovery_decision([prior], [{"status": "in_progress"}], now(13), usage) == "skip:active-writer"
+    later = {"createdAt": "2026-12-02T12:20:00Z", "status": "completed", "conclusion": "success"}
+    assert recovery_decision([prior, later], [], now(13), usage) == "skip:slot-already-attempted"
+    assert recovery_decision([], [], now(13), {"updated_at": "2026-12-02T12:30:00Z"}) == "skip:durable-paid-slot"
