@@ -13,7 +13,10 @@ from ai_cost_control import deepseek_pricing_window
 
 SLOTS_UTC = (4, 10, 16, 22)
 GRACE = timedelta(minutes=45)
-RECOVERY_WINDOW = timedelta(hours=2)
+SLOT_INTERVAL = timedelta(hours=6)
+# Keep the original four paid slots. Allow recovery after a busy FULL run,
+# with a final admission margin before the next scheduled slot.
+RECOVERY_WINDOW = SLOT_INTERVAL - timedelta(minutes=20)
 ACTIVE = {"pending", "requested", "queued", "waiting", "in_progress"}
 
 
