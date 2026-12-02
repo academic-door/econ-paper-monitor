@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from collections import Counter
 import html
 import re
 import socket
@@ -25,7 +26,7 @@ import urllib.request
 from pathlib import Path
 from urllib.parse import urljoin
 
-from common import DATA_DIR, load_journals, today_str, write_json
+from common import DATA_DIR, load_journals, read_json, today_str, write_json
 from sources.record import article_record
 from status import record_source
 
@@ -1351,6 +1352,45 @@ def fetch_target_with_fallback(
         )
 
 
+def journal_result(state: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "ok": bool(state["count"]),
+        "count": state["count"],
+        "publisher_ok": state["publisher_ok"],
+        "fallback_count": state["fallback_count"],
+        "outcomes": list(state["outcomes"]),
+    }
+
+
+def checkpoint_completed_journal(
+    output: Path,
+    prior_records: list[dict],
+    records: list[dict],
+    completed: set[str],
+    journal_id: str,
+    state: dict[str, Any],
+) -> None:
+    """Persist fully completed journal batches before a broad wall timeout.
+
+    Retain earlier same-day raw records for journals still in flight. Use
+    atomic write_json; only advance this journal's health after its records
+    have been safely written. No fresh status is fabricated for pending work.
+    """
+    completed.add(journal_id)
+    checkpoint = [r for r in prior_records if r.get("journal_id") not in completed]
+    checkpoint.extend(r for r in records if r.get("journal_id") in completed)
+    write_json(output, checkpoint)
+    row = journal_result(state)
+    record_source(
+        f"priority-toc:journal:{journal_id}",
+        ok=row["ok"],
+        count=row["count"],
+        message=", ".join(row["outcomes"]),
+        details={"journals": {journal_id: row}, "partial_failures": int(state["failed"])},
+    )
+    print(f"PRIORITY_TOC_CHECKPOINT journal={journal_id} count={row['count']} publisher_ok={row['publisher_ok']} outcomes={','.join(row['outcomes'])}", flush=True)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--journals", type=Path, default=DATA_DIR / "journals.yml")
@@ -1380,6 +1420,9 @@ def main() -> None:
     messages: list[str] = []
     failures = 0
     journal_status: dict[str, dict[str, object]] = {}
+    checkpoint_enabled = args.status_key == "priority-toc"
+    prior_records = read_json(output, []) if checkpoint_enabled else []
+    completed_journals: set[str] = set()
     jobs: dict[Any, tuple[str, dict, dict]] = {}
     with ThreadPoolExecutor(max_workers=max(1, min(args.workers, 8))) as executor:
         for journal_id, targets in TARGETS.items():
@@ -1400,6 +1443,7 @@ def main() -> None:
                 jobs[future] = (journal_id, journal, target)
 
         per_journal: dict[str, dict[str, Any]] = {}
+        remaining = Counter(job[0] for job in jobs.values())
         for future in as_completed(jobs):
             journal_id, _journal, target = jobs[future]
             fetched, fallback_count, publisher_success, result_messages, failed, outcome = future.result()
@@ -1421,6 +1465,9 @@ def main() -> None:
             if outcome not in state["outcomes"]:
                 state["outcomes"].append(outcome)
             messages.extend(result_messages)
+            remaining[journal_id] -= 1
+            if checkpoint_enabled and remaining[journal_id] == 0:
+                checkpoint_completed_journal(output, prior_records, records, completed_journals, journal_id, state)
 
         for journal_id in selected_journals:
             if journal_id not in per_journal or journal_id not in journals:
@@ -1429,13 +1476,7 @@ def main() -> None:
             failures += int(state["failed"])
             if not state["count"]:
                 messages.append(f"{journal_id}: 0")
-            journal_status[journal_id] = {
-                "ok": bool(state["count"]),
-                "count": state["count"],
-                "publisher_ok": state["publisher_ok"],
-                "fallback_count": state["fallback_count"],
-                "outcomes": list(state["outcomes"]),
-            }
+            journal_status[journal_id] = journal_result(state)
 
     write_json(output, records)
     record_source(
