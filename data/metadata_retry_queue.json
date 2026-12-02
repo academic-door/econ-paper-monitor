@@ -1,7 +1,7 @@
 {
   "expected_metadata_gap_counts": {
     "abstract:book_review": 4,
-    "abstract:correction_notice": 3,
+    "abstract:correction_notice": 2,
     "abstract:issue_front_matter": 1,
     "authors:issue_front_matter": 1
   },
@@ -11,10 +11,11 @@
   "reason_counts": {
     "missing_abstract": 90,
     "missing_authors": 3,
-    "weak_date_evidence": 493
+    "preview_abstract": 1,
+    "weak_date_evidence": 492
   },
-  "recent_candidates": 478,
-  "recent_candidates_before_limit": 478,
+  "recent_candidates": 477,
+  "recent_candidates_before_limit": 477,
   "recent_window_start": "2026-11-03",
   "records": [
     {
@@ -1735,32 +1736,6 @@
       "source_type": "journal",
       "title": "Biojet fuel costs and financial performance: A review and quantitative synthesis",
       "url": "https://doi.org/10.1016/j.enpol.2026.115754"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1016/j.euroecorev.2026.105537",
-      "expected_metadata_gaps": {
-        "abstract": "correction_notice"
-      },
-      "first_seen": "2026-12-02T04:36:19+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1016/j.euroecorev.2026.105537",
-      "journal": "European Economic Review",
-      "official_date": "2026-12-02",
-      "priority": [
-        0,
-        1,
-        1,
-        0
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Corrigendum to ’Unveiling inflation: Oil shocks, supply chain pressures, and expectations’ European Economic Review 181 (2026) 105192",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0014292126002813?dgcid=api_sd_search-api-endpoint"
     },
     {
       "date_confidence": "C",
@@ -11627,9 +11602,32 @@
       "source_type": "journal",
       "title": "Last Resort Insurance: Wildfires and the Regulation of a Crashing Market",
       "url": "https://doi.org/10.1086/744732"
+    },
+    {
+      "date_confidence": "A",
+      "doi": null,
+      "first_seen": "2026-10-27T17:13:14+00:00",
+      "historical_backfill": false,
+      "identity": "url:http://ciejournal.ajcass.com/magazine/show?id=123766",
+      "journal": "中国工业经济",
+      "official_date": "2026-10-30",
+      "priority": [
+        1,
+        0,
+        1,
+        33
+      ],
+      "reasons": [
+        "preview_abstract"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "加快构建新发展格局：时代命题、理论贡献与科学实践",
+      "url": "http://ciejournal.ajcass.com/Magazine/Show?id=123766"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 5703,
+  "total_candidates_before_limit": 5702,
   "truncated": true
 }
