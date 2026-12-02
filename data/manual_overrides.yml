@@ -1,6 +1,24 @@
 # Manual record corrections. Keys are DOI values when available.
 # Use this for high-confidence fixes that upstream metadata does not expose.
 records:
+
+  # REStud 2026-12-01 accepted manuscripts: exact official article bylines.
+  # Verified publisher page titles and bylines; do not treat RSS editor as an author.
+  # https://www.restud.com/job-levels-and-wages/
+  "url:39245e722883d9a5":
+    authors:
+      - "Christian Bayer"
+      - "Moritz Kuhn"
+  # https://www.restud.com/markups-labor-market-inequality-and-the-nature-of-work/
+  "url:cbf4b267d17e4e7b":
+    authors:
+      - "Greg Kaplan"
+      - "Piotr Zoch"
+  # https://www.restud.com/does-speculation-in-financial-markets-have-real-effects/
+  "url:8066056c2edf59a3":
+    authors:
+      - "Tao Li"
+      - "Mark Loewenstein"
   # REStud Accepted Papers: first-party article bylines verified 2026-11-06.
   # Paper landing pages identify these authors; WordPress RSS creator "Ann"
   # is the website editor and must NOT be used as paper author.
