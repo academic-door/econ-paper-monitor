@@ -2,6 +2,13 @@ name: AI Enrichment
 
 on:
   workflow_dispatch:
+    inputs:
+      trigger_source:
+        description: "Attribution for automatic recovery versus explicit manual execution"
+        required: false
+        type: choice
+        default: manual
+        options: [manual, watchdog]
   schedule:
     # Start just after full-monitor/off-peak boundaries. GitHub can delay cron
     # dispatch substantially, so avoid slots immediately before DeepSeek peak
@@ -26,9 +33,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Admit automatic paid enrichment once per durable slot
+        id: paid_admission
+        shell: bash
+        env:
+          TRIGGER_SOURCE: ${{ inputs.trigger_source }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          ALLOW=true
+          if [ "$EVENT_NAME" = schedule ] || [ "$TRIGGER_SOURCE" = watchdog ]; then
+            ALLOW="$(python scripts/assess_ai_recovery.py --usage data/ai_cost_usage.json --admission)"
+          fi
+          echo "allow=$ALLOW" >> "$GITHUB_OUTPUT"
+          echo "Automatic paid enrichment admitted: $ALLOW"
+          if [ "$ALLOW" != true ]; then
+            echo "::notice::Automatic paid enrichment deferred: slot already used or usage state uncertain."
+          fi
       - name: Refresh deterministic China relevance candidates
         run: python scripts/enrich_china_relevance.py --all
       - name: Resolve China relevance candidates with paid AI
+        if: steps.paid_admission.outputs.allow == 'true'
         run: python scripts/ai_china_relevance.py --all --latest-days 14 --limit 80 --timeout 25
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -37,6 +61,7 @@ jobs:
           OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
           DEEPSEEK_MODEL: deepseek-v4-flash
       - name: Translate recent paper metadata
+        if: steps.paid_admission.outputs.allow == 'true'
         id: translate
         shell: bash
         run: |
