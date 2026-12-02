@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 5
+    "needs_investigation": 8
   },
-  "checked_at": "2026-12-03T04:22:02.498666+08:00",
-  "source_health_degraded_count": 5,
+  "checked_at": "2026-12-03T05:33:53.365875+08:00",
+  "source_health_degraded_count": 8,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Journal of Finance: 4; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 12; Economic Development and Cultural Change: 5;",
+      "sample_error": "partial_success failures=10; Journal of Finance: 4; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 12; Economic Development and Cultural Change: 5",
       "source": "crossref"
     },
     {
@@ -37,6 +37,21 @@
     }
   ],
   "sources": [
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "american-journal-of-agricultural-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "American Journal of Agricultural Economics",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -86,6 +101,36 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-environmental-economics-and-management",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Environmental Economics and Management",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-public-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Public Economics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "quantitative-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Quantitative Economics",
@@ -116,5 +161,5 @@
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 5
+  "total_degraded": 8
 }
