@@ -31,6 +31,7 @@ from zoneinfo import ZoneInfo
 
 from common import DATA_DIR, fetch_text, filter_journals_by_tier, load_journals, now_iso, today_str, write_json
 from status import load_status, now, record_source, save_status
+from sources import cie_official
 
 
 DETAIL_LIMIT = 0
@@ -712,6 +713,9 @@ def enrich_cn_detail(record: dict[str, Any]) -> None:
     if not url:
         return
     DETAIL_ATTEMPTED += 1
+    if cie_official.needs_abstract(record):
+        cie_official.recover(record, 12)
+        return
     try:
         detail_text = fetch_text_partial(str(url), timeout=12, max_bytes=260_000)
     except Exception:
