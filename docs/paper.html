@@ -95,7 +95,7 @@
         ? `<p class="detail-title-secondary">${escapeHTML(item.title_secondary)}</p>` : '';
       document.title = `${primary} | Econ Papers Daily`;
       const topics = (item.topics || []).map((topic) => `<span class="pill">${escapeHTML(topic)}</span>`).join('');
-      const doi = item.doi ? `<a href="https://doi.org/${encodeURI(item.doi)}" target="_blank" rel="noreferrer">DOI：${escapeHTML(item.doi)}</a>` : '';
+      const doi = item.doi ? `<a href="${escapeHTML(item.doi_href || ("https://doi.org/" + encodeURI(item.doi)))}" target="_blank" rel="noreferrer">DOI：${escapeHTML(item.doi)}</a>` : '';
       const missingDoi = item.doi ? '' : '<span class="muted">暂无 DOI</span>';
       const original = item.url && item.url !== '#' ? `<a class="primary" href="${escapeHTML(item.url)}" target="_blank" rel="noreferrer">打开原文页面</a>` : '';
       const abstract = item.abstract ? `<section class="detail-abstract"><h2>摘要</h2><p>${escapeHTML(item.abstract)}</p></section>` : `<section class="detail-abstract"><h2>摘要</h2><p class="muted">${escapeHTML(abstractMessage(item.abstract_status))}</p></section>`;

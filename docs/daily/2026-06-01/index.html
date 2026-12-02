@@ -144,7 +144,7 @@
     <p class="authors">Agnieszka Głodowska, Agnieszka Hajdukiewicz, Bożena Pera, Csaba Weiner</p>
     <div class="meta-block">
       <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">The World Economy</span><span class="pill">本站首次发现 2026-07-11 17:24</span></span></div>
-      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-06-01 · 来源：RSS</span><span class="pill lag">历史补录</span></span></div>
+      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-06-01 · 来源：RSS</span></span></div>
       <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1111/twec.70110">10.1111/twec.70110</a><span class="pill">环境与气候</span><span class="pill">金融</span><span class="pill">国际贸易</span></span></div>
     </div>
   </div>
@@ -158,7 +158,7 @@
     <div class="meta-block">
       <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">American Economic Review</span><span class="pill">本站首次发现 2026-06-30 16:59</span></span></div>
       <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip issue">来源期次 2026-06-01 · 来源：期刊官网</span></span></div>
-      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1257/aer.20250206">10.1257/aer.20250206</a><span class="pill">金融</span><span class="pill">公共与政治经济学</span><span class="pill">行为与组织</span></span></div>
+      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://www.aeaweb.org/articles?id=10.1257/aer.20250206">10.1257/aer.20250206</a><span class="pill">金融</span><span class="pill">公共与政治经济学</span><span class="pill">行为与组织</span></span></div>
     </div>
   </div>
 </article>
@@ -170,7 +170,7 @@
     <p class="authors">Max‐Sebastian Dovì</p>
     <div class="meta-block">
       <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Journal of Applied Econometrics</span><span class="pill">本站首次发现 2026-06-14 17:05</span></span></div>
-      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-06-01 · 来源：RSS</span><span class="pill lag">滞后 13 天</span></span></div>
+      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-06-01 · 来源：RSS</span></span></div>
       <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1002/jae.70064">10.1002/jae.70064</a><span class="pill">金融</span><span class="pill">宏观与货币</span></span></div>
     </div>
   </div>
@@ -544,7 +544,7 @@
     const card = item.card || {};
     const topics = (card.tp || []).map((label) => '<span class="pill">' + escHtml(label) + '</span>').join('');
     const link = card.d
-      ? '<a class="doi" href="https://doi.org/' + escHtml(card.d) + '">' + escHtml(card.d) + '</a>'
+      ? '<a class="doi" href="' + escHtml(card.dh || ("https://doi.org/" + card.d)) + '">' + escHtml(card.d) + '</a>'
       : (card.u ? '<a class="doi" href="' + escHtml(card.u) + '">文章链接</a>' : '');
     const missingDoi = card.d ? '' : '<span class="doi">暂无 DOI</span>';
     const typeTag = card.st ? '<span class="pill">' + escHtml(card.st) + '</span>' : '';

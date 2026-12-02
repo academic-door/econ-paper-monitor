@@ -535,7 +535,7 @@
     const card = item.card || {};
     const topics = (card.tp || []).map((label) => '<span class="pill">' + escHtml(label) + '</span>').join('');
     const link = card.d
-      ? '<a class="doi" href="https://doi.org/' + escHtml(card.d) + '">' + escHtml(card.d) + '</a>'
+      ? '<a class="doi" href="' + escHtml(card.dh || ("https://doi.org/" + card.d)) + '">' + escHtml(card.d) + '</a>'
       : (card.u ? '<a class="doi" href="' + escHtml(card.u) + '">文章链接</a>' : '');
     const missingDoi = card.d ? '' : '<span class="doi">暂无 DOI</span>';
     const typeTag = card.st ? '<span class="pill">' + escHtml(card.st) + '</span>' : '';
