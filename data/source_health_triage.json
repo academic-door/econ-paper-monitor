@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 4
+    "needs_investigation": 5
   },
-  "checked_at": "2026-12-03T16:28:14.590695+08:00",
-  "source_health_degraded_count": 4,
+  "checked_at": "2026-12-03T17:41:45.385551+08:00",
+  "source_health_degraded_count": 5,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=2; Journal of Finance: 4; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 11; Economic Development and Cultural Change: 5;",
+      "sample_error": "partial_success failures=3; Journal of Finance: 6; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 11; Economic Development and Cultural Change: 5;",
       "source": "crossref"
     },
     {
@@ -45,6 +45,21 @@
       "journal_id": "economic-modelling",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Economic Modelling",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "games-and-economic-behavior",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Games and Economic Behavior",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
@@ -101,5 +116,5 @@
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 4
+  "total_degraded": 5
 }
