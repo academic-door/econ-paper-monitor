@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 4
+    "needs_investigation": 5
   },
-  "checked_at": "2026-12-03T21:34:36.459105+08:00",
-  "source_health_degraded_count": 4,
+  "checked_at": "2026-12-03T22:53:05.975159+08:00",
+  "source_health_degraded_count": 5,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Journal of Finance: 6; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 11; Economic Development and Cultural Change: 5;",
+      "sample_error": "partial_success failures=7; Journal of Finance: 6; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 11; Economic Development and Cultural Change: 5;",
       "source": "crossref"
     },
     {
@@ -87,6 +87,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "rand-journal-of-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "RAND Journal of Economics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "theoretical-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Theoretical Economics",
@@ -102,5 +117,5 @@
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 4
+  "total_degraded": 5
 }
