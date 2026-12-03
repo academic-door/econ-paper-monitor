@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 5
+    "needs_investigation": 4
   },
-  "checked_at": "2026-12-03T22:53:05.975159+08:00",
-  "source_health_degraded_count": 5,
+  "checked_at": "2026-12-04T00:05:26.148789+08:00",
+  "source_health_degraded_count": 4,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=7; Journal of Finance: 6; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 11; Economic Development and Cultural Change: 5;",
+      "sample_error": "partial_success failures=5; Journal of Finance: 6; Journal of Financial Economics: 9; Review of Financial Studies: 5; Journal of Development Economics: 11; Economic Development and Cultural Change: 5;",
       "source": "crossref"
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "feeds=34/46; Journal of Economic History: 12 via configured; Journal of International Economics: 48 via official-generated; Journal of Finance: 31 via official-generated; Journal of Financial Economic",
+      "sample_error": "feeds=33/46; Journal of Economic History: 0 via configured; Journal of International Economics: 48 via official-generated; Journal of Finance: 31 via official-generated; Journal of Financial Economics",
       "source": "rss"
     },
     {
@@ -57,13 +57,13 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-economic-behavior-and-organization",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Economic Behavior and Organization",
-      "status_category": null,
-      "status_source": null,
+      "journal_id": "journal-of-economic-history",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "Journal of Economic History",
+      "status_category": "needs_investigation",
+      "status_source": "rss",
       "usable_paths": [
-        "rss",
+        "crossref",
         "openalex-recall"
       ]
     },
@@ -87,21 +87,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "rand-journal-of-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "RAND Journal of Economics",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "theoretical-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Theoretical Economics",
@@ -117,5 +102,5 @@
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 5
+  "total_degraded": 4
 }
