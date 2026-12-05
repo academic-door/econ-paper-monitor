@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 8
   },
-  "checked_at": "2026-12-06T02:09:14.499348+08:00",
+  "checked_at": "2026-12-06T03:00:06.032061+08:00",
   "source_health_degraded_count": 8,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=5; Journal of Finance: 7; Journal of Financial Economics: 9; Review of Financial Studies: 2; Journal of Development Economics: 10; Economic Development and Cultural Change: 2;",
+      "sample_error": "partial_success failures=6; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 18; Land Economics: 0; Land Use Policy: 40; European Review of Agricultural",
       "source": "crossref"
     },
     {
@@ -21,8 +21,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "feeds=34/46; Journal of Economic History: 12 via configured; Journal of International Economics: 40 via official-generated; Journal of Finance: 33 via official-generated; Journal of Financial Economic",
+      "category": "page_structure_change",
+      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 13 via official-generated; Australian Journal of Agricultural and Resource Economics: 66 via official-generated; Applied Economic Perspectives",
       "source": "rss"
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -45,10 +45,9 @@
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
-      "status_category": "needs_investigation",
-      "status_source": "priority-toc:jare",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
       "usable_paths": [
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -75,10 +74,25 @@
       "journal_id": "quantitative-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Quantitative Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "structural-change-and-economic-dynamics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Structural Change and Economic Dynamics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -120,21 +134,6 @@
       "journal_id": "journal-edcb877d78",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
       "source": "数量经济技术经济研究",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-379b4022ce",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "管理世界",
       "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
