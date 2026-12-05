@@ -104,8 +104,8 @@
   <p>2026-12-05 / 2026-12-04 / 2026-12-03</p>
 </section>
 <section class="stats">
-  <span class="stat"><strong>81</strong><span>近3天新发现</span></span>
-  <span class="stat"><strong>68</strong><span>期刊论文</span></span>
+  <span class="stat"><strong>88</strong><span>近3天新发现</span></span>
+  <span class="stat"><strong>75</strong><span>期刊论文</span></span>
   <span class="stat"><strong>7</strong><span>工作论文</span></span>
   <a class="stat china" href="../topics/china/"><strong>10</strong><span>与中国相关</span></a>
   <a class="stat" href="../export/recent72.ris"><strong>RIS</strong><span>Zotero 导入</span></a>
@@ -113,13 +113,73 @@
 </section>
 <div class="toolbar" id="filters-recent72" data-filter-scope="recent72">
   <input class="control" aria-label="搜索标题、作者或 DOI" data-filter-role="search" type="search" placeholder="搜索">
-  <select class="control" aria-label="筛选期刊" data-filter-role="journal"><option value="">筛选期刊/来源</option><option value="agricultural-economics">Agricultural Economics</option><option value="american-economic-journal-applied-economics">American Economic Journal: Applied Economics</option><option value="american-economic-journal-macroeconomics">American Economic Journal: Macroeconomics</option><option value="american-economic-journal-microeconomics">American Economic Journal: Microeconomics</option><option value="applied-economics">Applied Economics</option><option value="australian-journal-of-agricultural-and-resource-economics">Australian Journal of Agricultural and Resource Economics</option><option value="source-bis-working-papers">BIS Working Papers</option><option value="canadian-journal-of-economics">Canadian Journal of Economics</option><option value="economic-development-and-cultural-change">Economic Development and Cultural Change</option><option value="economic-history-review">Economic History Review</option><option value="economic-journal">Economic Journal</option><option value="economic-modelling">Economic Modelling</option><option value="economics-letters">Economics Letters</option><option value="economics-of-education-review">Economics of Education Review</option><option value="energy-economics">Energy Economics</option><option value="energy-policy">Energy Policy</option><option value="environmental-and-resource-economics">Environmental and Resource Economics</option><option value="european-review-of-agricultural-economics">European Review of Agricultural Economics</option><option value="experimental-economics">Experimental Economics</option><option value="games-and-economic-behavior">Games and Economic Behavior</option><option value="source-iza">IZA Discussion Papers</option><option value="international-economic-review">International Economic Review</option><option value="international-journal-of-game-theory">International Journal of Game Theory</option><option value="international-tax-and-public-finance">International Tax and Public Finance</option><option value="journal-of-comparative-economics">Journal of Comparative Economics</option><option value="journal-of-development-economics">Journal of Development Economics</option><option value="journal-of-econometrics">Journal of Econometrics</option><option value="journal-of-economic-behavior-and-organization">Journal of Economic Behavior and Organization</option><option value="journal-of-economic-dynamics-and-control">Journal of Economic Dynamics and Control</option><option value="journal-of-finance">Journal of Finance</option><option value="journal-of-financial-and-quantitative-analysis">Journal of Financial and Quantitative Analysis</option><option value="journal-of-health-economics">Journal of Health Economics</option><option value="journal-of-international-economics">Journal of International Economics</option><option value="journal-of-law-economics-and-organization">Journal of Law, Economics &amp; Organization</option><option value="journal-of-monetary-economics">Journal of Monetary Economics</option><option value="journal-of-population-economics">Journal of Population Economics</option><option value="land-use-policy">Land Use Policy</option><option value="management-science">Management Science</option><option value="source-oecd-working-papers">OECD Working Papers</option><option value="review-of-accounting-studies">Review of Accounting Studies</option><option value="review-of-economic-studies">Review of Economic Studies</option><option value="review-of-financial-studies">Review of Financial Studies</option><option value="structural-change-and-economic-dynamics">Structural Change and Economic Dynamics</option><option value="source-voxeu-cepr-columns">VoxEU / CEPR Columns</option><option value="source-world-bank-prwp">World Bank Policy Research Working Papers</option></select>
+  <select class="control" aria-label="筛选期刊" data-filter-role="journal"><option value="">筛选期刊/来源</option><option value="agricultural-economics">Agricultural Economics</option><option value="american-economic-journal-applied-economics">American Economic Journal: Applied Economics</option><option value="american-economic-journal-macroeconomics">American Economic Journal: Macroeconomics</option><option value="american-economic-journal-microeconomics">American Economic Journal: Microeconomics</option><option value="applied-economics">Applied Economics</option><option value="australian-journal-of-agricultural-and-resource-economics">Australian Journal of Agricultural and Resource Economics</option><option value="source-bis-working-papers">BIS Working Papers</option><option value="canadian-journal-of-economics">Canadian Journal of Economics</option><option value="economic-development-and-cultural-change">Economic Development and Cultural Change</option><option value="economic-history-review">Economic History Review</option><option value="economic-inquiry">Economic Inquiry</option><option value="economic-journal">Economic Journal</option><option value="economic-modelling">Economic Modelling</option><option value="economics-letters">Economics Letters</option><option value="economics-of-education-review">Economics of Education Review</option><option value="energy-economics">Energy Economics</option><option value="energy-policy">Energy Policy</option><option value="environmental-and-resource-economics">Environmental and Resource Economics</option><option value="european-review-of-agricultural-economics">European Review of Agricultural Economics</option><option value="experimental-economics">Experimental Economics</option><option value="games-and-economic-behavior">Games and Economic Behavior</option><option value="source-iza">IZA Discussion Papers</option><option value="international-economic-review">International Economic Review</option><option value="international-journal-of-game-theory">International Journal of Game Theory</option><option value="international-tax-and-public-finance">International Tax and Public Finance</option><option value="journal-of-comparative-economics">Journal of Comparative Economics</option><option value="journal-of-corporate-finance">Journal of Corporate Finance</option><option value="journal-of-development-economics">Journal of Development Economics</option><option value="journal-of-econometrics">Journal of Econometrics</option><option value="journal-of-economic-behavior-and-organization">Journal of Economic Behavior and Organization</option><option value="journal-of-economic-dynamics-and-control">Journal of Economic Dynamics and Control</option><option value="journal-of-finance">Journal of Finance</option><option value="journal-of-financial-and-quantitative-analysis">Journal of Financial and Quantitative Analysis</option><option value="journal-of-health-economics">Journal of Health Economics</option><option value="journal-of-international-economics">Journal of International Economics</option><option value="journal-of-law-economics-and-organization">Journal of Law, Economics &amp; Organization</option><option value="journal-of-monetary-economics">Journal of Monetary Economics</option><option value="journal-of-money-credit-and-banking">Journal of Money, Credit and Banking</option><option value="journal-of-population-economics">Journal of Population Economics</option><option value="land-use-policy">Land Use Policy</option><option value="management-science">Management Science</option><option value="source-oecd-working-papers">OECD Working Papers</option><option value="review-of-accounting-studies">Review of Accounting Studies</option><option value="review-of-economic-studies">Review of Economic Studies</option><option value="review-of-financial-studies">Review of Financial Studies</option><option value="structural-change-and-economic-dynamics">Structural Change and Economic Dynamics</option><option value="source-voxeu-cepr-columns">VoxEU / CEPR Columns</option><option value="source-world-bank-prwp">World Bank Policy Research Working Papers</option><option value="world-development">World Development</option></select>
   <select class="control" aria-label="筛选主题" data-filter-role="field"><option value="">主题</option><option value="inequality">不平等</option><option value="china">与中国相关</option><option value="firms">企业与产业</option><option value="health">健康</option><option value="public">公共与政治经济学</option><option value="agriculture">农业与食品</option><option value="labor">劳动</option><option value="development">发展经济学</option><option value="trade">国际贸易</option><option value="urban">城市与区域</option><option value="macro">宏观与货币</option><option value="education">教育</option><option value="environment">环境与气候</option><option value="theory">理论与博弈</option><option value="history">经济史</option><option value="behavior">行为与组织</option><option value="econometrics">计量方法</option><option value="finance">金融</option></select>
   <details class="control more-filters"><summary>高级筛选</summary><div class="more-filters-row"><select class="control" aria-label="筛选日期类型" data-filter-role="dateType"><option value="">日期类型</option><option value="available_online">官方在线</option><option value="first_seen">本站首次发现</option><option value="issue">来源期次</option></select><select class="control" aria-label="筛选可信度" data-filter-role="confidence"><option value="">可信度</option><option value="A">A：官方渠道明确日期</option><option value="C">C：Crossref/聚合登记日期</option><option value="F">F：仅本站首次发现</option></select><select class="control" aria-label="筛选来源类型" data-filter-role="sourceType"><option value="">筛选来源类型</option><option value="journal_article">期刊论文</option><option value="policy_commentary">研究评论</option><option value="policy_paper">机构研究</option><option value="working_paper">工作论文</option></select></div></details>
   <button class="control toggle" data-filter-role="china" type="button" aria-pressed="false">中国</button>
 </div>
 <div class="empty" data-filter-empty="recent72" hidden>没有符合当前筛选条件的论文。</div>
-<div class="lazy-list" data-lazy-list data-lazy-scope="recent72" data-lazy-base=".." data-lazy-defer="false" data-lazy-manifest="../paper-index/45b8787938bdae0d/manifest.json"><div class="lazy-initial"><article class="event" data-event-scope="recent72" data-search="on-the-job search in europe and the us 欧洲和美国的在职搜寻 alexander bick, antonio dias da silva, marco weissler voxeu / cepr columns voxeu / cepr columns " data-journal="source-voxeu-cepr-columns" data-fields="labor trade" data-china="false" data-online-today="true" data-date-type="available_online" data-confidence="A" data-source-type="policy_commentary">
+<div class="lazy-list" data-lazy-list data-lazy-scope="recent72" data-lazy-base=".." data-lazy-defer="false" data-lazy-manifest="../paper-index/1425c708ebd68bb2/manifest.json"><div class="lazy-initial"><article class="event" data-event-scope="recent72" data-search="fiscal incentives and corporate investment: an euler equation approach with evidence from the chips act  meghana vaidya, vaibhav keshav journal of corporate finance journal of corporate finance 10.1016/j.jcorpfin.2026.103113" data-journal="journal-of-corporate-finance" data-fields="finance public firms" data-china="false" data-online-today="true" data-date-type="available_online" data-confidence="A" data-source-type="journal_article">
+  <div><div class="time">21:30</div><div class="date-note">2026-12-05</div></div>
+  <div>
+    <h3><a href="../paper/fiscal-incentives-and-corporate-investment-an-euler-equation-approach-with-evidence-from-16179a143739/">Fiscal incentives and corporate investment: An Euler equation approach with evidence from the CHIPS Act</a></h3>
+    <p class="authors">Meghana Vaidya, Vaibhav Keshav</p>
+    <div class="meta-block">
+      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Journal of Corporate Finance</span><span class="pill">本站首次发现 2026-12-05 21:30</span></span></div>
+      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-12-05 · 来源：Crossref</span></span></div>
+      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.jcorpfin.2026.103113">10.1016/j.jcorpfin.2026.103113</a><span class="pill">金融</span><span class="pill">公共与政治经济学</span><span class="pill">企业与产业</span></span></div>
+    </div>
+  </div>
+</article>
+<article class="event" data-event-scope="recent72" data-search="shipment weight, transport mode and unit-value screens for trade-based money laundering: evidence from eu exports  konstantinos likas applied economics applied economics 10.1080/00036846.2026.2774394" data-journal="applied-economics" data-fields="trade" data-china="false" data-online-today="true" data-date-type="available_online" data-confidence="C" data-source-type="journal_article">
+  <div><div class="time">21:27</div><div class="date-note">2026-12-05</div></div>
+  <div>
+    <h3><a href="../paper/shipment-weight-transport-mode-and-unit-value-screens-for-trade-based-money-laundering-e-2afa1db8be2c/">Shipment weight, transport mode and unit-value screens for trade-based money laundering: evidence from EU exports</a></h3>
+    <p class="authors">Konstantinos Likas</p>
+    <div class="meta-block">
+      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Applied Economics</span><span class="pill">本站首次发现 2026-12-05 21:27</span></span></div>
+      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">Crossref 元数据日期 2026-12-05 · 来源：Crossref</span></span></div>
+      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1080/00036846.2026.2774394">10.1080/00036846.2026.2774394</a><span class="pill">国际贸易</span></span></div>
+    </div>
+  </div>
+</article>
+<article class="event" data-event-scope="recent72" data-search="geopolitical risk and renewable energy in europe: institutions, shocks, and energy security  pasquale marcello falcone, grazia errichiello, patrizio giganti energy policy energy policy 10.1016/j.enpol.2026.115760" data-journal="energy-policy" data-fields="environment public trade" data-china="false" data-online-today="true" data-date-type="available_online" data-confidence="F" data-source-type="journal_article">
+  <div><div class="time">21:24</div><div class="date-note">2026-12-05</div></div>
+  <div>
+    <h3><a href="../paper/geopolitical-risk-and-renewable-energy-in-europe-institutions-shocks-and-energy-security-1107ab77a2ac/">Geopolitical risk and renewable energy in Europe: Institutions, shocks, and energy security</a></h3>
+    <p class="authors">Pasquale Marcello Falcone, Grazia Errichiello, Patrizio Giganti</p>
+    <div class="meta-block">
+      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Energy Policy</span><span class="pill">本站首次发现 2026-12-05 21:24</span></span></div>
+      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-12-05 · 来源：文章页面</span></span></div>
+      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.enpol.2026.115760">10.1016/j.enpol.2026.115760</a><span class="pill">环境与气候</span><span class="pill">公共与政治经济学</span><span class="pill">国际贸易</span></span></div>
+    </div>
+  </div>
+</article>
+<article class="event" data-event-scope="recent72" data-search="drivers of landholder adherence to environmental conservation program requirements: a qualitative systematic review and thematic analysis  michael drescher, foruzan ramezanian, autumn bland land use policy land use policy 10.1016/j.landusepol.2026.108444" data-journal="land-use-policy" data-fields="agriculture environment finance public" data-china="false" data-online-today="true" data-date-type="available_online" data-confidence="F" data-source-type="journal_article">
+  <div><div class="time">21:24</div><div class="date-note">2026-12-05</div></div>
+  <div>
+    <h3><a href="../paper/drivers-of-landholder-adherence-to-environmental-conservation-program-requirements-a-qua-0a8981ce23c2/">Drivers of landholder adherence to environmental conservation program requirements: a qualitative systematic review and thematic analysis</a></h3>
+    <p class="authors">Michael Drescher, Foruzan Ramezanian, Autumn Bland</p>
+    <div class="meta-block">
+      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Land Use Policy</span><span class="pill">本站首次发现 2026-12-05 21:24</span></span></div>
+      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-12-05 · 来源：文章页面</span></span></div>
+      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.landusepol.2026.108444">10.1016/j.landusepol.2026.108444</a><span class="pill">农业与食品</span><span class="pill">环境与气候</span><span class="pill">金融</span></span></div>
+    </div>
+  </div>
+</article>
+<article class="event" data-event-scope="recent72" data-search="inequality and fiscal redistribution in latin america when accounting for the rich  mauricio de rosa, nora lustig, valentina martinez-pabon world development world development 10.1016/j.worlddev.2026.107635" data-journal="world-development" data-fields="development public inequality" data-china="false" data-online-today="true" data-date-type="available_online" data-confidence="F" data-source-type="journal_article">
+  <div><div class="time">21:24</div><div class="date-note">2026-12-05</div></div>
+  <div>
+    <h3><a href="../paper/inequality-and-fiscal-redistribution-in-latin-america-when-accounting-for-the-rich-5dcc26d3245b/">Inequality and fiscal redistribution in Latin America when accounting for the rich</a></h3>
+    <p class="authors">Mauricio De Rosa, Nora Lustig, Valentina Martinez-Pabon</p>
+    <div class="meta-block">
+      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">World Development</span><span class="pill">本站首次发现 2026-12-05 21:24</span></span></div>
+      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-12-05 · 来源：文章页面</span></span></div>
+      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.worlddev.2026.107635">10.1016/j.worlddev.2026.107635</a><span class="pill">发展经济学</span><span class="pill">公共与政治经济学</span><span class="pill">不平等</span></span></div>
+    </div>
+  </div>
+</article>
+<article class="event" data-event-scope="recent72" data-search="on-the-job search in europe and the us 欧洲和美国的在职搜寻 alexander bick, antonio dias da silva, marco weissler voxeu / cepr columns voxeu / cepr columns " data-journal="source-voxeu-cepr-columns" data-fields="labor trade" data-china="false" data-online-today="true" data-date-type="available_online" data-confidence="A" data-source-type="policy_commentary">
   <div><div class="time">11:50</div><div class="date-note">2026-12-05</div></div>
   <div>
     <h3><a href="../paper/on-the-job-search-in-europe-and-the-us-fc99189598d4/">欧洲和美国的在职搜寻</a></h3>
@@ -171,84 +231,18 @@
     </div>
   </div>
 </article>
-<article class="event" data-event-scope="recent72" data-search="a world trade model with mobile labor: preparing for future global migration 劳动力流动的世界贸易模型：为未来全球移民做准备 faye duchin, stephen h. levine structural change and economic dynamics structural change and economic dynamics 10.1016/j.strueco.2026.11.005" data-journal="structural-change-and-economic-dynamics" data-fields="environment development labor public" data-china="false" data-online-today="false" data-date-type="available_online" data-confidence="A" data-source-type="journal_article">
-  <div><div class="time">11:47</div><div class="date-note">2026-12-05</div></div>
+<article class="event" data-event-scope="recent72" data-search="domestic policy coordination and the expansion of customs unions  natalia bezmaternykh, paul missios economic inquiry economic inquiry 10.1111/ecin.70101" data-journal="economic-inquiry" data-fields="environment public trade" data-china="false" data-online-today="false" data-date-type="available_online" data-confidence="C" data-source-type="journal_article">
+  <div><div class="time">21:26</div><div class="date-note">2026-12-05</div></div>
   <div>
-    <h3><a href="../paper/a-world-trade-model-with-mobile-labor-preparing-for-future-global-migration-f311dcccc29e/">劳动力流动的世界贸易模型：为未来全球移民做准备</a></h3>
-    <p class="title-original">A World Trade Model with mobile labor: Preparing for future global migration</p>
-    <p class="authors">Faye Duchin, Stephen H. Levine</p>
+    <h3><a href="../paper/domestic-policy-coordination-and-the-expansion-of-customs-unions-59a3121b38ee/">Domestic policy coordination and the expansion of customs unions</a></h3>
+    <p class="authors">Natalia Bezmaternykh, Paul Missios</p>
     <div class="meta-block">
-      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Structural Change and Economic Dynamics</span><span class="pill">本站首次发现 2026-12-05 11:47</span></span></div>
-      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-12-04 · 来源：Crossref</span></span></div>
-      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.strueco.2026.11.005">10.1016/j.strueco.2026.11.005</a><span class="pill">环境与气候</span><span class="pill">发展经济学</span><span class="pill">劳动</span></span></div>
-    </div>
-  </div>
-</article>
-<article class="event" data-event-scope="recent72" data-search="how food prices shape inflation expectations and the monetary policy response 食品价格如何塑造通胀预期与货币政策应对 dario bonciani, riccardo m. masolo, silvia sarpietro journal of economic dynamics and control journal of economic dynamics and control 10.1016/j.jedc.2026.105479" data-journal="journal-of-economic-dynamics-and-control" data-fields="agriculture development finance macro" data-china="false" data-online-today="false" data-date-type="available_online" data-confidence="A" data-source-type="journal_article">
-  <div><div class="time">11:47</div><div class="date-note">2026-12-05</div></div>
-  <div>
-    <h3><a href="../paper/how-food-prices-shape-inflation-expectations-and-the-monetary-policy-response-50c337684b20/">食品价格如何塑造通胀预期与货币政策应对</a></h3>
-    <p class="title-original">How Food Prices Shape Inflation Expectations and the Monetary Policy Response</p>
-    <p class="authors">Dario Bonciani, Riccardo M. Masolo, Silvia Sarpietro</p>
-    <div class="meta-block">
-      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Journal of Economic Dynamics and Control</span><span class="pill">本站首次发现 2026-12-05 11:47</span></span></div>
-      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">官方在线 2026-12-04 · 来源：Crossref</span></span></div>
-      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.jedc.2026.105479">10.1016/j.jedc.2026.105479</a><span class="pill">农业与食品</span><span class="pill">发展经济学</span><span class="pill">金融</span></span></div>
-    </div>
-  </div>
-</article>
-<article class="event" data-event-scope="recent72" data-search="full residential electrification under dynamic tariffs: costs, emissions, and regulatory barriers in german single-family homes 动态电价下全面住宅电气化：德国独户住宅的成本、排放与监管障碍 alexander dreher, heike wetzel energy policy energy policy 10.1016/j.enpol.2026.115744" data-journal="energy-policy" data-fields="environment development public trade" data-china="false" data-online-today="false" data-date-type="available_online" data-confidence="C" data-source-type="journal_article">
-  <div><div class="time">07:19</div><div class="date-note">2026-12-05</div></div>
-  <div>
-    <h3><a href="../paper/full-residential-electrification-under-dynamic-tariffs-costs-emissions-and-regulatory-ba-0370056fa0b4/">动态电价下全面住宅电气化：德国独户住宅的成本、排放与监管障碍</a></h3>
-    <p class="title-original">Full residential electrification under dynamic tariffs: costs, emissions, and regulatory barriers in German single-family homes</p>
-    <p class="authors">Alexander Dreher, Heike Wetzel</p>
-    <div class="meta-block">
-      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Energy Policy</span><span class="pill">本站首次发现 2026-12-05 07:19</span></span></div>
+      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Economic Inquiry</span><span class="pill">本站首次发现 2026-12-05 21:26</span></span></div>
       <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">Crossref 元数据日期 2026-12-04 · 来源：Crossref</span></span></div>
-      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.enpol.2026.115744">10.1016/j.enpol.2026.115744</a><span class="pill">环境与气候</span><span class="pill">发展经济学</span><span class="pill">公共与政治经济学</span></span></div>
+      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1111/ecin.70101">10.1111/ecin.70101</a><span class="pill">环境与气候</span><span class="pill">公共与政治经济学</span><span class="pill">国际贸易</span></span></div>
     </div>
   </div>
-</article>
-<article class="event" data-event-scope="recent72" data-search="mind the gap: a retrospective assessment of cost projections and demand assumptions for solar hybrid mini-grids in sub-saharan africa 注意差距：撒哈拉以南非洲太阳能混合微电网成本预测与需求假设的回顾性评估 qinyou yang, niwei zhu, xinran wang, wulin zhang energy policy energy policy 10.1016/j.enpol.2026.115749" data-journal="energy-policy" data-fields="environment finance public inequality" data-china="false" data-online-today="false" data-date-type="available_online" data-confidence="C" data-source-type="journal_article">
-  <div><div class="time">07:19</div><div class="date-note">2026-12-05</div></div>
-  <div>
-    <h3><a href="../paper/mind-the-gap-a-retrospective-assessment-of-cost-projections-and-demand-assumptions-for-s-453f01239054/">注意差距：撒哈拉以南非洲太阳能混合微电网成本预测与需求假设的回顾性评估</a></h3>
-    <p class="title-original">Mind the gap: A retrospective assessment of cost projections and demand assumptions for solar hybrid mini-grids in Sub-Saharan Africa</p>
-    <p class="authors">Qinyou Yang, Niwei Zhu, Xinran Wang, Wulin Zhang</p>
-    <div class="meta-block">
-      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Energy Policy</span><span class="pill">本站首次发现 2026-12-05 07:19</span></span></div>
-      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">Crossref 元数据日期 2026-12-04 · 来源：Crossref</span></span></div>
-      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.enpol.2026.115749">10.1016/j.enpol.2026.115749</a><span class="pill">环境与气候</span><span class="pill">金融</span><span class="pill">公共与政治经济学</span></span></div>
-    </div>
-  </div>
-</article>
-<article class="event" data-event-scope="recent72" data-search="protected area representativeness assessment and spatial optimisation in an alpine ecosystem, xizang, china 西藏高山生态系统保护区代表性评估与空间优化 yanjie yang, wenwu zhao, ting hua, yanxu liu, paulo pereira land use policy land use policy 10.1016/j.landusepol.2026.108449" data-journal="land-use-policy" data-fields="china agriculture public econometrics" data-china="true" data-online-today="false" data-date-type="available_online" data-confidence="C" data-source-type="journal_article">
-  <div><div class="time">07:19</div><div class="date-note">2026-12-05</div></div>
-  <div>
-    <h3><a href="../paper/protected-area-representativeness-assessment-and-spatial-optimisation-in-an-alpine-ecosy-49461094fd6d/">西藏高山生态系统保护区代表性评估与空间优化</a></h3>
-    <p class="title-original">Protected area representativeness assessment and spatial optimisation in an alpine ecosystem, Xizang, China</p>
-    <p class="authors">Yanjie Yang, Wenwu Zhao, Ting Hua, Yanxu Liu, Paulo Pereira</p>
-    <div class="meta-block">
-      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Land Use Policy</span><span class="pill">本站首次发现 2026-12-05 07:19</span></span></div>
-      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">Crossref 元数据日期 2026-12-04 · 来源：Crossref</span></span></div>
-      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1016/j.landusepol.2026.108449">10.1016/j.landusepol.2026.108449</a><span class="pill">农业与食品</span><span class="pill">公共与政治经济学</span><span class="pill china">与中国相关</span></span></div>
-    </div>
-  </div>
-</article>
-<article class="event" data-event-scope="recent72" data-search="divided for good: football rivalries and social cohesion in latin america 为善而分：拉丁美洲的足球对抗与社会凝聚力 juan pedro ronconi economic development and cultural change economic development and cultural change 10.1086/745250" data-journal="economic-development-and-cultural-change" data-fields="development" data-china="false" data-online-today="false" data-date-type="available_online" data-confidence="C" data-source-type="journal_article">
-  <div><div class="time">07:18</div><div class="date-note">2026-12-05</div></div>
-  <div>
-    <h3><a href="../paper/divided-for-good-football-rivalries-and-social-cohesion-in-latin-america-c62493c8a514/">为善而分：拉丁美洲的足球对抗与社会凝聚力</a></h3>
-    <p class="title-original">Divided for Good: Football Rivalries and Social Cohesion in Latin America</p>
-    <p class="authors">Juan Pedro Ronconi</p>
-    <div class="meta-block">
-      <div class="meta-line"><span class="meta-label">期刊</span><span class="meta-values"><span class="journal-chip">Economic Development and Cultural Change</span><span class="pill">本站首次发现 2026-12-05 07:18</span></span></div>
-      <div class="meta-line"><span class="meta-label">日期信息</span><span class="meta-values"><span class="date-chip ">Crossref 元数据日期 2026-12-04 · 来源：Crossref</span></span></div>
-      <div class="meta-line"><span class="meta-label">链接/DOI</span><span class="meta-values"><a class="doi" href="https://doi.org/10.1086/745250">10.1086/745250</a><span class="pill">发展经济学</span></span></div>
-    </div>
-  </div>
-</article></div><button class="control lazy-start" type="button">浏览全部 81 篇</button><div class="empty" data-lazy-empty hidden>没有符合当前筛选条件的论文。</div></div>
+</article></div><button class="control lazy-start" type="button">浏览全部 88 篇</button><div class="empty" data-lazy-empty hidden>没有符合当前筛选条件的论文。</div></div>
 
 <script>
 (() => {
