@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 8
+    "needs_investigation": 12
   },
-  "checked_at": "2026-12-06T03:00:06.032061+08:00",
-  "source_health_degraded_count": 8,
+  "checked_at": "2026-12-06T06:57:56.908817+08:00",
+  "source_health_degraded_count": 12,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=6; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 18; Land Economics: 0; Land Use Policy: 40; European Review of Agricultural",
+      "sample_error": "partial_success failures=10; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 18; Land Economics: 0; Land Use Policy: 40; European Review of Agricultura",
       "source": "crossref"
     },
     {
@@ -37,6 +37,21 @@
     }
   ],
   "sources": [
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "american-economic-journal-economic-policy",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
+      "source": "American Economic Journal: Economic Policy",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "aea-toc",
+        "openalex-recall"
+      ]
+    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -116,6 +131,36 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-679eaa2a0c",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
+      "source": "世界经济",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-f69300dae2",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
+      "source": "中国农村经济",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-bf2aa9381f",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
       "source": "中国工业经济",
@@ -146,6 +191,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-379b4022ce",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
+      "source": "管理世界",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-ba9f46c919",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
       "source": "经济研究",
@@ -161,5 +221,5 @@
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 8
+  "total_degraded": 12
 }
