@@ -9,12 +9,12 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 122,
+    "missing_abstract": 120,
     "missing_authors": 8,
-    "weak_date_evidence": 478
+    "weak_date_evidence": 479
   },
-  "recent_candidates": 435,
-  "recent_candidates_before_limit": 435,
+  "recent_candidates": 437,
+  "recent_candidates_before_limit": 437,
   "recent_window_start": "2026-11-07",
   "records": [
     {
@@ -1472,6 +1472,29 @@
       "url": "https://doi.org/10.1257/jel.64.4.1505"
     },
     {
+      "date_confidence": "C",
+      "doi": "10.1016/j.worlddev.2026.107634",
+      "first_seen": "2026-12-06T13:18:28+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.worlddev.2026.107634",
+      "journal": "World Development",
+      "official_date": "2026-12-06",
+      "priority": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Recurrent severe weather events and herders’ livelihood: Evidence from Mongolian dzud",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305750X26003244?dgcid=rss_sd_all"
+    },
+    {
       "date_confidence": "F",
       "doi": null,
       "first_seen": "2026-12-04T23:21:16+00:00",
@@ -1539,6 +1562,29 @@
       "source_type": "journal",
       "title": "Sanctions spillovers and disruptive innovation in AI supply chains: Evidence from U.S. export controls on China",
       "url": "https://doi.org/10.1016/j.chieco.2026.102795"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.eneco.2026.109757",
+      "first_seen": "2026-12-05T18:56:45+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.eneco.2026.109757",
+      "journal": "Energy Economics",
+      "official_date": "2026-12-05",
+      "priority": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Climate-sensitive energy poverty during the European energy crisis: Heating-price shocks, pre-crisis trajectories and regional heating demand",
+      "url": "https://doi.org/10.1016/j.eneco.2026.109757"
     },
     {
       "date_confidence": "C",
@@ -11590,56 +11636,9 @@
       "source_type": "journal",
       "title": "Measuring differences of opinion: axiomatic foundations, utility representation, and truthtelling",
       "url": "https://doi.org/10.1007/s00199-026-01745-w"
-    },
-    {
-      "date_confidence": "A",
-      "doi": "10.1007/s10797-026-10002-8",
-      "first_seen": "2026-10-08T17:23:30+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1007/s10797-026-10002-8",
-      "journal": "International Tax and Public Finance",
-      "official_date": "2026-10-08",
-      "priority": [
-        1,
-        0,
-        1,
-        59
-      ],
-      "reasons": [
-        "missing_abstract"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Regulatory professionalization and local government financing vehicle bond risk: evidence from China",
-      "url": "https://doi.org/10.1007/s10797-026-10002-8"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1016/j.landusepol.2026.108364",
-      "first_seen": "2026-10-08T22:28:46+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1016/j.landusepol.2026.108364",
-      "journal": "Land Use Policy",
-      "official_date": "2026-10-08",
-      "priority": [
-        1,
-        0,
-        1,
-        59
-      ],
-      "reasons": [
-        "missing_abstract",
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Small farms and income generating activities in developing countries: Empirical insights from agricultural development projects",
-      "url": "https://doi.org/10.1016/j.landusepol.2026.108364"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 5736,
+  "total_candidates_before_limit": 5738,
   "truncated": true
 }
