@@ -7,20 +7,20 @@
     "external_sentinel_out_of_scope_references": 6,
     "formal_journal_missing": 0,
     "formal_journals": 106,
-    "missing_abstract_today": 1,
+    "missing_abstract_today": 4,
     "missing_authors_today_journals": 0,
     "recent72_missing": 0,
-    "seen": 13503,
+    "seen": 13546,
     "source_crossref_only": 0,
-    "source_degraded": 3,
-    "source_healthy": 100,
-    "today": 4
+    "source_degraded": 7,
+    "source_healthy": 96,
+    "today": 41
   },
   "date": "2026-12-07",
   "failures": [],
-  "generated_at": "2026-12-07T08:17:09+00:00",
+  "generated_at": "2026-12-07T15:25:03+00:00",
   "local_cnki": {
-    "age_hours": 112.07,
+    "age_hours": 119.2,
     "count": 94,
     "fresh": false,
     "freshness_code": "stale",
@@ -40,7 +40,7 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-07T08:16:19+00:00",
+    "checked_at": "2026-12-07T15:20:49+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -90,7 +90,6 @@
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "Western Agricultural Economics Association",
           "usable_paths": [
-            "crossref",
             "openalex-recall"
           ]
         },
@@ -116,6 +115,15 @@
           ]
         },
         {
+          "journal": "Journal of Economic Behavior and Organization",
+          "journal_id": "journal-of-economic-behavior-and-organization",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
           "journal": "Quantitative Economics",
           "journal_id": "quantitative-economics",
           "next_action": "add or verify an independent fallback path",
@@ -129,7 +137,33 @@
           "journal_id": "journal-of-agricultural-and-resource-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
-            "crossref",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "管理世界",
+          "journal_id": "journal-379b4022ce",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "cn-journals",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "中国农村经济",
+          "journal_id": "journal-f69300dae2",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "cn-journals",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Economic Modelling",
+          "journal_id": "economic-modelling",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
             "openalex-recall"
           ]
         }
@@ -143,10 +177,10 @@
     },
     {
       "code": "missing_abstract_today",
-      "count": 1
+      "count": 4
     },
     {
-      "age_hours": 112.07,
+      "age_hours": 119.2,
       "code": "local_cnki_stale",
       "state": "stale"
     }
