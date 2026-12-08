@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 6
+    "needs_investigation": 13
   },
-  "checked_at": "2026-12-08T16:18:41.055954+08:00",
-  "source_health_degraded_count": 6,
+  "checked_at": "2026-12-08T17:04:11.735597+08:00",
+  "source_health_degraded_count": 13,
   "source_status_failures": [
     {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=2; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 20; Land Economics: 0; Land Use Policy: 40; European Review of Agricultural",
+      "category": "transient_network",
+      "sample_error": "partial_success failures=6; Econometrica: 0; American Economic Review: 13; Review of Economic Studies: 2; Journal of Political Economy: 2; Quarterly Journal of Economics: 1; Economic Journal: 2; Journ",
       "source": "crossref"
     },
     {
@@ -21,8 +21,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=87/122; Canadian Journal of Agricultural Economics: 13 via official-generated; Australian Journal of Agricultural and Resource Economics: 66 via official-generated; Applied Economic Perspectives",
+      "category": "needs_investigation",
+      "sample_error": "feeds=33/44; Journal of Economic History: 12 via configured; Journal of International Economics: 40 via official-generated; Journal of Finance: 34 via official-generated; Journal of Financial Economic",
       "source": "rss"
     },
     {
@@ -31,12 +31,32 @@
       "source": "working-paper:cepr-dp"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "category": "transient_network",
+      "sample_error": "TimeoutError: The read operation timed out",
+      "source": "working-paper:nber"
+    },
+    {
+      "category": "transient_network",
+      "sample_error": "partial_success failures=2; nber: TimeoutError: The read operation timed out; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR cu",
       "source": "working-papers"
     }
   ],
   "sources": [
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "econometrica",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "Econometrica",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -60,10 +80,55 @@
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": "needs_investigation",
+      "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-development-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Development Economics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-financial-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Financial Economics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-monetary-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Monetary Economics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -87,6 +152,36 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "review-of-financial-studies",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Review of Financial Studies",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "the-world-economy",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "The World Economy",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "theoretical-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Theoretical Economics",
@@ -102,11 +197,26 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "world-development",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "World Development",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-edcb877d78",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
       "source": "数量经济技术经济研究",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "cn-journals",
         "openalex-recall"
@@ -120,8 +230,8 @@
       "journal_id": "journal-379b4022ce",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
       "source": "管理世界",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "cn-journals",
         "openalex-recall"
@@ -130,7 +240,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 6
+    "degraded_source_failures": 7
   },
-  "total_degraded": 6
+  "total_degraded": 13
 }
