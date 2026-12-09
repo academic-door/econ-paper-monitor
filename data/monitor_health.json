@@ -1,26 +1,26 @@
 {
   "counts": {
     "duplicates": 0,
-    "external_sentinel_broader_relevant_candidates": 35,
+    "external_sentinel_broader_relevant_candidates": 43,
     "external_sentinel_econ_expand_candidates": 0,
-    "external_sentinel_missing": 0,
-    "external_sentinel_out_of_scope_references": 1,
+    "external_sentinel_missing": 1,
+    "external_sentinel_out_of_scope_references": 3,
     "formal_journal_missing": 0,
     "formal_journals": 106,
     "missing_abstract_today": 0,
     "missing_authors_today_journals": 0,
     "recent72_missing": 0,
-    "seen": 13692,
+    "seen": 13698,
     "source_crossref_only": 0,
-    "source_degraded": 12,
-    "source_healthy": 91,
+    "source_degraded": 11,
+    "source_healthy": 92,
     "today": 0
   },
   "date": "2026-12-10",
   "failures": [],
-  "generated_at": "2026-12-09T18:20:36+00:00",
+  "generated_at": "2026-12-09T23:38:15+00:00",
   "local_cnki": {
-    "age_hours": 170.13,
+    "age_hours": 175.42,
     "count": 94,
     "fresh": false,
     "freshness_code": "stale",
@@ -33,14 +33,14 @@
   "sentinel": {
     "checked_at": null,
     "counts": {
-      "broader_relevant_candidates": 35,
+      "broader_relevant_candidates": 43,
       "econ_expand_candidates": 0,
-      "formal_scope_missing": 0,
-      "out_of_scope_references": 1
+      "formal_scope_missing": 1,
+      "out_of_scope_references": 3
     }
   },
   "source_health": {
-    "checked_at": "2026-12-09T18:15:04+00:00",
+    "checked_at": "2026-12-09T23:37:11+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -177,15 +177,6 @@
           ]
         },
         {
-          "journal": "数量经济技术经济研究",
-          "journal_id": "journal-edcb877d78",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "cn-journals",
-            "openalex-recall"
-          ]
-        },
-        {
           "journal": "中国工业经济",
           "journal_id": "journal-bf2aa9381f",
           "next_action": "add or verify an independent fallback path",
@@ -221,9 +212,13 @@
       "count": 6
     },
     {
-      "age_hours": 170.13,
+      "age_hours": 175.42,
       "code": "local_cnki_stale",
       "state": "stale"
+    },
+    {
+      "code": "external_sentinel_formal_scope_missing",
+      "count": 1
     }
   ]
 }
