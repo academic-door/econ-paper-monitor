@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 8
+    "needs_investigation": 5
   },
-  "checked_at": "2026-12-10T14:29:30.455125+08:00",
-  "source_health_degraded_count": 8,
+  "checked_at": "2026-12-10T18:44:51.350458+08:00",
+  "source_health_degraded_count": 5,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=6; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 21; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
+      "sample_error": "partial_success failures=2; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 21; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
       "source": "crossref"
     },
     {
@@ -48,6 +48,7 @@
       "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
+        "crossref",
         "openalex-recall"
       ]
     },
@@ -63,21 +64,6 @@
       "status_source": null,
       "usable_paths": [
         "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "structural-change-and-economic-dynamics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Structural Change and Economic Dynamics",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     },
@@ -116,39 +102,9 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-f69300dae2",
+      "journal_id": "journal-ba9f46c919",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "中国农村经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-bf2aa9381f",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "中国工业经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-379b4022ce",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "管理世界",
+      "source": "经济研究",
       "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
@@ -161,5 +117,5 @@
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 8
+  "total_degraded": 5
 }
