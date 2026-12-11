@@ -16,10 +16,11 @@ def test_fairness_china_country_result():
     row = next(x for x in json.loads((ROOT / "data/daily/2026-09-07.json").read_text(encoding="utf-8")) if x.get("doi") == doi)
     assert row["title"] == "Fairness Across the World"
     assert row["journal_id"] == "quarterly-journal-of-economics"
-    assert override["china_related"] is True
+    assert override["china_related"] == "true"
     assert doi in override["china_reason"]
     original = deepcopy(row)
     apply_to_record(row, override)
+    assert row["china_related"] is True
     assert row["china_related_source"] == "manual"
     assert row["china_relevance_status"] == "confirmed"
     assert classify(row)[0] == "confirmed"
