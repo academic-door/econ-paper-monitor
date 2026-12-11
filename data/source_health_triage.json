@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 3
   },
-  "checked_at": "2026-12-12T03:04:16.217628+08:00",
+  "checked_at": "2026-12-12T04:20:56.826689+08:00",
   "source_health_degraded_count": 3,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=5; Journal of Finance: 7; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 10; Economic Development and Cultural Change: 2;",
+      "sample_error": "partial_success failures=4; Journal of Finance: 7; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 10; Economic Development and Cultural Change: 2;",
       "source": "crossref"
     },
     {
@@ -23,17 +23,22 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:economic-journal"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:european-review-of-agricultural-economics"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
       "category": "needs_investigation",
@@ -104,7 +109,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 10
+    "degraded_source_failures": 11
   },
   "total_degraded": 3
 }
