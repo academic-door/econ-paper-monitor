@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 3
+    "needs_investigation": 5
   },
-  "checked_at": "2026-12-12T06:14:36.305565+08:00",
-  "source_health_degraded_count": 3,
+  "checked_at": "2026-12-12T06:45:00.058159+08:00",
+  "source_health_degraded_count": 5,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Journal of Finance: 7; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 10; Economic Development and Cultural Change: 2;",
+      "sample_error": "partial_success failures=3; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 22; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
       "source": "crossref"
     },
     {
@@ -18,21 +18,26 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:applied-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:european-review-of-agricultural-economics"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
-      "source": "publisher-detail"
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-economic-design"
     },
     {
-      "category": "permanently_unavailable",
-      "sample_error": "feeds=33/46; Journal of International Economics: 40 via official-generated; Journal of Finance: 37 via official-generated; Journal of Financial Economics: 12 via official-generated; Review of Financia",
+      "category": "page_structure_change",
+      "sample_error": "feeds=87/120; European Review of Agricultural Economics: 2 via configured; Environmental and Resource Economics: 20 via configured; Canadian Journal of Agricultural Economics: 13 via official-generate",
       "source": "rss"
     },
     {
@@ -42,12 +47,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTPError: HTTP Error 504: Target not responding",
-      "source": "working-paper:nber"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "partial_success failures=2; nber: HTTPError: HTTP Error 504: Target not responding; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: C",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -57,13 +57,43 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "economic-modelling",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Economic Modelling",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
-      "status_category": "needs_investigation",
-      "status_source": "priority-toc:jare",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-economic-behavior-and-organization",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Economic Behavior and Organization",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -102,5 +132,5 @@
     "aligned": true,
     "degraded_source_failures": 9
   },
-  "total_degraded": 3
+  "total_degraded": 5
 }
