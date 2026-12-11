@@ -1,6 +1,6 @@
 {
   "abstracts": {
-    "available": 11531,
+    "available": 11532,
     "missing": 283,
     "missing_by_journal_top": {
       "American Economic Review": 4,
@@ -39,24 +39,24 @@
     "missing_recent_actionable": 21,
     "missing_recent_expected": 0,
     "missing_today": 0,
-    "total": 11814
+    "total": 11815
   },
   "authors": {
-    "available": 11796,
+    "available": 11797,
     "missing": 18,
     "missing_recent": 4,
     "missing_recent_actionable": 4,
     "missing_recent_expected": 0,
     "missing_today": 0,
     "missing_today_journals": 0,
-    "total": 11814
+    "total": 11815
   },
   "date_confidence": {
     "A": 7284,
     "B": 107,
-    "C": 3258,
+    "C": 3260,
     "D": 519,
-    "F": 646
+    "F": 645
   },
   "date_source_top": {
     "aea_current_issue": 28,
@@ -66,17 +66,17 @@
     "crossref_doi_elsevier_created_online": 770,
     "crossref_doi_published": 76,
     "crossref_doi_published_online": 443,
-    "crossref_elsevier_created_online": 797,
+    "crossref_elsevier_created_online": 801,
     "crossref_issue": 72,
-    "crossref_published_online": 610,
+    "crossref_published_online": 611,
     "iza_detail_month": 105,
     "nep_issue_date": 406,
     "openalex+crossref_crossvalidated": 432,
-    "openalex_publication_date": 87,
+    "openalex_publication_date": 84,
     "publisher_detail": 1363,
     "publisher_published_online": 190,
     "rss_description_online": 1544,
-    "rss_published": 3657,
+    "rss_published": 3658,
     "unknown": 578,
     "world_bank_detail_api": 103
   },
@@ -1814,19 +1814,18 @@
     "nonpaper_records": [],
     "source_type_errors": [],
     "today_cn_issue_only": [],
-    "today_low_confidence": [
+    "today_low_confidence": [],
+    "untranslated_recent": [
       {
         "date": "2026-12-11",
-        "date_confidence": "F",
-        "date_source": "sciencedirect_api_load_date",
-        "journal": "Land Use Policy",
+        "date_confidence": "A",
+        "date_source": "rss_published",
+        "journal": "Review of Financial Studies",
         "official_date": "2026-12-11",
         "source_issue": null,
-        "title": "How close are you? a multi-scale assessment of accessibility differentiation and built-Environment influences in Macau’s x-minute city",
-        "url": "https://www.sciencedirect.com/science/article/pii/S0264837726005351?dgcid=api_sd_search-api-endpoint"
-      }
-    ],
-    "untranslated_recent": [
+        "title": "U.S. Interest Rate Surprises and Currency Returns",
+        "url": "https://academic.oup.com/rfs/advance-article/doi/10.1093/rfs/hhag109/9214405?rss=1"
+      },
       {
         "date": "2026-12-11",
         "date_confidence": "A",
@@ -1869,8 +1868,8 @@
       },
       {
         "date": "2026-12-11",
-        "date_confidence": "F",
-        "date_source": "sciencedirect_api_load_date",
+        "date_confidence": "C",
+        "date_source": "crossref_elsevier_created_online",
         "journal": "Land Use Policy",
         "official_date": "2026-12-11",
         "source_issue": null,
@@ -1901,8 +1900,30 @@
   },
   "risk_signals": {
     "cnki_rss_today": [],
-    "crossref_created_today": [],
-    "crossref_fallback_today": []
+    "crossref_created_today": [
+      {
+        "date": "2026-12-11",
+        "date_confidence": "C",
+        "date_source": "crossref_elsevier_created_online",
+        "journal": "Land Use Policy",
+        "official_date": "2026-12-11",
+        "source_issue": null,
+        "title": "How close are you? a multi-scale assessment of accessibility differentiation and built-Environment influences in Macau’s x-minute city",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0264837726005351?dgcid=api_sd_search-api-endpoint"
+      }
+    ],
+    "crossref_fallback_today": [
+      {
+        "date": "2026-12-11",
+        "date_confidence": "C",
+        "date_source": "crossref_elsevier_created_online",
+        "journal": "Land Use Policy",
+        "official_date": "2026-12-11",
+        "source_issue": null,
+        "title": "How close are you? a multi-scale assessment of accessibility differentiation and built-Environment influences in Macau’s x-minute city",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0264837726005351?dgcid=api_sd_search-api-endpoint"
+      }
+    ]
   },
   "source_top": {
     "aea_toc": 211,
@@ -1911,7 +1932,7 @@
     "crossref": 5292,
     "priority_crossref_fallback": 144,
     "priority_toc": 64,
-    "rss": 2507,
+    "rss": 2508,
     "sciencedirect_search": 474,
     "unknown": 268,
     "working_papers": 2448
@@ -1920,8 +1941,8 @@
     "china_candidates": 310,
     "china_related_public": 1979,
     "cnki_rss_today": 0,
-    "crossref_created_today": 0,
-    "crossref_fallback_today": 0,
+    "crossref_created_today": 1,
+    "crossref_fallback_today": 1,
     "duplicates_by_url_or_doi": 0,
     "future_official_date_in_bucket": 0,
     "historical_records_in_bucket": 90,
@@ -1941,10 +1962,10 @@
     "missing_required_fields": 275,
     "nonpaper_records": 0,
     "recent_sample_records": 500,
-    "records": 11814,
+    "records": 11815,
     "source_type_errors": 0,
-    "today_journal_records": 10,
-    "today_records": 12,
+    "today_journal_records": 11,
+    "today_records": 13,
     "today_working_papers": 2
   }
 }
