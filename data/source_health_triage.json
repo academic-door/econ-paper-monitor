@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 3
   },
-  "checked_at": "2026-12-12T05:01:08.563777+08:00",
+  "checked_at": "2026-12-12T06:14:36.305565+08:00",
   "source_health_degraded_count": 3,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 22; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
+      "sample_error": "partial_success failures=4; Journal of Finance: 7; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 10; Economic Development and Cultural Change: 2;",
       "source": "crossref"
     },
     {
@@ -18,17 +18,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:applied-economics"
+      "source": "priority-toc:journal:european-review-of-agricultural-economics"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:economic-journal"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
+      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
     },
     {
       "category": "needs_investigation",
@@ -36,8 +31,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=87/120; European Review of Agricultural Economics: 2 via configured; Environmental and Resource Economics: 20 via configured; Canadian Journal of Agricultural Economics: 13 via official-generate",
+      "category": "permanently_unavailable",
+      "sample_error": "feeds=33/46; Journal of International Economics: 40 via official-generated; Journal of Finance: 37 via official-generated; Journal of Financial Economics: 12 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -47,7 +42,12 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "sample_error": "HTTPError: HTTP Error 504: Target not responding",
+      "source": "working-paper:nber"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "partial_success failures=2; nber: HTTPError: HTTP Error 504: Target not responding; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: C",
       "source": "working-papers"
     }
   ],
@@ -60,8 +60,8 @@
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": "needs_investigation",
+      "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
         "openalex-recall"
