@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 5
+    "needs_investigation": 4
   },
-  "checked_at": "2026-12-11T16:28:13.127792+08:00",
-  "source_health_degraded_count": 5,
+  "checked_at": "2026-12-11T18:47:42.222558+08:00",
+  "source_health_degraded_count": 4,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=2; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 22; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
+      "sample_error": "partial_success failures=4; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 22; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
       "source": "crossref"
     },
     {
@@ -17,12 +17,12 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
+      "sample_error": "attempted=19; seen Applied Economics: abstract-route-missing; seen Structural Change and Economic Dynamics: abstract-route-missing; seen 管理世界: abstract-route-missing; 2026-12-11 Economics Letters: abs",
       "source": "publisher-detail"
     },
     {
       "category": "page_structure_change",
-      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 13 via official-generated; Australian Journal of Agricultural and Resource Economics: 66 via official-generated; Applied Economic Perspectives",
+      "sample_error": "feeds=87/122; Canadian Journal of Agricultural Economics: 13 via official-generated; Australian Journal of Agricultural and Resource Economics: 66 via official-generated; Applied Economic Perspectives",
       "source": "rss"
     },
     {
@@ -57,11 +57,11 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "quantitative-economics",
+      "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
-      "source": "Quantitative Economics",
-      "status_category": null,
-      "status_source": null,
+      "source": "Land Economics",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -72,13 +72,13 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "structural-change-and-economic-dynamics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Structural Change and Economic Dynamics",
+      "journal_id": "quantitative-economics",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "Quantitative Economics",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "rss",
+        "crossref",
         "openalex-recall"
       ]
     },
@@ -96,26 +96,11 @@
         "crossref",
         "openalex-recall"
       ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-f69300dae2",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "中国农村经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
     }
   ],
   "status_json": {
     "aligned": true,
     "degraded_source_failures": 6
   },
-  "total_degraded": 5
+  "total_degraded": 4
 }
