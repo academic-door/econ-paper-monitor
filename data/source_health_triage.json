@@ -2,23 +2,18 @@
   "categories": {
     "needs_investigation": 4
   },
-  "checked_at": "2026-12-12T13:24:02.631583+08:00",
+  "checked_at": "2026-12-12T14:29:27.540549+08:00",
   "source_health_degraded_count": 4,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=5; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 22; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
+      "sample_error": "partial_success failures=7; Journal of Finance: 7; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 11; Economic Development and Cultural Change: 2;",
       "source": "crossref"
     },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:applied-economics"
     },
     {
       "category": "needs_investigation",
@@ -33,21 +28,21 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
-      "source": "priority-toc:journal:review-of-economic-studies"
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-economic-design"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "attempted=4; 2026-12-12 Land Use Policy: abstract-route-missing; 2026-12-12 Journal of Econometrics: abstract-route-missing; 2026-12-12 Journal of Development Economics: abstract-route-missing; seen 管",
+      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=87/120; European Review of Agricultural Economics: 2 via configured; Environmental and Resource Economics: 20 via configured; Canadian Journal of Agricultural Economics: 13 via official-generate",
+      "category": "permanently_unavailable",
+      "sample_error": "feeds=33/46; Journal of International Economics: 40 via official-generated; Journal of Finance: 37 via official-generated; Journal of Financial Economics: 12 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -62,7 +57,7 @@
     },
     {
       "category": "transient_network",
-      "sample_error": "partial_success failures=2; nber: TimeoutError: The read operation timed out; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; rep",
+      "sample_error": "partial_success failures=2; nber: TimeoutError: The read operation timed out; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR cu",
       "source": "working-papers"
     }
   ],
@@ -75,8 +70,8 @@
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": "needs_investigation",
+      "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -130,7 +125,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 12
+    "degraded_source_failures": 11
   },
   "total_degraded": 4
 }
