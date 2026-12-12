@@ -1,10 +1,15 @@
 {
   "categories": {
-    "needs_investigation": 3
+    "needs_investigation": 4
   },
-  "checked_at": "2026-12-13T02:19:18.946191+08:00",
-  "source_health_degraded_count": 3,
+  "checked_at": "2026-12-13T03:34:48.427120+08:00",
+  "source_health_degraded_count": 4,
   "source_status_failures": [
+    {
+      "category": "needs_investigation",
+      "sample_error": "partial_success successful=5/6; 中国农村经济: 9; 世界经济: 7; 经济研究: 11; 管理世界: 7; 中国工业经济: 0; 数量经济技术经济研究: 9",
+      "source": "cn-journals"
+    },
     {
       "category": "rate_limited",
       "sample_error": "partial_success failures=4; Journal of Finance: 8; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 11; Economic Development and Cultural Change: 2;",
@@ -14,6 +19,16 @@
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:european-review-of-agricultural-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
@@ -76,6 +91,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-economic-behavior-and-organization",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Economic Behavior and Organization",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Land Economics",
@@ -89,7 +119,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 7
+    "degraded_source_failures": 10
   },
-  "total_degraded": 3
+  "total_degraded": 4
 }
