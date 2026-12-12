@@ -31414,7 +31414,7 @@
       "available_online": "2026-08-06",
       "china_relevance_status": "none",
       "date_confidence": "C",
-      "date_source": "openalex+crossref_crossvalidated",
+      "date_source": "crossref_elsevier_created_online",
       "detail_key": "natural-disasters-and-early-child-development-evidence-from-an-earthquake-4b6c34f1e2cf",
       "detected_at": "2026-09-16T09:30:22+00:00",
       "doi": "10.1016/j.econedurev.2026.102817",
@@ -58885,8 +58885,8 @@
       "authors_status_code": "available",
       "available_online": "2026-12-11",
       "china_relevance_status": "none",
-      "date_confidence": "A",
-      "date_source": "elsevier_article_api",
+      "date_confidence": "C",
+      "date_source": "crossref_elsevier_created_online",
       "detail_key": "retirement-wealth-targets-floors-versus-triggers-ad660ac1d8ff",
       "detected_at": "2026-12-11T20:57:57+00:00",
       "doi": "10.1016/j.econmod.2026.107975",
@@ -58991,8 +58991,8 @@
       "china_related_source": "rule",
       "china_relevance_reason": "标题、摘要或元数据包含中国相关关键词",
       "china_relevance_status": "confirmed",
-      "date_confidence": "A",
-      "date_source": "elsevier_article_api",
+      "date_confidence": "C",
+      "date_source": "crossref_elsevier_created_online",
       "detail_key": "digital-technology-flexible-employment-and-wage-gap-evidence-from-china-bb837882722d",
       "detected_at": "2026-12-11T16:36:05+00:00",
       "doi": "10.1016/j.econmod.2026.107982",
@@ -118366,10 +118366,11 @@
       "url": "https://doi.org/10.1016/j.jdeveco.2026.103974"
     },
     "doi:10.1016/j.jdeveco.2026.103983": {
-      "abstract_completeness": "missing",
+      "abstract": "This paper examines the impact of a major decentralisation reform–the Panchayats Extension to Scheduled Areas Act (PESA)–on maternal healthcare utilisation among India’s indigenous Scheduled Tribes (STs). PESA institutionalised local governance in tribal-majority districts, mandating political reservation for STs and granting local councils authority over public services. Exploiting the staggered implementation of PESA across states and comparing ST women in tribal-majority and minority districts within states in a difference-in-difference framework, we find that the reform significantly increased antenatal care uptake, particularly through greater reliance on public facilities. However, we find no effect on institutional deliveries, likely due to persistent traditional norms around childbirth. We show that these improvements are not driven by health infrastructure expansion but by increased engagement with and trust in government health services. Our findings highlight how decentralisation combined with political inclusion can improve public service utilisation among historically marginalised groups.",
+      "abstract_completeness": "full",
       "abstract_enrichment_status": "abstract-route-missing",
-      "abstract_status": "摘要暂未公开，系统将自动重试",
-      "abstract_status_code": "missing_retry",
+      "abstract_source": "elsevier_article_api_full",
+      "abstract_status_code": "available",
       "authors": [
         "Bharti Nandwani",
         "Ishita Varma"
@@ -118377,8 +118378,8 @@
       "authors_status_code": "available",
       "available_online": "2026-12-11",
       "china_relevance_status": "none",
-      "date_confidence": "C",
-      "date_source": "crossref_elsevier_created_online",
+      "date_confidence": "A",
+      "date_source": "elsevier_article_api",
       "detail_key": "decentralisation-political-inclusion-and-healthcare-utilisation-evidence-from-india-s-pe-fe6734b8a9be",
       "detected_at": "2026-12-12T01:20:05+00:00",
       "doi": "10.1016/j.jdeveco.2026.103983",
@@ -118399,10 +118400,26 @@
       "journal_short": "JDE",
       "official_date_status": "available",
       "pii": "S030438782600266X",
-      "published_online": "2026-12-12",
+      "published_online": "2026-12-11",
       "publisher": "Elsevier BV",
       "raw_data": {
-        "crossref_date_source": "crossref_elsevier_created_online"
+        "crossref_date_source": "crossref_elsevier_created_online",
+        "date_evidence": [
+          {
+            "available_online": "2026-12-12",
+            "date_confidence": "C",
+            "date_source": "crossref_doi_elsevier_created_online",
+            "published_online": "2026-12-12",
+            "source": "crossref-doi"
+          },
+          {
+            "available_online": "2026-12-11",
+            "date_confidence": "A",
+            "date_source": "elsevier_article_api",
+            "published_online": "2026-12-11",
+            "source": "elsevier-article-api"
+          }
+        ]
       },
       "source": "crossref",
       "source_type": "journal",
@@ -129017,15 +129034,15 @@
       "abstract_status_code": "available",
       "authors": [
         "Manuel Barrón",
-        "María Pía Basurto",
-        "Juan F. Castro",
-        "Román A. Zárate"
+        "Maria Pía Basurto",
+        "Juan Castro",
+        "Román Andrés Zárate"
       ],
       "authors_status_code": "available",
       "available_online": "2026-12-10",
       "china_relevance_status": "none",
       "date_confidence": "C",
-      "date_source": "crossref_doi_elsevier_created_online",
+      "date_source": "openalex_publication_date",
       "detail_key": "gender-stereotypes-and-peer-recognition-6d5772eb87a1",
       "detected_at": "2026-12-10T04:35:17+00:00",
       "doi": "10.1016/j.jebo.2026.107863",
@@ -129056,6 +129073,19 @@
             "date_source": "crossref_doi_elsevier_created_online",
             "published_online": "2026-12-10",
             "source": "crossref-doi"
+          },
+          {
+            "available_online": "2026-12-10",
+            "date_confidence": "C",
+            "date_source": "openalex_publication_date",
+            "published_online": "2026-12-10",
+            "source": "openalex"
+          },
+          {
+            "source": "semantic-scholar"
+          },
+          {
+            "source": "elsevier-article-api"
           }
         ]
       },
@@ -134129,10 +134159,11 @@
       "url": "https://doi.org/10.1016/j.jeconom.2026.106359"
     },
     "doi:10.1016/j.jeconom.2026.106366": {
-      "abstract_completeness": "missing",
+      "abstract": "Spatial autoregressive (SAR) models cannot generally be estimated using ordinary least squares given the simultaneity that results from interactions among individuals. Instead, two-stage least squares (Kelejian and Prucha, 1998; Lee, 2003; Bramoullé et al., 2009), generalized method of moments (Liu et al., 2010), or (quasi-)maximum likelihood (Lee, 2004) approaches are used. In this article, we propose a semiparametrically efficient estimator, based on the Local Asymptotic Normality theory of Le Cam (1960) and the rank-and-sign semiparametric approach developed by Hallin et al. (2006, 2008). Monte Carlo simulations show that the suggested estimator outperforms existing estimators when the error distribution departs markedly from normality, in particular for heavy-tailed, asymmetric or multimodal distributions. A trade regression from Behrens et al. (2012) (used differently from the original paper) is mobilized to illustrate how empirical findings might be affected when the Gaussian distribution is not imposed.",
+      "abstract_completeness": "full",
       "abstract_enrichment_status": "abstract-route-missing",
-      "abstract_status": "摘要暂未公开，系统将自动重试",
-      "abstract_status_code": "missing_retry",
+      "abstract_source": "elsevier_article_api_full",
+      "abstract_status_code": "available",
       "authors": [
         "Issa-Mbenard Dabo",
         "Sophie Dabo-Niang",
@@ -199093,10 +199124,11 @@
       "url": "https://doi.org/10.1016/j.landusepol.2026.108462"
     },
     "doi:10.1016/j.landusepol.2026.108463": {
-      "abstract_completeness": "missing",
+      "abstract": "Agricultural-water heritage systems are increasingly exposed to climate-related pressures, yet existing vulnerability assessments often treat cultural heritage, hydrological risk, and local adaptive practice as separate domains. This study assesses the climate vulnerability of agricultural-water heritage in the Yangtze and Mekong deltas within a four-dimensional analytical framework comprising climate exposure, socio-hydrological sensitivity, adaptive capacity, and cultural-heritage resilience. Using 327 one-kilometer grid units covering 46 core heritage sites, the analysis integrates meteorological records, remote-sensing indicators, nighttime-light data, mobile-signaling information, statistical data, and heritage-management records. The results show clear regional differences in dominant stressors. The Yangtze River Delta is mainly affected by heat stress and intensive human use, while the Mekong Delta shows higher vulnerability related to hydrological disasters, ecological degradation, and salinity-related pressures. Traditional ecological knowledge is associated with lower system sensitivity, suggesting that local water-management practices may help reduce the translation of climate exposure into vulnerability. The policy-response analysis shows the strongest raw associations at the three- to four-year lags, but these do not remain statistically significant after multiplicity adjustment and are therefore interpreted as an exploratory temporal pattern. The study contributes by contextualizing climate-vulnerability assessment for living agricultural-water heritage systems and by showing how environmental stress, community practice, and institutional response jointly shape regional vulnerability. The findings support more differentiated adaptation strategies for deltaic heritage landscapes.",
+      "abstract_completeness": "full",
       "abstract_enrichment_status": "abstract-route-missing",
-      "abstract_status": "摘要暂未公开，系统将自动重试",
-      "abstract_status_code": "missing_retry",
+      "abstract_source": "elsevier_article_api_full",
+      "abstract_status_code": "available",
       "authors": [
         "Chao Chen"
       ],
@@ -215611,8 +215643,8 @@
       "authors_status_code": "available",
       "available_online": "2026-12-11",
       "china_relevance_status": "none",
-      "date_confidence": "C",
-      "date_source": "crossref_elsevier_created_online",
+      "date_confidence": "A",
+      "date_source": "elsevier_article_api",
       "detail_key": "corrigendum-to-deforestation-in-the-colombian-amazon-biome-socioeconomic-and-socio-envir-d6ca66f7de53",
       "detected_at": "2026-12-11T20:55:18+00:00",
       "doi": "10.1016/j.worlddev.2026.107636",
@@ -223128,8 +223160,8 @@
       "authors_status_code": "available",
       "available_online": "2026-12-11",
       "china_relevance_status": "none",
-      "date_confidence": "A",
-      "date_source": "publisher_meta:citation_online_date",
+      "date_confidence": "C",
+      "date_source": "crossref_published_online",
       "detail_key": "machine-forecast-disagreement-in-the-cryptocurrency-market-6f79f740e1ca",
       "detected_at": "2026-12-11T10:44:08+00:00",
       "doi": "10.1017/s0022109026103408",
@@ -223273,8 +223305,8 @@
       "authors_status_code": "available",
       "available_online": "2026-12-11",
       "china_relevance_status": "none",
-      "date_confidence": "A",
-      "date_source": "publisher_meta:citation_online_date",
+      "date_confidence": "C",
+      "date_source": "crossref_published_online",
       "detail_key": "power-tussle-hedge-fund-activists-and-short-sellers-ac7a5104ae94",
       "detected_at": "2026-12-11T16:40:46+00:00",
       "doi": "10.1017/s0022109026103445",
@@ -223610,8 +223642,8 @@
       "authors_status_code": "available",
       "available_online": "2026-12-11",
       "china_relevance_status": "none",
-      "date_confidence": "A",
-      "date_source": "publisher_meta:citation_online_date",
+      "date_confidence": "C",
+      "date_source": "crossref_published_online",
       "detail_key": "political-affiliation-and-media-distrust-evidence-from-stock-market-investors-corrigendu-8a6a093b45ac",
       "detected_at": "2026-12-11T10:44:08+00:00",
       "doi": "10.1017/s0022109026103548",
@@ -280688,7 +280720,7 @@
       "china_relevance_reason": "标题、摘要或元数据包含中国相关关键词",
       "china_relevance_status": "confirmed",
       "date_confidence": "C",
-      "date_source": "openalex+crossref_crossvalidated",
+      "date_source": "crossref_published_online",
       "detail_key": "unveiling-the-u-shaped-curve-how-digital-transformation-reshapes-banks-esg-performance-i-8505d22702a6",
       "detected_at": "2026-12-10T10:37:15+00:00",
       "doi": "10.1080/00036846.2026.2776235",
@@ -280731,6 +280763,64 @@
       "title_zh": "揭示U型曲线：数字化转型如何重塑中国银行的ESG表现",
       "translation_status": "title_translated_cached",
       "url": "https://doi.org/10.1080/00036846.2026.2776235"
+    },
+    "doi:10.1080/00036846.2026.2776236": {
+      "abstract_completeness": "missing",
+      "abstract_enrichment_status": "abstract-route-missing",
+      "abstract_status": "摘要暂未公开，系统将自动重试",
+      "abstract_status_code": "missing_retry",
+      "authors": [
+        "Wenwen Li",
+        "Zixuan Xia",
+        "Zhilun Jiao"
+      ],
+      "authors_status_code": "available",
+      "available_online": "2026-12-11",
+      "china_relevance_reason": "2 位疑似中文姓名作者，且题名或元数据包含中国研究常见主题词，需要 AI 确认",
+      "china_relevance_status": "candidate",
+      "date_confidence": "C",
+      "date_source": "crossref_doi_published_online",
+      "detail_key": "farther-from-the-ai-frontier-closer-to-stability-the-ai-application-gap-threat-rigidity-6b2f0092d7fa",
+      "detected_at": "2026-12-12T05:12:25+00:00",
+      "doi": "10.1080/00036846.2026.2776236",
+      "fields": [
+        "applied_empirical"
+      ],
+      "first_seen": "2026-12-12T05:12:25+00:00",
+      "id": "doi:10.1080/00036846.2026.2776236",
+      "identity_aliases": [
+        "10.1080/00036846.2026.2776236",
+        "farther-from-the-ai-frontier-closer-to-stability-the-ai-application-gap-threat-rigidity-6b2f0092d7fa",
+        "https://doi.org/10.1080/00036846.2026.2776236"
+      ],
+      "issue_date": "2026-12-11",
+      "journal": "Applied Economics",
+      "journal_id": "applied-economics",
+      "journal_short": "AE",
+      "official_date_status": "available",
+      "published_online": "2026-12-11",
+      "publisher": "Informa UK Limited",
+      "raw_data": {
+        "crossref_date_source": "crossref_published_online",
+        "date_evidence": [
+          {
+            "available_online": "2026-12-11",
+            "date_confidence": "C",
+            "date_source": "crossref_doi_published_online",
+            "published_online": "2026-12-11",
+            "source": "crossref-doi"
+          },
+          {
+            "source": "semantic-scholar"
+          }
+        ]
+      },
+      "source": "crossref",
+      "source_type": "journal",
+      "source_url": "https://api.crossref.org",
+      "title": "Farther from the AI frontier, closer to stability? The AI application gap, threat rigidity, and supply chain stability",
+      "translation_status": "missing_abstract",
+      "url": "https://doi.org/10.1080/00036846.2026.2776236"
     },
     "doi:10.1080/00036846.2026.2776239": {
       "abstract": "This paper examines whether cross-border digital connectivity reshapes production offshoring amid the restructuring of global value chains. Using country-industry panel data from 2013 to 2022, it exploits the commissioning of the Asia-Africa-Europe-1 (AAE-1) submarine cable as a quasi-natural experiment. The results show that AAE-1 connectivity significantly increases production offshoring towards connected partner economies. Mechanism analyses indicate that this effect operates through lower cross-border transaction costs and reduced information frictions. The effect is stronger in economies with weaker domestic digital infrastructure, but diminishes with lower bilateral political trust and greater geographic distance. Across industries, a significant positive effect is also observed in more digital-intensive sectors. These findings show that cross-border digital connectivity can reorganize production offshoring, although its effects remain constrained by institutional and spatial frictions. The paper identifies submarine cable connectivity as a critical infrastructure condition for the deeper integration of emerging economies into regional production networks.",
@@ -509260,6 +509350,52 @@
       "translation_status": "abstract_translated",
       "url": "https://cepr.org/publications/dp8174"
     },
+    "url:2bf05731b5d5faa5": {
+      "abstract": "Using a fundamental value pricing equation for an asset which may have unobserved, time-varying, yields and crash risks, we provide a technique to identify parameters consistent with the fundamental value equation. These parameters provide a conservative semi-parametric test for bubbles. Our test performs well for benchmark examples that bubble tests based on unit roots or explosive behavior find hard to identify. It is also informative about the likelihood of a major crash after large price runups. Our test suggests the presence of a bubble for several major cryptocurrencies, including Ethereum, at risk adjusted discount rates above 50% per year.",
+      "abstract_completeness": "full",
+      "abstract_enrichment_status": "available",
+      "abstract_source": "jfqa_forthcoming_official:content_encoded",
+      "abstract_status_code": "available",
+      "authors": [
+        "Rustam Ibragimov",
+        "Christine A. Parlour",
+        "and Johan Walden"
+      ],
+      "authors_status_code": "available",
+      "available_online": "2026-12-08",
+      "china_relevance_status": "none",
+      "date_confidence": "A",
+      "date_source": "rss_published",
+      "detail_key": "fundamental-value-and-bubbles-identifying-mispricing-in-cryptocurrencies-and-other-novel-2bf05731b5d5",
+      "detected_at": "2026-12-12T05:09:48+00:00",
+      "doi": null,
+      "fields": [
+        "finance"
+      ],
+      "first_seen": "2026-12-12T05:09:48+00:00",
+      "id": "url:2bf05731b5d5faa5",
+      "identity_aliases": [
+        "fundamental-value-and-bubbles-identifying-mispricing-in-cryptocurrencies-and-other-novel-2bf05731b5d5",
+        "https://jfqa.org/2026/12/08/fundamental-value-and-bubbles-identifying-mispricing-in-cryptocurrencies-and-other-novel-assets/"
+      ],
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "journal_id": "journal-of-financial-and-quantitative-analysis",
+      "journal_short": "JFQA",
+      "official_date_status": "available",
+      "publisher": "Cambridge University Press",
+      "raw_data": {
+        "pii": null,
+        "publication_stage": "jfqa_forthcoming",
+        "rss_feed_url": "https://jfqa.org/category/forthcoming-articles/feed/",
+        "rss_guid": "https://jfqa.org/?p=10906"
+      },
+      "source": "rss",
+      "source_type": "journal",
+      "source_url": "https://jfqa.org/category/forthcoming-articles/feed/",
+      "title": "Fundamental Value and Bubbles: Identifying Mispricing in Cryptocurrencies and Other Novel Assets",
+      "translation_status": "missing_abstract",
+      "url": "https://jfqa.org/2026/12/08/fundamental-value-and-bubbles-identifying-mispricing-in-cryptocurrencies-and-other-novel-assets/"
+    },
     "url:2bf6dcbd58ab6fb8": {
       "abstract": "We propose a model for network-mediated interactions incorporating higher-order relationships such as triadic interactions. The marginal utility of an individual's action depends explicitly on endogenous actions of multiple units. Conditions ensuring a unique Nash equilibrium are derived using a variational inequality approach. We estimate the model parameters via maximum likelihood and derive their large sample properties. Applying our model to data from a primary school teamwork experiment in China, we find that the peer effects associated with externally assigned teammates vary depending on preexisting friendship networks. The teamwork intervention enhances peer influence on attitudes while diminishing academic competition among students.",
       "abstract_completeness": "full",
@@ -548891,6 +549027,47 @@
       "title_zh": "伊斯坦布尔鲜花拍卖：速度之需",
       "translation_status": "title_translated_cached",
       "url": "https://www.sciencedirect.com/science/article/pii/S0899825626000394?dgcid=rss_sd_all"
+    },
+    "url:57a5752b8bf5919e": {
+      "abstract": "Conflicts move inflation expectations in countries far from the fighting. This column shows that how central banks read those expectations in their professional-forecaster consensus depends on who produces it. Across eight conflict episodes between 2014 and 2026, forecasters who already cover the conflict country revise their inflation forecasts for other countries by 0.2 to 0.3 percentage points less than forecasters who do not. Because coverage of any given conflict country is thin and unevenly distributed, the consensus can inherit an upward bias after such episodes, largest where bilateral exposure is high and coverage is thinnest. Taken at face value, it would point to more tightening than the underlying shock warrants.",
+      "abstract_completeness": "full",
+      "abstract_status_code": "available",
+      "authors": [
+        "Francesco Grigoli, Bertrand Gruss"
+      ],
+      "authors_status_code": "available",
+      "available_online": "2026-12-12",
+      "china_relevance_status": "none",
+      "date_confidence": "A",
+      "date_source": "rss_published",
+      "detail_key": "forecaster-networks-and-the-inflation-expectations-central-banks-read-57a5752b8bf5",
+      "detected_at": "2026-12-12T05:22:57+00:00",
+      "doi": null,
+      "fields": [
+        "macro",
+        "finance",
+        "trade",
+        "development"
+      ],
+      "first_seen": "2026-12-12T05:22:57+00:00",
+      "id": "url:57a5752b8bf5919e",
+      "identity_aliases": [
+        "forecaster-networks-and-the-inflation-expectations-central-banks-read-57a5752b8bf5",
+        "https://cepr.org/voxeu/columns/forecaster-networks-and-inflation-expectations-central-banks-read"
+      ],
+      "journal": "VoxEU / CEPR Columns",
+      "journal_id": "source-voxeu-cepr-columns",
+      "official_date_status": "available",
+      "published_online": "2026-12-12",
+      "publisher": "VoxEU / CEPR Columns",
+      "series": "VoxEU / CEPR Columns",
+      "source": "working_papers",
+      "source_id": "voxeu-cepr-columns",
+      "source_name": "VoxEU / CEPR Columns",
+      "source_type": "policy_commentary",
+      "source_url": "https://cepr.org/rss/vox-content",
+      "title": "Forecaster networks and the inflation expectations central banks read",
+      "url": "https://cepr.org/voxeu/columns/forecaster-networks-and-inflation-expectations-central-banks-read"
     },
     "url:57ae4e53006d6681": {
       "abstract": "This paper incorporates labor market inactivity and long-term unemployment into the framework of optimal redistributive taxation. We examine how a combination of education policy, public employment programs, unemployment benefits, and optimal income taxation can effectively address both redistributive goals and the persistent challenges of long-term unemployment. Our analysis shows that the second-best optimal policy typically implies overprovision of education compared with a policy rule that reflects only direct marginal benefits and costs. At the same time, public employment programs and unemployment benefits tend to be underprovided. Using numerical simulations, we illustrate how this policy mix adapts to varying preferences for redistribution, productivity disparities, and the proportion of individuals at risk of long-term unemployment.",
@@ -605152,6 +605329,48 @@
       "translation_status": "title_translated_cached",
       "url": "https://cepr.org/publications/dp21991"
     },
+    "url:94899371107f1c50": {
+      "abstract": "Commodity prices have become more volatile, and around two-thirds of emerging market and developing economies depend on fiscal revenue from commodity exports. This column analyses how fiscal policy responds to global commodity price swings. A 1% rise in commodity prices increases government revenues by about 0.3% in the same year, while spending catches up over five years, turning fiscal policy procyclical. Sovereign wealth funds and fiscal rules help restrain spending over longer commodity cycles but do less to stop governments spending windfalls after short-lived price shocks. Fiscal frameworks need to be better designed and more strongly enforced.",
+      "abstract_completeness": "full",
+      "abstract_status_code": "available",
+      "authors": [
+        "Francisco Arroyo Marioli, Bram Gootjes, Garima Vasishtha"
+      ],
+      "authors_status_code": "available",
+      "available_online": "2026-12-12",
+      "china_relevance_reason": "工作论文摘要包含中国研究常见主题词，需要 AI 确认",
+      "china_relevance_status": "candidate",
+      "date_confidence": "A",
+      "date_source": "rss_published",
+      "detail_key": "the-effects-of-commodity-price-shocks-and-cycles-on-fiscal-policy-in-commodity-exporters-94899371107f",
+      "detected_at": "2026-12-12T05:22:57+00:00",
+      "doi": null,
+      "fields": [
+        "macro",
+        "finance",
+        "trade",
+        "development"
+      ],
+      "first_seen": "2026-12-12T05:22:57+00:00",
+      "id": "url:94899371107f1c50",
+      "identity_aliases": [
+        "https://cepr.org/voxeu/columns/effects-commodity-price-shocks-and-cycles-fiscal-policy-commodity-exporters",
+        "the-effects-of-commodity-price-shocks-and-cycles-on-fiscal-policy-in-commodity-exporters-94899371107f"
+      ],
+      "journal": "VoxEU / CEPR Columns",
+      "journal_id": "source-voxeu-cepr-columns",
+      "official_date_status": "available",
+      "published_online": "2026-12-12",
+      "publisher": "VoxEU / CEPR Columns",
+      "series": "VoxEU / CEPR Columns",
+      "source": "working_papers",
+      "source_id": "voxeu-cepr-columns",
+      "source_name": "VoxEU / CEPR Columns",
+      "source_type": "policy_commentary",
+      "source_url": "https://cepr.org/rss/vox-content",
+      "title": "The effects of commodity price shocks and cycles on fiscal policy in commodity exporters",
+      "url": "https://cepr.org/voxeu/columns/effects-commodity-price-shocks-and-cycles-fiscal-policy-commodity-exporters"
+    },
     "url:9494178ed596d4ab": {
       "abstract": "The currency of invoicing in international trade is central for the international transmission of shocks and macroeconomic policies. Using a new dataset on currency invoicing for Belgian firms, we analyze how firms make their currency choice, for both exports and imports, and the implications of this choice for exchange rate pass-through into prices and quantities. We derive our estimating equations from a theoretical framework that features variable markups, international input sourcing, and staggered price setting with endogenous currency choice, and also allowing for the dominant currency choice. Our structural specification provides a new test of the allocative consequences of nominal rigidities, by estimating the treatment effect of foreign-currency price stickiness on the dynamic response of prices and quantities to exchange rate changes, controlling for the endogeneity of the firm's currency choice. We show that flexible-price determinants of exchange rate pass-through are also the key firm characteristics that determine currency choice. In particular, small non-importing firms tend to price their exports in euros (producer currency) and exhibit close to complete exchange-rate pass-through into destination prices at all horizons. In contrast, large import-intensive firms tend to denominate their exports in foreign currencies, and especially in the US dollar, exhibiting a lower pass-through of the euro-destination exchange rate and a pronounced sensitivity to the dollar-destination exchangerate. Finally, the effects of foreign-currency price stickiness are still significant beyond the one-year horizon, but gradually dissipate in the long run, consistent with sticky price models of currency choice.",
       "abstract_completeness": "full",
@@ -610369,7 +610588,7 @@
       "available_online": "2026-12-10",
       "china_relevance_status": "none",
       "date_confidence": "C",
-      "date_source": "openalex+crossref_crossvalidated",
+      "date_source": "crossref_published_online",
       "detail_key": "managerial-incentives-and-share-repurchase-decisions-evidence-from-global-board-reforms-9a4749fb2959",
       "detected_at": "2026-11-03T10:28:59+00:00",
       "doi": "10.1017/s0022109026103627",
@@ -630245,7 +630464,6 @@
       ],
       "authors_status_code": "available",
       "available_online": "2026-06-15",
-      "china_relevance_reason": "摘要仅出现一次中国相关表述，需确认中国是否为核心研究对象",
       "china_relevance_status": "none",
       "date_confidence": "D",
       "date_source": "nep_issue_date",
@@ -681138,6 +681356,52 @@
       "translation_status": "title_translated",
       "url": "https://www.sciencedirect.com/science/article/pii/S0140988326003464?dgcid=rss_sd_all"
     },
+    "url:ea0f5b28ca2c72e8": {
+      "abstract": "This study examines how clarifying legal protection for design rights, which protects the visual form of products, affects the value of novel designs and corporate operations. Before 2008, legal ambiguity limited protection for complex designs (those with more detailed features). We show that following the 2008 Egyptian Goddess v. Swisa decision that clarified the law, complex designs increased in value, became less likely to be imitated, and were more likely to succeed in litigation. Moreover, firms with more complex designs experienced higher market valuation and profitability, and they were more exploratory with respect to new products and patents.",
+      "abstract_completeness": "full",
+      "abstract_enrichment_status": "available",
+      "abstract_source": "jfqa_forthcoming_official:content_encoded",
+      "abstract_status_code": "available",
+      "authors": [
+        "Tian Chan",
+        "Po-Hsuan Hsu",
+        "and Kevin Tseng"
+      ],
+      "authors_status_code": "available",
+      "available_online": "2026-12-09",
+      "china_relevance_status": "none",
+      "date_confidence": "A",
+      "date_source": "rss_published",
+      "detail_key": "the-value-of-legal-protection-for-novel-designs-ea0f5b28ca2c",
+      "detected_at": "2026-12-12T05:09:48+00:00",
+      "doi": null,
+      "fields": [
+        "finance"
+      ],
+      "first_seen": "2026-12-12T05:09:48+00:00",
+      "id": "url:ea0f5b28ca2c72e8",
+      "identity_aliases": [
+        "https://jfqa.org/2026/12/09/the-value-of-legal-protection-for-novel-designs/",
+        "the-value-of-legal-protection-for-novel-designs-ea0f5b28ca2c"
+      ],
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "journal_id": "journal-of-financial-and-quantitative-analysis",
+      "journal_short": "JFQA",
+      "official_date_status": "available",
+      "publisher": "Cambridge University Press",
+      "raw_data": {
+        "pii": null,
+        "publication_stage": "jfqa_forthcoming",
+        "rss_feed_url": "https://jfqa.org/category/forthcoming-articles/feed/",
+        "rss_guid": "https://jfqa.org/?p=10899"
+      },
+      "source": "rss",
+      "source_type": "journal",
+      "source_url": "https://jfqa.org/category/forthcoming-articles/feed/",
+      "title": "The Value of Legal Protection for Novel Designs",
+      "translation_status": "missing_abstract",
+      "url": "https://jfqa.org/2026/12/09/the-value-of-legal-protection-for-novel-designs/"
+    },
     "url:ea27b1d472b74dff": {
       "abstract": "Recognizing that macroeconomic conditions determine aggregate trade imbalances, can tariffs eliminate bilateral trade deficits? The Balanced Trade Tariff Index (BTTI) is introduced as the uniform tariff that closes bilateral deficits while holding macroeconomic conditions fixed. The BTTI depends on bilateral, product-level import demand elasticities estimated using a translog GDP function applied to data from seven major economies. The novel elasticity estimates vary widely across importers, exporters, products, and trade directions. This heterogeneity lowers average implied tariffs relative to homogeneous-elasticity benchmarks, yet implies substantially higher tariffs are required for exporters of inelastic products, underscoring the limits of tariffs for balancing trade.",
       "abstract_completeness": "full",
@@ -684330,6 +684594,51 @@
       "title_zh": "中小企业循环信贷：商业信用卡的作用",
       "translation_status": "abstract_translated",
       "url": "https://cepr.org/publications/dp19789"
+    },
+    "url:ee4f67e103b20ee3": {
+      "abstract": "Investors increasingly allocate capital outside public equity markets through private equity investments. We evaluate capital allocation efficiency among firms raising equity by comparing realized marginal revenue and innovation products of capital, alongside subsequent exit outcomes. Traditional private market segments (early-stage deals and deals led by traditional venture capitalists) allocate capital as efficiently as public markets. Conversely, late-stage deals and those involving non-traditional investors exhibit substantially lower realized output per dollar raised and lower exit rates. Differences in information efficiency and investor expertise across market segments help explain these patterns. We highlight growth implications of the rise in non-traditional private-market deals.",
+      "abstract_completeness": "full",
+      "abstract_enrichment_status": "available",
+      "abstract_source": "jfqa_forthcoming_official:content_encoded",
+      "abstract_status_code": "available",
+      "authors": [
+        "Ali Sanati",
+        "Ioannis Spyridopoulos"
+      ],
+      "authors_status_code": "available",
+      "available_online": "2026-12-09",
+      "china_relevance_status": "none",
+      "date_confidence": "A",
+      "date_source": "rss_published",
+      "detail_key": "comparing-capital-allocation-efficiency-in-public-and-private-equity-markets-ee4f67e103b2",
+      "detected_at": "2026-12-12T05:09:48+00:00",
+      "doi": null,
+      "fields": [
+        "finance"
+      ],
+      "first_seen": "2026-12-12T05:09:48+00:00",
+      "id": "url:ee4f67e103b20ee3",
+      "identity_aliases": [
+        "comparing-capital-allocation-efficiency-in-public-and-private-equity-markets-ee4f67e103b2",
+        "https://jfqa.org/2026/12/09/comparing-capital-allocation-efficiency-in-public-and-private-equity-markets/"
+      ],
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "journal_id": "journal-of-financial-and-quantitative-analysis",
+      "journal_short": "JFQA",
+      "official_date_status": "available",
+      "publisher": "Cambridge University Press",
+      "raw_data": {
+        "pii": null,
+        "publication_stage": "jfqa_forthcoming",
+        "rss_feed_url": "https://jfqa.org/category/forthcoming-articles/feed/",
+        "rss_guid": "https://jfqa.org/?p=10904"
+      },
+      "source": "rss",
+      "source_type": "journal",
+      "source_url": "https://jfqa.org/category/forthcoming-articles/feed/",
+      "title": "Comparing Capital Allocation Efficiency in Public and Private Equity Markets",
+      "translation_status": "missing_abstract",
+      "url": "https://jfqa.org/2026/12/09/comparing-capital-allocation-efficiency-in-public-and-private-equity-markets/"
     },
     "url:ee78cfc0302c2e62": {
       "abstract": "This paper revisits the \"too much finance\" hypothesis by reassessing the relationship between financial depth and economic growth using an expanded dataset (1960 - 2019) and a systematic estimation strategy that avoids reliance on any single, potentially arbitrary sample window. We estimate both cross-sectional and panel models for all feasible starting periods and focus on transparent specifications. We find a robust inverted-U relationship between private credit and growth: financial depth is growth-enhancing at low and moderate levels but exhibits diminishing returns and eventually becomes negative at high levels. The turning point generally lies between 70 and 120 percent of GDP, almost always below the 90th percentile of the global distribution of credit to the private sector.",
