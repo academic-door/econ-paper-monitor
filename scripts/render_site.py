@@ -20,6 +20,7 @@ from dedupe import record_match_keys
 from status import load_status
 from display_contract import display_titles
 from public_topics import TOPIC_RULES, article_topic_codes
+from public_integrity import VERIFIED_LAND_IDENTITIES
 
 
 SITE_NAME = "Econ Papers Daily"
@@ -2937,13 +2938,13 @@ def static_detail_body(item: dict[str, Any]) -> str:
 
 
 def verified_legacy_detail_keys(record: dict[str, Any]) -> list[str]:
-    """Preserve the two already-published routes for the verified Land alias."""
-    if record.get("journal_id") != "land-economics" or normalize_doi(record.get("doi")) != "10.3368/le.103.2.022626-0032r":
+    """Preserve already-published routes for the verified Land aliases."""
+    if record.get("journal_id") != "land-economics":
         return []
-    published = {
-        "additionality-in-the-conservation-reserve-enhancement-program-panel-and-cross-section-ev-a63fb559ea76",
-        "additionality-in-the-conservation-reserve-enhancement-program-fe17384e783d",
-    }
+    verified = VERIFIED_LAND_IDENTITIES.get(normalize_doi(record.get("doi")))
+    if not verified:
+        return []
+    published = set(verified[1:])
     return sorted((published & set(record.get("identity_aliases") or [])) - {detail_key(record)})
 
 
