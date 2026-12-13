@@ -9,6 +9,8 @@ from pathlib import Path
 from typing import Any
 from xml.etree import ElementTree
 import re
+from html import unescape
+from urllib.parse import urljoin
 
 from common import DATA_DIR, fetch_text, filter_journals_by_tier, load_journals, today_str, write_json
 from sources.record import article_record
@@ -20,6 +22,7 @@ from status import record_source
 ATOM = "{http://www.w3.org/2005/Atom}"
 JFQA_FORTHCOMING_FEED = "https://jfqa.org/category/forthcoming-articles/feed/"
 RESTUD_ACCEPTED_FEED = "https://www.restud.com/accepted-papers/feed/"
+RESTUD_ACCEPTED_PAGE = "https://www.restud.com/accepted-papers/"
 
 
 
@@ -38,6 +41,29 @@ def fetch_feed_with_retry(url: str, timeout: int = 30, attempts: int = 2) -> str
     raise RuntimeError("RSS feed returned no response")
 
 
+def fill_restud_accepted_authors(records: list[dict[str, Any]], html: str) -> int:
+    """Match official author-only cards to the accepted RSS by exact URL and title."""
+    by_url = {str(record["url"]).rstrip("/"): record for record in records if record.get("url")}
+    filled = 0
+    for card in re.findall(r"<article\b[^>]*>(.*?)</article>", html, re.S | re.I):
+        link = re.search(r'<a\b[^>]*\bhref=["\x27]([^"\x27]+)["\x27]', card, re.I)
+        title = re.search(r"<h3\b[^>]*>(.*?)</h3>", card, re.S | re.I)
+        byline = re.search(r'<p\b[^>]*\bclass=["\x27]author-short["\x27][^>]*>(.*?)</p>', card, re.S | re.I)
+        if not (link and title and byline):
+            continue
+        record = by_url.get(urljoin(RESTUD_ACCEPTED_PAGE, unescape(link.group(1))).rstrip("/"))
+        if not record or record.get("authors"):
+            continue
+        if clean_text(unescape(title.group(1))).casefold() != clean_text(record.get("title")).casefold():
+            continue
+        authors = [name.strip() for name in re.split(r",\s*(?:and\s+)?|\s+and\s+", clean_text(unescape(byline.group(1)))) if name.strip()]
+        if authors:
+            record["authors"] = authors
+            record["raw_data"]["authors_source"] = "restud_accepted_official:author-short"
+            filled += 1
+    return filled
+
+
 def fetch_journal_feed(journal: dict[str, Any], source: dict[str, str]) -> tuple[list[dict[str, Any]], str | None]:
     """Fetch one feed, retrying once after a pause when a publisher blocks.
 
@@ -51,7 +77,14 @@ def fetch_journal_feed(journal: dict[str, Any], source: dict[str, str]) -> tuple
             xml_text = fetch_feed_with_retry(source["url"])
             if not feed_identity_matches(xml_text, journal, source["url"]):
                 raise ValueError("RSS feed identity does not match configured journal")
-            return parse_feed(xml_text, journal, source["url"]), None
+            records = parse_feed(xml_text, journal, source["url"])
+            if journal.get("id") == "review-of-economic-studies" and source["url"] == RESTUD_ACCEPTED_FEED and records:
+                try:
+                    fill_restud_accepted_authors(records, fetch_text(RESTUD_ACCEPTED_PAGE, timeout=8))
+                except Exception:
+                    # Keep valid discovery when the supplementary byline page is unavailable.
+                    print("RESTUD_ACCEPTED_BYLINE_PAGE unavailable")
+            return records, None
         except Exception as exc:  # noqa: BLE001 - retry once, then surface.
             last_error = f"{type(exc).__name__}: {exc}"
             if attempt == 0:
