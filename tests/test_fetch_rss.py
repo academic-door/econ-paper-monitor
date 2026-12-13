@@ -263,6 +263,25 @@ class RestudOfficialAcceptedFeedTests(unittest.TestCase):
             self.assertEqual(record["raw_data"]["publication_stage"], "restud_accepted")
             self.assertEqual(record["source"], "rss")
 
+    def test_author_short_cards_match_exact_accepted_url_and_title(self):
+        items = fetch_rss.parse_feed(RESTUD_ACCEPTED_XML, RESTUD_ACCEPTED_JOURNAL, fetch_rss.RESTUD_ACCEPTED_FEED)
+        original = [(r["url"], r["available_online"], r["published_online"]) for r in items]
+        cards = """
+        <article><a href="/from-design-to-disclosure/"><h3>Unrelated title</h3>
+          <p class="author-short">Wrong Person</p></a></article>
+        <article><a href="https://other.example/from-design-to-disclosure/">
+          <h3>From Design to Disclosure</h3><p class="author-short">Wrong Person</p></a></article>
+        <article><a href="/from-design-to-disclosure/"><h3>From Design to Disclosure</h3>
+          <p class="author-short">Andrés Blanco, Giovanni Nicol&#242;, and Kevin He</p>
+          <p class="author-long">Wrong Person, University of Somewhere</p></a></article>
+        """
+        self.assertEqual(fetch_rss.fill_restud_accepted_authors(items, cards), 1)
+        self.assertEqual(items[0]["authors"], ["Andrés Blanco", "Giovanni Nicolò", "Kevin He"])
+        self.assertEqual(items[1]["authors"], [])
+        self.assertEqual(items[0]["raw_data"]["authors_source"], "restud_accepted_official:author-short")
+        self.assertEqual([(r["url"], r["available_online"], r["published_online"]) for r in items], original)
+        self.assertEqual(fetch_rss.fill_restud_accepted_authors(items, cards), 0)
+
     def test_title_identity_reconciles_with_later_oup_doi_record(self):
         import dedupe
         accepted = fetch_rss.parse_feed(
