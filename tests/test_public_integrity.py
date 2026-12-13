@@ -527,3 +527,16 @@ def test_verified_land_economics_identity_preserves_dates_and_legacy_routes(tmp_
         assert any(item["key"] == key and item["doi"] == doi for item in shard)
     repair_public_integrity(tmp_path)
     assert len(json.loads((tmp_path / "daily" / "2026-12-09.json").read_text(encoding="utf-8"))) == 1
+
+
+def test_all_verified_land_pairs_match_only_explicit_rss_url_and_doi():
+    from public_integrity import VERIFIED_LAND_IDENTITIES, strong_identity_keys
+    from render_site import verified_legacy_detail_keys
+    assert len(VERIFIED_LAND_IDENTITIES) == 4
+    for doi, (url, first, second) in VERIFIED_LAND_IDENTITIES.items():
+        rss = {"journal_id": "land-economics", "url": url}
+        crossref = {"journal_id": "land-economics", "doi": doi}
+        assert f"doi:{doi}" in strong_identity_keys(rss) & strong_identity_keys(crossref)
+        assert f"doi:{doi}" not in strong_identity_keys({**rss, "url": url.replace("?rss=1", "2?rss=1")})
+        assert f"doi:{doi}" not in strong_identity_keys({**rss, "doi": "10.3368/le.other"})
+        assert verified_legacy_detail_keys({**crossref, "detail_key": first, "identity_aliases": [first, second]}) == [second]
