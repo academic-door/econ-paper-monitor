@@ -170,6 +170,20 @@ class MetadataExpectationTests(unittest.TestCase):
                 self.assertIsNone(expected_missing_reason(item, "abstract"))
                 self.assertIsNone(expected_missing_reason(item, "authors"))
 
+    def test_identified_publication_notices_have_expected_metadata_gaps(self):
+        cases = (
+            ("Retraction of a paper", "10.1257/aer.2026notice", "retraction_notice", "retraction_notice"),
+            ("2026 Management Science Service Awards", "10.1287/mnsc.2026.servawards.v72.n12", "service_awards", "service_awards"),
+            ("Preface by the co-editors", "10.1016/j.jce.2026.12.001", "editorial_preface", None),
+        )
+        for title, doi, abstract_reason, author_reason in cases:
+            with self.subTest(doi=doi):
+                item = record(title, doi=doi)
+                self.assertEqual(expected_missing_reason(item, "abstract"), abstract_reason)
+                self.assertEqual(expected_missing_reason(item, "authors"), author_reason)
+                self.assertIsNone(expected_missing_reason(record(title), "abstract"))
+                self.assertIsNone(expected_missing_reason(record(title), "authors"))
+
     def test_research_record_remains_actionable(self):
         item = record("Market Inefficiencies in Renewable Support Policies")
         self.assertIsNone(expected_missing_reason(item, "abstract"))

@@ -35,6 +35,15 @@ def expected_missing_reason(record: dict[str, Any], field: str) -> str | None:
     lowered = title.casefold()
     journal = _SPACE_RE.sub(" ", str(record.get("journal") or "")).strip().casefold()
 
+    # Verified publication notices, not missing research metadata.
+    doi = str(record.get("doi") or "").strip().casefold()
+    if doi == "10.1257/aer.2026notice":
+        return "retraction_notice"
+    if doi == "10.1287/mnsc.2026.servawards.v72.n12":
+        return "service_awards"
+    if field == "abstract" and doi == "10.1016/j.jce.2026.12.001":
+        return "editorial_preface"
+
     # Correction notices commonly have no standalone abstract. Their authors
     # remain meaningful, so author gaps are not suppressed.
     if field == "abstract" and re.match(r"^(corrigendum|erratum)\b", lowered):
