@@ -232,6 +232,7 @@ def inspect_journal(
     max_age: int,
     status: dict[str, Any] | None = None,
     local_uchicago_status: dict[str, Any] | None = None,
+    local_jare_status: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     journal_id = str(journal.get("id") or "")
     entry = ((registry.get("journals") or {}).get(journal_id) or {})
@@ -257,6 +258,20 @@ def inspect_journal(
             paths.append("uchicago-local")
         if "uchicago-local" not in specialized:
             specialized.append("uchicago-local")
+    if (
+        journal_id == "journal-of-agricultural-and-resource-economics"
+        and isinstance(local_jare_status, dict)
+        and local_jare_status.get("source") == "jare-local-rest"
+        and local_jare_status.get("state") == "published"
+        and int(local_jare_status.get("count") or 0) > 0
+        and status_entry_is_fresh(local_jare_status, now, max_age)
+    ):
+        # Local and cloud REST reach the same publisher source. Count only
+        # one reliable official path, but retain separate cloud failure evidence.
+        if "priority-toc" not in paths:
+            paths.append("jare-local-rest")
+            specialized.append("jare-local-rest")
+        specialized_checked.append(str(local_jare_status["updated_at"]))
     supplemental: list[str] = []
     supplemental_entry = (status.get("sources") or {}).get("openalex-recall") if status else None
     if isinstance(supplemental_entry, dict) and status_entry_is_fresh(supplemental_entry, now, max_age):
@@ -302,7 +317,7 @@ def inspect_journal(
         coverage = "supplemental"
     elif "crossref" in reliable_paths and len(reliable_paths) == 1:
         coverage = "crossref_only"
-    elif any(path in reliable_paths for path in ("rss", "aea-toc", "priority-toc", "cn-journals", "cnki-rss", "uchicago-local")):
+    elif any(path in reliable_paths for path in ("rss", "aea-toc", "priority-toc", "cn-journals", "cnki-rss", "uchicago-local", "jare-local-rest")):
         coverage = "official_or_specialized"
     else:
         coverage = "supplemental"
@@ -341,7 +356,10 @@ def main() -> None:
     max_age = args.max_age_hours / 24
     registry = read_json(args.registry, {})
     status = read_json(DATA_DIR / "status.json", {})
-    rows = [inspect_journal(journal, registry, today, now, max_age, status) for journal in load_journals(args.journals)]
+    local_jare_status = read_json(DATA_DIR / "local_jare_status.json", {})
+    rows = [inspect_journal(journal, registry, today, now, max_age, status,
+                            local_jare_status=local_jare_status)
+            for journal in load_journals(args.journals)]
     counts = {
         level: sum(row["level"] == level for row in rows)
         for level in ("healthy", "degraded", "stale", "unavailable", "supplemental-closed")
