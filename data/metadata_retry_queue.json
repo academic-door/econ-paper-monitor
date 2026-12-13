@@ -1,94 +1,24 @@
 {
   "expected_metadata_gap_counts": {
     "abstract:book_review": 2,
+    "abstract:editorial_preface": 1,
     "abstract:issue_front_matter": 1,
-    "authors:issue_front_matter": 1
+    "abstract:retraction_notice": 1,
+    "authors:issue_front_matter": 1,
+    "authors:retraction_notice": 1
   },
   "generated_for": "2026-12-13",
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 70,
-    "missing_authors": 7,
-    "weak_date_evidence": 485
+    "missing_abstract": 67,
+    "missing_authors": 5,
+    "weak_date_evidence": 486
   },
   "recent_candidates": 500,
   "recent_candidates_before_limit": 505,
   "recent_window_start": "2026-11-14",
   "records": [
-    {
-      "date_confidence": "A",
-      "doi": "10.1287/mnsc.2026.servawards.v72.n12",
-      "first_seen": "2026-12-04T05:25:14+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1287/mnsc.2026.servawards.v72.n12",
-      "journal": "Management Science",
-      "official_date": "2026-12-04",
-      "priority": [
-        0,
-        0,
-        0,
-        9
-      ],
-      "reasons": [
-        "missing_abstract",
-        "missing_authors"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "2026\n                    <i>Management Science</i>\n                    Service Awards",
-      "url": "https://doi.org/10.1287/mnsc.2026.servawards.v72.n12"
-    },
-    {
-      "date_confidence": "A",
-      "doi": "10.1016/j.jce.2026.12.001",
-      "first_seen": "2026-12-03T21:41:22+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1016/j.jce.2026.12.001",
-      "journal": "Journal of Comparative Economics",
-      "official_date": "2026-12-03",
-      "priority": [
-        0,
-        0,
-        0,
-        10
-      ],
-      "reasons": [
-        "missing_abstract",
-        "missing_authors"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Preface by the co-editors of the <ce:italic>Journal of Comparative Economics</ce:italic>, 2017–2026",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0147596726000892?dgcid=api_sd_search-api-endpoint"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1257/aer.2026notice",
-      "first_seen": "2026-12-01T14:52:28+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/aer.2026notice",
-      "journal": "American Economic Review",
-      "official_date": "2026-12-01",
-      "priority": [
-        0,
-        0,
-        0,
-        12
-      ],
-      "reasons": [
-        "missing_abstract",
-        "missing_authors",
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Retraction of \"The Long-Term Effects of Management and Technology Transfers\"",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.2026notice"
-    },
     {
       "date_confidence": "F",
       "doi": null,
@@ -1757,6 +1687,32 @@
       "url": "https://www.restud.com/the-macroeconomics-of-wage-rigidity-and-job-separations/"
     },
     {
+      "date_confidence": "A",
+      "doi": "10.1016/j.jce.2026.12.001",
+      "expected_metadata_gaps": {
+        "abstract": "editorial_preface"
+      },
+      "first_seen": "2026-12-03T21:41:22+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.jce.2026.12.001",
+      "journal": "Journal of Comparative Economics",
+      "official_date": "2026-12-03",
+      "priority": [
+        0,
+        1,
+        0,
+        10
+      ],
+      "reasons": [
+        "missing_authors"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Preface by the co-editors of the <ce:italic>Journal of Comparative Economics</ce:italic>, 2017–2026",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0147596726000892?dgcid=api_sd_search-api-endpoint"
+    },
+    {
       "date_confidence": "C",
       "doi": "10.1257/jel.64.4.1505",
       "first_seen": "2026-11-30T15:24:11+00:00",
@@ -1940,6 +1896,29 @@
       "source_type": "journal",
       "title": "Do carbon price forecasts improve compliance procurement? Evidence from European Union Allowances",
       "url": "https://doi.org/10.1016/j.eneco.2026.109760"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.euroecorev.2026.105554",
+      "first_seen": "2026-12-12T16:06:18+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.euroecorev.2026.105554",
+      "journal": "European Economic Review",
+      "official_date": "2026-12-12",
+      "priority": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Dual provision of public goods in democracy",
+      "url": "https://doi.org/10.1016/j.euroecorev.2026.105554"
     },
     {
       "date_confidence": "C",
@@ -6770,6 +6749,33 @@
       "source_type": "journal",
       "title": "Predictably Unpredictable Inspections",
       "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20251956"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1257/aer.2026notice",
+      "expected_metadata_gaps": {
+        "abstract": "retraction_notice",
+        "authors": "retraction_notice"
+      },
+      "first_seen": "2026-12-01T14:52:28+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1257/aer.2026notice",
+      "journal": "American Economic Review",
+      "official_date": "2026-12-01",
+      "priority": [
+        0,
+        1,
+        1,
+        12
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Retraction of \"The Long-Term Effects of Management and Technology Transfers\"",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.2026notice"
     },
     {
       "date_confidence": "F",
