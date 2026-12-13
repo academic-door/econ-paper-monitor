@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 5
+    "needs_investigation": 2
   },
-  "checked_at": "2026-12-13T17:53:29.173649+08:00",
-  "source_health_degraded_count": 5,
+  "checked_at": "2026-12-13T18:45:09.696321+08:00",
+  "source_health_degraded_count": 2,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=7; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 21; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
+      "sample_error": "partial_success failures=2; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 21; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
       "source": "crossref"
     },
     {
@@ -28,17 +28,7 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-law-economics-and-organization"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
@@ -47,12 +37,12 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
-      "source": "priority-toc:journal:review-of-economic-studies"
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
+      "sample_error": "attempted=6; seen 管理世界: abstract-route-missing; 2026-12-13 Economics Letters: abstract-present; 2026-12-13 Economics Letters: abstract-present; 2026-12-13 VoxEU / CEPR Columns: abstract-present; 2026-",
       "source": "publisher-detail"
     },
     {
@@ -77,42 +67,12 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "economic-modelling",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Economic Modelling",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-economic-behavior-and-organization",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Economic Behavior and Organization",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     },
@@ -130,26 +90,11 @@
         "crossref",
         "openalex-recall"
       ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "structural-change-and-economic-dynamics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Structural Change and Economic Dynamics",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 13
+    "degraded_source_failures": 11
   },
-  "total_degraded": 5
+  "total_degraded": 2
 }
