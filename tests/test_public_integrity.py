@@ -480,3 +480,50 @@ def test_verified_publisher_online_evidence_ignores_crossref_issue_alias() -> No
     assert publisher["date_source"] == "publisher_published_online"
     assert publisher["date_confidence"] == "A"
     assert publisher["published_online"] == "2026-05-24"
+
+
+def test_verified_land_economics_identity_preserves_dates_and_legacy_routes(tmp_path: Path, monkeypatch) -> None:
+    import render_site
+    from public_integrity import strong_identity_keys
+
+    long_title = "Additionality in the Conservation Reserve Enhancement Program: Panel and Cross-Section Evidence from Maryland"
+    short_title = "Additionality in the Conservation Reserve Enhancement Program"
+    rss_key = "additionality-in-the-conservation-reserve-enhancement-program-panel-and-cross-section-ev-a63fb559ea76"
+    doi_key = "additionality-in-the-conservation-reserve-enhancement-program-fe17384e783d"
+    doi = "10.3368/le.103.2.022626-0032r"
+    rss = record(long_title, "url:land", journal_id="land-economics",
+                 url="https://le.uwpress.org/cgi/content/short/le.103.2.022626-0032Rv1?rss=1")
+    crossref = record(short_title, "doi:land", journal_id="land-economics",
+                      doi=doi, url=f"https://doi.org/{doi}")
+    for row, stamp, key in ((rss, "2026-12-10T06:21:22+00:00", rss_key),
+                            (crossref, "2026-12-09T23:34:37+00:00", doi_key)):
+        row.update(authors=["Rin Futara", "Erik Lichtenberg"], abstract="Same publisher abstract.",
+                   first_seen=stamp, detected_at=stamp, detail_key=key,
+                   available_online="2026-12-09")
+    assert strong_identity_keys(rss) & strong_identity_keys(crossref)
+    unrelated = {**rss, "journal_id": "other-journal", "source_id": "other-journal"}
+    assert not strong_identity_keys(unrelated) & strong_identity_keys(crossref)
+    different_doi = {**rss, "doi": "10.3368/le.distinct"}
+    assert "doi:" + doi not in strong_identity_keys(different_doi)
+    write_dataset(tmp_path, {"2026-12-09": [rss, crossref]},
+                  {"url:land": dict(rss), "doi:land": dict(crossref)})
+    repair_public_integrity(tmp_path)
+    rows = json.loads((tmp_path / "daily" / "2026-12-09.json").read_text(encoding="utf-8"))
+    assert len(rows) == 1
+    assert rows[0]["doi"] == doi
+    assert rows[0]["first_seen"] == crossref["first_seen"]
+    assert rows[0]["title"] == long_title
+    assert {rss_key, doi_key} <= set(rows[0]["identity_aliases"])
+    seen = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))["papers"]
+    assert len(seen) == 1
+    assert next(iter(seen.values()))["first_seen"] == crossref["first_seen"]
+    docs = tmp_path / "docs"
+    monkeypatch.setattr(render_site, "DOCS_DIR", docs)
+    render_site.write_static_detail_pages(docs, rows)
+    render_site.write_detail_data(docs, rows)
+    for key in {rss_key, doi_key, render_site.detail_key(rows[0])}:
+        assert (docs / "paper" / key / "index.html").is_file()
+        shard = json.loads((docs / "paper-data" / f"{key[-12:-10]}.json").read_text(encoding="utf-8"))
+        assert any(item["key"] == key and item["doi"] == doi for item in shard)
+    repair_public_integrity(tmp_path)
+    assert len(json.loads((tmp_path / "daily" / "2026-12-09.json").read_text(encoding="utf-8"))) == 1
