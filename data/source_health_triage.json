@@ -2,18 +2,13 @@
   "categories": {
     "needs_investigation": 4
   },
-  "checked_at": "2026-12-13T08:05:39.348491+08:00",
+  "checked_at": "2026-12-13T09:32:56.048677+08:00",
   "source_health_degraded_count": 4,
   "source_status_failures": [
     {
       "category": "needs_investigation",
       "sample_error": "partial_success successful=5/6; 中国农村经济: 9; 世界经济: 7; 经济研究: 11; 管理世界: 7; 中国工业经济: 0; 数量经济技术经济研究: 9",
       "source": "cn-journals"
-    },
-    {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Journal of Finance: 8; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 11; Economic Development and Cultural Change: 2;",
-      "source": "crossref"
     },
     {
       "category": "needs_investigation",
@@ -23,12 +18,47 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:applied-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:economic-journal"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:european-review-of-agricultural-economics"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-financial-studies"
     },
     {
       "category": "needs_investigation",
@@ -89,8 +119,8 @@
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Land Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": "permanently_unavailable",
+      "status_source": "rss",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -114,7 +144,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 9
+    "degraded_source_failures": 15
   },
   "total_degraded": 4
 }
