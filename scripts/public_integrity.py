@@ -118,6 +118,11 @@ def strong_identity_keys(record: dict[str, Any], *, include_source_title: bool =
     url = str(record.get("url") or record.get("source_url") or "").strip()
     for normalized_url in normalized_url_identity_keys(url):
         keys.add(f"url:{normalized_url}")
+    # Verified exact Land Economics RSS/Crossref identity; matching authors and
+    # identical publisher abstract. Do not generalize across revision suffixes.
+    if (record.get("journal_id") == "land-economics" and not doi
+            and url.casefold() == "https://le.uwpress.org/cgi/content/short/le.103.2.022626-0032rv1?rss=1"):
+        keys.add("doi:10.3368/le.103.2.022626-0032r")
     raw = record.get("raw_data") if isinstance(record.get("raw_data"), dict) else {}
     pii = str(raw.get("pii") or record.get("pii") or "").strip().casefold()
     if not pii:
