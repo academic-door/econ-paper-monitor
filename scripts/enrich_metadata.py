@@ -37,7 +37,7 @@ from common import (
 )
 from sources.uchicago_jle import verified_jle_abstract
 from sources.sciencedirect_jpub import verified_jpub_abstract
-from public_integrity import strong_identity_keys
+from public_integrity import normalized_title, strong_identity_keys
 from status import load_status, now, record_source, save_status
 from sources.tandf_applied_economics import verified_applied_economics_abstract
 from sources import cie_official
@@ -1222,6 +1222,31 @@ def merge_abstract_only_fields(record: dict[str, Any], metadata: dict[str, Any])
     return merge_metadata(record, scoped) if scoped else False
 
 
+def verified_jpe_repec_abstract(record: dict[str, Any], timeout: int) -> dict[str, str]:
+    """Recover the exact published article abstract from publisher-supplied RePEc metadata."""
+    doi = normalize_doi(record.get("doi"))
+    if record.get("journal") != "Journal of Political Economy" or doi != "10.1086/740226":
+        return {}
+    # Verified against the UChicago published article and EconPapers, not
+    # the related NBER working paper. Limit requests to this proven source.
+    url = "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-740226.html"
+    try:
+        page, final_url = fetch_text_and_url(url, min(timeout, 8))
+    except (OSError, ValueError):
+        return {}
+    if final_url != url:
+        return {}
+    meta = parse_meta(page)
+    if (meta.get("handle", "").casefold() != f"repec:ucp:jpolec:doi:{doi}"
+            or meta.get("citation_journal_title") != "Journal of Political Economy"
+            or normalized_title(clean_text(meta.get("citation_title", ""))) != normalized_title(record.get("title"))):
+        return {}
+    abstract = clean_abstract_text(meta.get("citation_abstract"))
+    if len(abstract) < 100 or abstract.endswith(("...", "…", "[…]", "[...]")):
+        return {}
+    return {"abstract": abstract, "abstract_source": "repec_publisher:ucp_jpolec:citation_abstract"}
+
+
 def enrich_abstract_record(
     record: dict[str, Any], timeout: int, *, allow_date_metadata: bool = False
 ) -> tuple[bool, str]:
@@ -1288,6 +1313,12 @@ def enrich_abstract_record(
         if verified:
             changed = merge_abstract_only_fields(record, verified) or changed
             return changed, "metadata-updated:uchicago-jle-official"
+
+    if not str(record.get("abstract") or "").strip():
+        verified = verified_jpe_repec_abstract(record, timeout)
+        if verified:
+            changed = merge_abstract_only_fields(record, verified) or changed
+            return changed, "metadata-updated:repec-publisher-jpe"
 
     return changed, "abstract-route-missing" if not changed else "metadata-only"
 
