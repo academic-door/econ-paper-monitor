@@ -11,12 +11,12 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 69,
+    "missing_abstract": 71,
     "missing_authors": 2,
     "weak_date_evidence": 488
   },
   "recent_candidates": 500,
-  "recent_candidates_before_limit": 500,
+  "recent_candidates_before_limit": 502,
   "recent_window_start": "2026-11-16",
   "records": [
     {
@@ -89,6 +89,54 @@
       "source_type": "journal",
       "title": "Air Pollution and Labor Productivity: Evidence from Chilean Municipalities",
       "url": "https://link.springer.com/article/10.1007/s10640-026-01141-x"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.landusepol.2026.108467",
+      "first_seen": "2026-12-14T19:02:30+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.landusepol.2026.108467",
+      "journal": "Land Use Policy",
+      "official_date": "2026-12-14",
+      "priority": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "reasons": [
+        "missing_abstract",
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Trends in Sustainable Urban Built Morphology: A US longitudinal case study of development and redevelopment tracts",
+      "url": "https://doi.org/10.1016/j.landusepol.2026.108467"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.worlddev.2026.107650",
+      "first_seen": "2026-12-14T19:02:17+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.worlddev.2026.107650",
+      "journal": "World Development",
+      "official_date": "2026-12-14",
+      "priority": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "reasons": [
+        "missing_abstract",
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Synergistic transitions in circular economy policies: A framework for understanding global diffusion patterns",
+      "url": "https://doi.org/10.1016/j.worlddev.2026.107650"
     },
     {
       "date_confidence": "C",
@@ -11548,55 +11596,9 @@
       "source_type": "journal",
       "title": "Downstream Spillovers in Value Added Tax Enforcement: Evidence from China",
       "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20250753"
-    },
-    {
-      "date_confidence": "F",
-      "doi": "10.1257/pol.20260351",
-      "first_seen": "2026-11-16T20:00:37+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/pol.20260351",
-      "journal": "American Economic Journal: Economic Policy",
-      "official_date": null,
-      "priority": [
-        0,
-        1,
-        1,
-        29
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "first_seen",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Overlapping Policy Interventions: Evidence from Home Health",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20260351"
-    },
-    {
-      "date_confidence": "F",
-      "doi": "10.3386/w36010",
-      "first_seen": "2026-11-16T06:09:49+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.3386/w36010",
-      "journal": "NBER Working Papers",
-      "official_date": null,
-      "priority": [
-        0,
-        1,
-        1,
-        29
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "first_seen",
-      "source_id": "nber",
-      "source_type": "working_paper",
-      "title": "Gambling for Goals",
-      "url": "https://www.nber.org/papers/w36010"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 5890,
+  "total_candidates_before_limit": 5892,
   "truncated": true
 }
