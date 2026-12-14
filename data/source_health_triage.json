@@ -1,15 +1,10 @@
 {
   "categories": {
-    "needs_investigation": 5
+    "needs_investigation": 2
   },
-  "checked_at": "2026-12-14T11:28:13.182397+08:00",
-  "source_health_degraded_count": 5,
+  "checked_at": "2026-12-14T12:32:48.982302+08:00",
+  "source_health_degraded_count": 2,
   "source_status_failures": [
-    {
-      "category": "transient_network",
-      "sample_error": "partial_success failures=3; Econometrica: 0; American Economic Review: 12; Review of Economic Studies: 6; Journal of Political Economy: error TimeoutError: The read operation timed out; Quarterly Jour",
-      "source": "crossref"
-    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
@@ -29,11 +24,6 @@
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:european-review-of-agricultural-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:international-journal-of-game-theory"
     },
     {
       "category": "needs_investigation",
@@ -107,36 +97,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-political-economy",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Political Economy",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-public-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Public Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Land Economics",
@@ -146,26 +106,11 @@
         "crossref",
         "openalex-recall"
       ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "quarterly-journal-of-economics",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Quarterly Journal of Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 16
+    "degraded_source_failures": 14
   },
-  "total_degraded": 5
+  "total_degraded": 2
 }
