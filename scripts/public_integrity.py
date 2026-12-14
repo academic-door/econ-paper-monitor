@@ -110,6 +110,33 @@ def catalogue_identity_keys(record: dict[str, Any]) -> set[str]:
     return keys
 
 
+# Four archive pairs verified by exact publisher abstract and author equality
+# plus matching publisher manuscript locator. This is not a suffix rule.
+VERIFIED_LAND_IDENTITIES = {
+    "10.3368/le.103.2.022626-0032r": (
+        "https://le.uwpress.org/cgi/content/short/le.103.2.022626-0032rv1?rss=1",
+        "additionality-in-the-conservation-reserve-enhancement-program-panel-and-cross-section-ev-a63fb559ea76",
+        "additionality-in-the-conservation-reserve-enhancement-program-fe17384e783d",
+    ),
+    "10.3368/le.103.2.060826-0088": (
+        "https://le.uwpress.org/cgi/content/short/le.103.2.060826-0088v1?rss=1",
+        "the-texas-grand-slam-robbed-by-red-tides-602d74d7acbd",
+        "the-texas-grand-slam-9aab2b84809e",
+    ),
+    "10.3368/le.103.2.011926-0008r1": (
+        "https://le.uwpress.org/cgi/content/short/le.103.2.011926-0008r1v1?rss=1",
+        "exploring-the-effects-of-attribute-translation-on-scope-sensitivity-in-contingent-valuat-64695891e103",
+        "exploring-the-effects-of-attribute-translation-on-scope-sensitivity-in-contingent-valuat-0116e61e4d66",
+    ),
+    "10.3368/le.103.1.102825-0091r": (
+        "https://le.uwpress.org/cgi/content/short/le.103.1.102825-0091rv1?rss=1",
+        "use-of-nonrounded-bids-triggers-system-2-full-information-processing-in-discrete-choice-744ad7db1a26",
+        "use-of-nonrounded-bids-triggers-system-2-full-information-processing-in-discrete-c89fad2e02d8",
+    ),
+}
+LAND_DOI_BY_RSS_URL = {row[0]: doi for doi, row in VERIFIED_LAND_IDENTITIES.items()}
+
+
 def strong_identity_keys(record: dict[str, Any], *, include_source_title: bool = True) -> set[str]:
     keys: set[str] = set()
     doi = normalize_doi(record.get("doi"))
@@ -118,6 +145,10 @@ def strong_identity_keys(record: dict[str, Any], *, include_source_title: bool =
     url = str(record.get("url") or record.get("source_url") or "").strip()
     for normalized_url in normalized_url_identity_keys(url):
         keys.add(f"url:{normalized_url}")
+    if record.get("journal_id") == "land-economics" and not doi:
+        verified_doi = LAND_DOI_BY_RSS_URL.get(url.casefold())
+        if verified_doi:
+            keys.add(f"doi:{verified_doi}")
     raw = record.get("raw_data") if isinstance(record.get("raw_data"), dict) else {}
     pii = str(raw.get("pii") or record.get("pii") or "").strip().casefold()
     if not pii:

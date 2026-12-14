@@ -20,6 +20,7 @@ from dedupe import record_match_keys
 from status import load_status
 from display_contract import display_titles
 from public_topics import TOPIC_RULES, article_topic_codes
+from public_integrity import VERIFIED_LAND_IDENTITIES
 
 
 SITE_NAME = "Econ Papers Daily"
@@ -2936,6 +2937,17 @@ def static_detail_body(item: dict[str, Any]) -> str:
 </article>'''
 
 
+def verified_legacy_detail_keys(record: dict[str, Any]) -> list[str]:
+    """Preserve already-published routes for the verified Land aliases."""
+    if record.get("journal_id") != "land-economics":
+        return []
+    verified = VERIFIED_LAND_IDENTITIES.get(normalize_doi(record.get("doi")))
+    if not verified:
+        return []
+    published = set(verified[1:])
+    return sorted((published & set(record.get("identity_aliases") or [])) - {detail_key(record)})
+
+
 def write_static_detail_pages(docs_dir: Path, records: list[dict[str, Any]]) -> list[Path]:
     """Generate static-first detail routes for every unique public record."""
     detail_root = docs_dir / "paper"
@@ -2954,6 +2966,10 @@ def write_static_detail_pages(docs_dir: Path, records: list[dict[str, Any]]) -> 
         path = detail_root / str(item["key"]) / "index.html"
         write_page(path, page(str(primary), records, static_detail_body(item), show_hero=False))
         paths.append(path)
+        for alias in verified_legacy_detail_keys(record):
+            alias_path = detail_root / alias / "index.html"
+            write_page(alias_path, page(str(primary), records, static_detail_body(item), show_hero=False))
+            paths.append(alias_path)
 
     total_bytes = sum(path.stat().st_size for path in paths)
     print(f"Static detail pages: routes={len(paths)} bytes={total_bytes}")
@@ -2992,6 +3008,8 @@ def write_detail_data(docs_dir: Path, records: list[dict[str, Any]]) -> None:
         # paper.html routes by the first two characters of the 12-char hash
         # suffix, keeping each request small and cacheable.
         shards[key[-12:-10].lower()].append(item)
+        for alias in verified_legacy_detail_keys(record):
+            shards[alias[-12:-10].lower()].append({**item, "key": alias})
     for shard in range(256):
         name = f"{shard:02x}.json"
         write_text(detail_dir / name, json.dumps(shards.get(name[:2], []), ensure_ascii=False, separators=(",", ":")))
