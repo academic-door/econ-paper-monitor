@@ -1050,6 +1050,40 @@ def enrich_detail(url: str, fallback_title: str, timeout: int) -> dict[str, obje
     }
 
 
+def jare_article_records(journal: dict, target: dict, blocks: list[dict], *, acquisition: str, rest_outcome: str, max_items: int) -> list[dict]:
+    """Normalize official JARE blocks consistently across execution environments."""
+    records: list[dict] = []
+    source_url = str(target.get("source_url") or target["url"])
+    for block in blocks:
+        raw_data = {
+            "priority_toc_kind": target["kind"],
+            "jare_acquisition": acquisition,
+            "jare_rest_outcome": rest_outcome,
+        }
+        if block.get("rest_id") is not None:
+            raw_data["jare_rest_id"] = block["rest_id"]
+        records.append(
+            article_record(
+                journal,
+                title=block["title"],
+                url=block["url"],
+                source="priority_toc",
+                source_url=source_url,
+                doi=block["doi"],
+                authors=block["authors"],
+                abstract=block["abstract"],
+                published_online=block["published_online"],
+                available_online=block["published_online"],
+                date_source=target["date_source"],
+                date_confidence=target["date_confidence"],
+                raw_data=raw_data,
+            )
+        )
+        if len(records) >= max_items:
+            break
+    return records
+
+
 def fetch_target(journal: dict, target: dict[str, str], *, timeout: int, detail_limit: int, max_items: int) -> list[dict]:
     page_url = target["url"]
     if target["kind"] == "jare_rest":
@@ -1086,36 +1120,8 @@ def fetch_target(journal: dict, target: dict[str, str], *, timeout: int, detail_
                 )
             acquisition = "html-fallback"
 
-        records: list[dict] = []
-        source_url = str(target.get("source_url") or page_url)
-        for block in blocks:
-            raw_data = {
-                "priority_toc_kind": target["kind"],
-                "jare_acquisition": acquisition,
-                "jare_rest_outcome": rest_outcome,
-            }
-            if block.get("rest_id") is not None:
-                raw_data["jare_rest_id"] = block["rest_id"]
-            records.append(
-                article_record(
-                    journal,
-                    title=block["title"],
-                    url=block["url"],
-                    source="priority_toc",
-                    source_url=source_url,
-                    doi=block["doi"],
-                    authors=block["authors"],
-                    abstract=block["abstract"],
-                    published_online=block["published_online"],
-                    available_online=block["published_online"],
-                    date_source=target["date_source"],
-                    date_confidence=target["date_confidence"],
-                    raw_data=raw_data,
-                )
-            )
-            if len(records) >= max_items:
-                break
-        return records
+        return jare_article_records(journal, target, blocks, acquisition=acquisition,
+                                    rest_outcome=rest_outcome, max_items=max_items)
 
     html_text = fetch_toc_text(page_url, timeout=timeout, fallback_urls=target.get("fallback_urls"))
     if target["kind"] == "cambridge_accepted_manuscripts":
