@@ -1,15 +1,10 @@
 {
   "categories": {
-    "needs_investigation": 4
+    "needs_investigation": 2
   },
-  "checked_at": "2026-12-14T18:15:29.107231+08:00",
-  "source_health_degraded_count": 4,
+  "checked_at": "2026-12-14T19:00:39.103416+08:00",
+  "source_health_degraded_count": 2,
   "source_status_failures": [
-    {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=1; Journal of Finance: 8; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 12; Economic Development and Cultural Change: 2;",
-      "source": "crossref"
-    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
@@ -28,17 +23,7 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:european-review-of-agricultural-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:international-journal-of-game-theory"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
     },
     {
       "category": "needs_investigation",
@@ -48,12 +33,17 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
-      "source": "priority-toc:journal:review-of-economic-studies"
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
     },
     {
       "category": "needs_investigation",
@@ -66,8 +56,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "permanently_unavailable",
-      "sample_error": "feeds=33/46; Journal of International Economics: 41 via official-generated; Journal of Finance: 38 via official-generated; Journal of Financial Economics: 12 via official-generated; Review of Financia",
+      "category": "page_structure_change",
+      "sample_error": "feeds=87/120; European Review of Agricultural Economics: 2 via configured; Environmental and Resource Economics: 20 via configured; Canadian Journal of Agricultural Economics: 13 via official-generate",
       "source": "rss"
     },
     {
@@ -77,26 +67,11 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
   "sources": [
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "economic-modelling",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Economic Modelling",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -120,32 +95,17 @@
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Land Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "structural-change-and-economic-dynamics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Structural Change and Economic Dynamics",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "rss",
+        "crossref",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 15
+    "degraded_source_failures": 13
   },
-  "total_degraded": 4
+  "total_degraded": 2
 }

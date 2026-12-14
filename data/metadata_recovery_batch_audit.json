@@ -1,25 +1,25 @@
 {
   "after": {
     "abstracts": {
-      "full": 11337,
-      "missing": 275,
+      "full": 11344,
+      "missing": 276,
       "preview": 340
     },
     "authors": {
-      "available": 11935,
+      "available": 11943,
       "missing": 17
     },
-    "canonical_records": 11952,
-    "checked_at": "2026-12-14T05:21:30+00:00",
+    "canonical_records": 11960,
+    "checked_at": "2026-12-14T11:04:27+00:00",
     "integrity": {
       "boilerplate_abstracts": 0,
       "canonical_detail_key_duplicate": 0,
       "canonical_detail_key_missing": 0,
-      "daily_records": 11952,
+      "daily_records": 11960,
       "daily_same_source_title_duplicate_records": 0,
       "daily_seen_orphan_keys": 0,
       "ledger_orphan_keys": 0,
-      "machine_path_leaks": 5387,
+      "machine_path_leaks": 5515,
       "metadata_missing_status": {
         "abstract": 0,
         "authors": 0,
@@ -31,33 +31,33 @@
       "same_source_title_duplicate_records": 0,
       "seen_detail_key_duplicate": 3,
       "seen_detail_key_missing": 0,
-      "seen_records": 13921,
+      "seen_records": 13929,
       "seen_same_source_title_duplicate_records": 0,
       "title_zh_number_prefixes": 0,
       "version_relationship_groups": 117
     },
     "official_dates": {
-      "available": 11697,
+      "available": 11705,
       "confidence_counts": {
-        "A": 7381,
-        "B": 131,
-        "C": 3275,
+        "A": 7375,
+        "B": 128,
+        "C": 3292,
         "D": 519,
         "F": 646
       },
       "missing": 255,
-      "weak_confidence": 4440
+      "weak_confidence": 4457
     },
     "retry_queues": {
       "ingestion_pending": 1,
       "ingestion_resolved": 10,
       "metadata_pending": 500,
-      "metadata_total_before_limit": 5874
+      "metadata_total_before_limit": 5882
     },
     "source_health": {
       "counts": {
-        "degraded": 5,
-        "healthy": 98,
+        "degraded": 2,
+        "healthy": 101,
         "stale": 0,
         "supplemental-closed": 3,
         "unavailable": 0
@@ -72,25 +72,25 @@
   },
   "before": {
     "abstracts": {
-      "full": 11337,
-      "missing": 275,
+      "full": 11342,
+      "missing": 278,
       "preview": 340
     },
     "authors": {
-      "available": 11935,
+      "available": 11943,
       "missing": 17
     },
-    "canonical_records": 11952,
-    "checked_at": "2026-12-14T05:20:16+00:00",
+    "canonical_records": 11960,
+    "checked_at": "2026-12-14T11:03:24+00:00",
     "integrity": {
       "boilerplate_abstracts": 0,
       "canonical_detail_key_duplicate": 0,
       "canonical_detail_key_missing": 0,
-      "daily_records": 11952,
+      "daily_records": 11960,
       "daily_same_source_title_duplicate_records": 0,
       "daily_seen_orphan_keys": 0,
       "ledger_orphan_keys": 0,
-      "machine_path_leaks": 5387,
+      "machine_path_leaks": 5515,
       "metadata_missing_status": {
         "abstract": 0,
         "authors": 0,
@@ -102,33 +102,33 @@
       "same_source_title_duplicate_records": 0,
       "seen_detail_key_duplicate": 3,
       "seen_detail_key_missing": 0,
-      "seen_records": 13921,
+      "seen_records": 13929,
       "seen_same_source_title_duplicate_records": 0,
       "title_zh_number_prefixes": 0,
       "version_relationship_groups": 117
     },
     "official_dates": {
-      "available": 11697,
+      "available": 11705,
       "confidence_counts": {
-        "A": 7381,
+        "A": 7375,
         "B": 107,
-        "C": 3299,
+        "C": 3313,
         "D": 519,
         "F": 646
       },
       "missing": 255,
-      "weak_confidence": 4464
+      "weak_confidence": 4478
     },
     "retry_queues": {
       "ingestion_pending": 1,
       "ingestion_resolved": 10,
       "metadata_pending": 500,
-      "metadata_total_before_limit": 5874
+      "metadata_total_before_limit": 5882
     },
     "source_health": {
       "counts": {
-        "degraded": 5,
-        "healthy": 98,
+        "degraded": 2,
+        "healthy": 101,
         "stale": 0,
         "supplemental-closed": 3,
         "unavailable": 0
@@ -142,10 +142,10 @@
     }
   },
   "candidates": 200,
-  "checked_at": "2026-12-14T05:21:30+00:00",
+  "checked_at": "2026-12-14T11:04:27+00:00",
   "daily_occurrences": 200,
   "date_confidence_changes": {
-    "B": 24
+    "B": 21
   },
   "doi_candidates": 150,
   "errors": {
@@ -154,19 +154,22 @@
     "pii_only": 50
   },
   "failure_reasons": {
-    "api_no_usable_metadata": 126,
+    "api_no_usable_metadata": 127,
     "pii_no_usable_metadata": 50
   },
   "field_attribution": {
+    "abstract": {
+      "elsevier": 2
+    },
     "date_quality_upgrade": {
-      "openalex+crossref": 24
+      "openalex+crossref": 21
     }
   },
   "files": {
-    "daily_changed": 22,
+    "daily_changed": 21,
     "ledger_resolved": 0,
     "queue_resolved": 0,
-    "seen_updated": 24
+    "seen_updated": 23
   },
   "mode": "write",
   "pii_candidates": 50,
@@ -174,8 +177,8 @@
   "provider_health": {
     "crossref": {
       "attempts": 150,
-      "available": 89,
-      "empty": 61,
+      "available": 95,
+      "empty": 55,
       "empty_burst": false,
       "failed": 0,
       "rate_limited": 0,
@@ -187,8 +190,8 @@
     "elsevier": {
       "api_key_configured": true,
       "attempts": 150,
-      "available": 68,
-      "empty": 82,
+      "available": 70,
+      "empty": 80,
       "empty_burst": false,
       "failed": 0,
       "inst_token_configured": true,
@@ -197,7 +200,7 @@
       "skipped": 0,
       "skipped_not_needed": 0,
       "statuses": {
-        "available": 68
+        "available": 70
       }
     },
     "elsevier-pii": {
@@ -212,8 +215,8 @@
     },
     "openalex": {
       "attempts": 150,
-      "available": 96,
-      "empty": 54,
+      "available": 111,
+      "empty": 39,
       "empty_burst": false,
       "failed": 0,
       "rate_limited": 0,
@@ -225,7 +228,7 @@
     "semantic-scholar": {
       "api_key_configured": true,
       "attempts": 150,
-      "available": 1,
+      "available": 0,
       "control": {
         "circuit_open": true,
         "client_target_rps": 0.2,
@@ -240,40 +243,41 @@
         "min_interval_seconds": 5.0,
         "provider": "semantic-scholar",
         "provider_rate_limit_rps": 1.0,
-        "rate_limited_count": 3,
-        "recent_attempts": 4,
-        "recent_rate_limited": 3,
-        "recent_rate_limited_ratio": 0.75,
+        "rate_limited_count": 2,
+        "recent_attempts": 2,
+        "recent_rate_limited": 2,
+        "recent_rate_limited_ratio": 1.0,
         "recent_window": 20,
         "skip_after": 20,
         "workload_class": "metadata_recovery"
       },
       "empty": 0,
       "empty_burst": false,
-      "failed": 149,
-      "rate_limited": 3,
+      "failed": 150,
+      "rate_limited": 2,
       "retried_after_empty": false,
-      "skipped": 146,
+      "skipped": 148,
       "skipped_not_needed": 0,
       "statuses": {
-        "rate_limited": 3,
-        "skipped_rate_limited": 146
+        "rate_limited": 2,
+        "skipped_rate_limited": 148
       }
     }
   },
   "providers": {
-    "crossref": 89,
-    "elsevier": 68,
-    "openalex": 96,
-    "semantic-scholar": 1
+    "crossref": 95,
+    "elsevier": 70,
+    "openalex": 111,
+    "semantic-scholar": 0
   },
   "recovered": {
-    "date": 24
+    "abstract": 2,
+    "date": 21
   },
   "shortfall": {
-    "abstract_not_recovered": 150,
-    "authors_not_recovered": 8,
-    "date_not_recovered": 60,
+    "abstract_not_recovered": 148,
+    "authors_not_recovered": 9,
+    "date_not_recovered": 45,
     "pii_abstract_not_recovered": 5,
     "pii_date_not_recovered": 48
   }
