@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 4
   },
-  "checked_at": "2026-12-14T14:20:25.845271+08:00",
+  "checked_at": "2026-12-14T15:45:26.216191+08:00",
   "source_health_degraded_count": 4,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=5; Journal of Finance: 8; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 12; Economic Development and Cultural Change: 2;",
+      "sample_error": "partial_success failures=1; Journal of Finance: 8; Journal of Financial Economics: 8; Review of Financial Studies: 7; Journal of Development Economics: 12; Economic Development and Cultural Change: 2;",
       "source": "crossref"
     },
     {
@@ -28,22 +28,27 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:european-review-of-agricultural-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-law-economics-and-organization"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-economic-design"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-financial-studies"
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
     },
     {
       "category": "needs_investigation",
@@ -130,7 +135,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 12
+    "degraded_source_failures": 13
   },
   "total_degraded": 4
 }
