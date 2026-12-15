@@ -2,14 +2,9 @@
   "categories": {
     "needs_investigation": 3
   },
-  "checked_at": "2026-12-15T21:05:21.249886+08:00",
+  "checked_at": "2026-12-15T22:17:07.535967+08:00",
   "source_health_degraded_count": 3,
   "source_status_failures": [
-    {
-      "category": "transient_network",
-      "sample_error": "partial_success failures=1; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 19; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
-      "source": "crossref"
-    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
@@ -53,11 +48,6 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:review-of-economic-design"
     },
     {
@@ -71,8 +61,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=87/120; European Review of Agricultural Economics: 2 via configured; Environmental and Resource Economics: 20 via configured; Canadian Journal of Agricultural Economics: 13 via official-generate",
+      "category": "permanently_unavailable",
+      "sample_error": "feeds=33/46; Journal of International Economics: 41 via official-generated; Journal of Finance: 38 via official-generated; Journal of Financial Economics: 12 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -82,7 +72,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 19 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
       "source": "working-papers"
     }
   ],
@@ -95,8 +85,8 @@
       "journal_id": "energy-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Energy Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
+      "status_category": "needs_investigation",
+      "status_source": "publisher-detail",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -110,8 +100,8 @@
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
+      "status_category": "needs_investigation",
+      "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -125,8 +115,8 @@
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Land Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
+      "status_category": "permanently_unavailable",
+      "status_source": "rss",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -135,7 +125,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 16
+    "degraded_source_failures": 14
   },
   "total_degraded": 3
 }
