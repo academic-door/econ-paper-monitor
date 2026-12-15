@@ -1,13 +1,19 @@
 {
   "categories": {
-    "needs_investigation": 4
+    "needs_investigation": 4,
+    "permanently_unavailable": 1
   },
-  "checked_at": "2026-12-16T01:38:36.667737+08:00",
-  "source_health_degraded_count": 4,
+  "checked_at": "2026-12-16T02:49:16.522771+08:00",
+  "source_health_degraded_count": 5,
   "source_status_failures": [
     {
+      "category": "needs_investigation",
+      "sample_error": "partial_success successful=5/6; 中国农村经济: 9; 世界经济: 7; 经济研究: 11; 管理世界: 0; 中国工业经济: 9; 数量经济技术经济研究: 9",
+      "source": "cn-journals"
+    },
+    {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=5; Journal of Finance: 7; Journal of Financial Economics: 8; Review of Financial Studies: 6; Journal of Development Economics: 11; Economic Development and Cultural Change: 1;",
+      "sample_error": "partial_success failures=7; Journal of Finance: 7; Journal of Financial Economics: 9; Review of Financial Studies: 6; Journal of Development Economics: 12; Economic Development and Cultural Change: 1;",
       "source": "crossref"
     },
     {
@@ -28,17 +34,27 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-law-economics-and-organization"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-financial-studies"
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-economics-and-statistics"
     },
     {
       "category": "needs_investigation",
@@ -126,11 +142,26 @@
         "crossref",
         "openalex-recall"
       ]
+    },
+    {
+      "category": "permanently_unavailable",
+      "category_counts": {
+        "permanently_unavailable": 1
+      },
+      "journal_id": "journal-379b4022ce",
+      "sample_error": "CBPT/CNKI returned captcha or validation page; needs authenticated or alternate source",
+      "source": "管理世界",
+      "status_category": "needs_investigation",
+      "status_source": "cn-journals",
+      "usable_paths": [
+        "cnki-rss",
+        "openalex-recall"
+      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 12
+    "degraded_source_failures": 15
   },
-  "total_degraded": 4
+  "total_degraded": 5
 }
