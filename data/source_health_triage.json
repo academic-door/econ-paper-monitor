@@ -2,9 +2,14 @@
   "categories": {
     "needs_investigation": 3
   },
-  "checked_at": "2026-12-15T15:10:03.188695+08:00",
+  "checked_at": "2026-12-15T16:03:41.482297+08:00",
   "source_health_degraded_count": 3,
   "source_status_failures": [
+    {
+      "category": "needs_investigation",
+      "sample_error": "partial_success failures=1; Agricultural Economics: 14; Journal of the Association of Environmental and Resource Economists: 19; Land Economics: 6; Land Use Policy: 40; European Review of Agricultural",
+      "source": "crossref"
+    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
@@ -28,7 +33,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
@@ -51,8 +61,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "permanently_unavailable",
-      "sample_error": "feeds=33/46; Journal of International Economics: 41 via official-generated; Journal of Finance: 38 via official-generated; Journal of Financial Economics: 12 via official-generated; Review of Financia",
+      "category": "page_structure_change",
+      "sample_error": "feeds=87/120; European Review of Agricultural Economics: 2 via configured; Environmental and Resource Economics: 20 via configured; Canadian Journal of Agricultural Economics: 13 via official-generate",
       "source": "rss"
     },
     {
@@ -62,7 +72,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 19 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -76,9 +86,24 @@
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
-      "status_source": "priority-toc:jare",
+      "status_source": "crossref",
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-population-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Population Economics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -90,32 +115,17 @@
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Land Economics",
-      "status_category": "permanently_unavailable",
-      "status_source": "rss",
+      "status_category": "needs_investigation",
+      "status_source": "crossref",
       "usable_paths": [
         "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "structural-change-and-economic-dynamics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Structural Change and Economic Dynamics",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 12
+    "degraded_source_failures": 14
   },
   "total_degraded": 3
 }
