@@ -4,23 +4,23 @@
     "external_sentinel_broader_relevant_candidates": 18,
     "external_sentinel_econ_expand_candidates": 0,
     "external_sentinel_missing": 0,
-    "external_sentinel_out_of_scope_references": 1,
+    "external_sentinel_out_of_scope_references": 3,
     "formal_journal_missing": 0,
     "formal_journals": 106,
-    "missing_abstract_today": 0,
+    "missing_abstract_today": 6,
     "missing_authors_today_journals": 0,
     "recent72_missing": 0,
-    "seen": 14063,
+    "seen": 14079,
     "source_crossref_only": 0,
-    "source_degraded": 2,
-    "source_healthy": 101,
-    "today": 20
+    "source_degraded": 1,
+    "source_healthy": 102,
+    "today": 35
   },
   "date": "2026-12-16",
   "failures": [],
-  "generated_at": "2026-12-16T10:22:32+00:00",
+  "generated_at": "2026-12-16T15:51:08+00:00",
   "local_cnki": {
-    "age_hours": 30.17,
+    "age_hours": 35.65,
     "count": 96,
     "fresh": false,
     "freshness_code": "stale",
@@ -36,11 +36,11 @@
       "broader_relevant_candidates": 18,
       "econ_expand_candidates": 0,
       "formal_scope_missing": 0,
-      "out_of_scope_references": 1
+      "out_of_scope_references": 3
     }
   },
   "source_health": {
-    "checked_at": "2026-12-16T10:17:38+00:00",
+    "checked_at": "2026-12-16T15:43:50+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -59,16 +59,6 @@
           "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "The University of Chicago Press",
-          "usable_paths": [
-            "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Land Economics",
-          "journal_id": "land-economics",
-          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-          "publisher": "University of Wisconsin Press",
           "usable_paths": [
             "crossref",
             "openalex-recall"
@@ -97,15 +87,6 @@
       ],
       "single_path_degraded": [
         {
-          "journal": "Land Economics",
-          "journal_id": "land-economics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
           "journal": "Journal of Agricultural and Resource Economics",
           "journal_id": "journal-of-agricultural-and-resource-economics",
           "next_action": "add or verify an independent fallback path",
@@ -120,10 +101,14 @@
   "warnings": [
     {
       "code": "formal_sources_crossref_plus_recall",
-      "count": 5
+      "count": 4
     },
     {
-      "age_hours": 30.17,
+      "code": "missing_abstract_today",
+      "count": 6
+    },
+    {
+      "age_hours": 35.65,
       "code": "local_cnki_stale",
       "state": "stale"
     }
