@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 5
+    "needs_investigation": 6
   },
-  "checked_at": "2026-12-17T04:11:36.533455+08:00",
-  "source_health_degraded_count": 5,
+  "checked_at": "2026-12-17T07:17:02.958040+08:00",
+  "source_health_degraded_count": 6,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 12; Land Economics: 6; Land Use Policy: 42; European Review of Agricultural",
+      "sample_error": "partial_success failures=6; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 12; Land Economics: 6; Land Use Policy: 42; European Review of Agricultural",
       "source": "crossref"
     },
     {
@@ -23,12 +23,22 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
+      "source": "priority-toc:journal:economic-journal"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+      "source": "priority-toc:journal:european-review-of-agricultural-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
     },
     {
       "category": "needs_investigation",
@@ -52,7 +62,7 @@
     },
     {
       "category": "page_structure_change",
-      "sample_error": "feeds=88/122; European Review of Agricultural Economics: 2 via configured; Environmental and Resource Economics: 20 via configured; Canadian Journal of Agricultural Economics: 14 via official-generate",
+      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 14 via official-generated; Australian Journal of Agricultural and Resource Economics: 67 via official-generated; Applied Economic Perspectives",
       "source": "rss"
     },
     {
@@ -66,27 +76,17 @@
       "source": "working-paper:iza"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "partial_success failures=2; nber: 30 via specialized-api; iza: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:",
+      "category": "transient_network",
+      "sample_error": "TimeoutError: The read operation timed out",
+      "source": "working-paper:voxeu-cepr-columns"
+    },
+    {
+      "category": "transient_network",
+      "sample_error": "partial_success failures=3; nber: 30 via specialized-api; iza: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:",
       "source": "working-papers"
     }
   ],
   "sources": [
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "economic-modelling",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Economic Modelling",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -98,7 +98,6 @@
       "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -122,9 +121,39 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-679eaa2a0c",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
+      "source": "世界经济",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-f69300dae2",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
       "source": "中国农村经济",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-bf2aa9381f",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
+      "source": "中国工业经济",
       "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
@@ -150,7 +179,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 13
+    "degraded_source_failures": 16
   },
-  "total_degraded": 5
+  "total_degraded": 6
 }

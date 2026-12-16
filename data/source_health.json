@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-16T20:11:36+00:00",
+  "checked_at": "2026-12-16T23:17:02+00:00",
   "counts": {
-    "degraded": 5,
-    "healthy": 98,
+    "degraded": 6,
+    "healthy": 97,
     "stale": 0,
     "supplemental-closed": 3,
     "unavailable": 0
@@ -42,7 +42,6 @@
         "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
         "publisher": "Western Agricultural Economics Association",
         "usable_paths": [
-          "crossref",
           "openalex-recall"
         ]
       },
@@ -72,7 +71,6 @@
         "journal_id": "journal-of-agricultural-and-resource-economics",
         "next_action": "add or verify an independent fallback path",
         "usable_paths": [
-          "crossref",
           "openalex-recall"
         ]
       },
@@ -86,8 +84,8 @@
         ]
       },
       {
-        "journal": "中国农村经济",
-        "journal_id": "journal-f69300dae2",
+        "journal": "世界经济",
+        "journal_id": "journal-679eaa2a0c",
         "next_action": "add or verify an independent fallback path",
         "usable_paths": [
           "cn-journals",
@@ -95,11 +93,20 @@
         ]
       },
       {
-        "journal": "Economic Modelling",
-        "journal_id": "economic-modelling",
+        "journal": "中国工业经济",
+        "journal_id": "journal-bf2aa9381f",
         "next_action": "add or verify an independent fallback path",
         "usable_paths": [
-          "rss",
+          "cn-journals",
+          "openalex-recall"
+        ]
+      },
+      {
+        "journal": "中国农村经济",
+        "journal_id": "journal-f69300dae2",
+        "next_action": "add or verify an independent fallback path",
+        "usable_paths": [
+          "cn-journals",
           "openalex-recall"
         ]
       }
@@ -135,7 +142,7 @@
       "checked_age_days": 0.0,
       "coverage": "supplemental",
       "crossref_count": 0,
-      "crossref_status": "ok",
+      "crossref_status": "rate_limited",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
@@ -157,7 +164,6 @@
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -173,6 +179,60 @@
       "last_checked_at": "2026-12-17",
       "level": "degraded",
       "publisher": "国务院发展研究中心",
+      "registry_age_days": 0,
+      "rss_count": 0,
+      "rss_status": "none",
+      "specialized_paths": [
+        "cn-journals"
+      ],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
+      "journal": "世界经济",
+      "journal_id": "journal-679eaa2a0c",
+      "last_checked_at": "2026-12-17",
+      "level": "degraded",
+      "publisher": "中国社会科学院、中国世界经济学会与世界经济与政治研究所",
+      "registry_age_days": 0,
+      "rss_count": 0,
+      "rss_status": "discovered",
+      "specialized_paths": [
+        "cn-journals"
+      ],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
+      "journal": "中国工业经济",
+      "journal_id": "journal-bf2aa9381f",
+      "last_checked_at": "2026-12-17",
+      "level": "degraded",
+      "publisher": "中国社会科学院、中国社会科学院工业经济研究所",
       "registry_age_days": 0,
       "rss_count": 0,
       "rss_status": "none",
@@ -212,31 +272,6 @@
       ],
       "usable_paths": [
         "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "checked_age_days": 0.0,
-      "coverage": "official_or_specialized",
-      "crossref_count": 0,
-      "crossref_status": "rate_limited",
-      "degradation_reason": "single_path",
-      "failed_paths": [],
-      "journal": "Economic Modelling",
-      "journal_id": "economic-modelling",
-      "last_checked_at": "2026-12-17",
-      "level": "degraded",
-      "publisher": "Elsevier",
-      "registry_age_days": 0,
-      "rss_count": 60,
-      "rss_status": "official-generated",
-      "specialized_paths": [],
-      "supplemental_closed_note": null,
-      "supplemental_paths": [
-        "openalex-recall"
-      ],
-      "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     }
@@ -308,7 +343,7 @@
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
-          "message": "HTTP_BLOCK, RATE_LIMITED",
+          "message": "PARSER_FAILURE, HTTP_BLOCK",
           "path": "priority-toc"
         }
       ],
@@ -422,7 +457,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 10,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -856,7 +891,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 22,
+      "crossref_count": 25,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2511,7 +2546,7 @@
       "checked_age_days": 0.0,
       "coverage": "supplemental",
       "crossref_count": 0,
-      "crossref_status": "ok",
+      "crossref_status": "rate_limited",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
@@ -2533,7 +2568,6 @@
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -2622,17 +2656,17 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "ok",
-      "degradation_reason": null,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
       "failed_paths": [],
       "journal": "世界经济",
       "journal_id": "journal-679eaa2a0c",
       "last_checked_at": "2026-12-17",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "中国社会科学院、中国世界经济学会与世界经济与政治研究所",
       "registry_age_days": 0,
       "rss_count": 0,
-      "rss_status": "none",
+      "rss_status": "discovered",
       "specialized_paths": [
         "cn-journals"
       ],
@@ -2641,7 +2675,6 @@
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
         "cn-journals",
         "openalex-recall"
       ]
@@ -2678,13 +2711,13 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "ok",
-      "degradation_reason": null,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
       "failed_paths": [],
       "journal": "中国工业经济",
       "journal_id": "journal-bf2aa9381f",
       "last_checked_at": "2026-12-17",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "中国社会科学院、中国社会科学院工业经济研究所",
       "registry_age_days": 0,
       "rss_count": 0,
@@ -2697,7 +2730,6 @@
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
         "cn-journals",
         "openalex-recall"
       ]
@@ -2861,7 +2893,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 18,
+      "crossref_count": 25,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -2996,14 +3028,14 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 0,
-      "crossref_status": "rate_limited",
-      "degradation_reason": "single_path",
+      "crossref_count": 44,
+      "crossref_status": "ok",
+      "degradation_reason": null,
       "failed_paths": [],
       "journal": "Economic Modelling",
       "journal_id": "economic-modelling",
       "last_checked_at": "2026-12-17",
-      "level": "degraded",
+      "level": "healthy",
       "publisher": "Elsevier",
       "registry_age_days": 0,
       "rss_count": 60,
@@ -3015,6 +3047,7 @@
       ],
       "usable_paths": [
         "rss",
+        "crossref",
         "openalex-recall"
       ]
     },
