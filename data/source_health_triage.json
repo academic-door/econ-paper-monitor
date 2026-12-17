@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 2
   },
-  "checked_at": "2026-12-17T10:45:21.334898+08:00",
+  "checked_at": "2026-12-17T13:58:59.944616+08:00",
   "source_health_degraded_count": 2,
   "source_status_failures": [
     {
-      "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 12; Land Economics: 6; Land Use Policy: 42; European Review of Agricultural",
+      "category": "rate_limited",
+      "sample_error": "partial_success failures=1; Journal of Finance: 4; Journal of Financial Economics: 9; Review of Financial Studies: 6; Journal of Development Economics: 12; Economic Development and Cultural Change: 0;",
       "source": "crossref"
     },
     {
@@ -61,8 +61,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 14 via official-generated; Australian Journal of Agricultural and Resource Economics: 67 via official-generated; Applied Economic Perspectives",
+      "category": "needs_investigation",
+      "sample_error": "feeds=34/46; Journal of Economic History: 11 via configured; Journal of International Economics: 41 via official-generated; Journal of Finance: 38 via official-generated; Journal of Financial Economic",
       "source": "rss"
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=2; nber: 30 via specialized-api; iza: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:",
+      "sample_error": "partial_success failures=2; nber: 12 via specialized-api; iza: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:",
       "source": "working-papers"
     }
   ],
@@ -91,7 +91,7 @@
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
-      "status_source": "crossref",
+      "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -102,13 +102,13 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-economic-history",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Economic History",
-      "status_category": null,
-      "status_source": null,
+      "journal_id": "journal-679eaa2a0c",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
+      "source": "世界经济",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
       "usable_paths": [
-        "rss",
+        "cn-journals",
         "openalex-recall"
       ]
     }

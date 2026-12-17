@@ -1,6 +1,6 @@
 {
   "expected_metadata_gap_counts": {
-    "abstract:book_review": 2,
+    "abstract:book_review": 1,
     "abstract:correction_notice": 1,
     "abstract:editorial_preface": 1,
     "abstract:issue_front_matter": 1,
@@ -14,10 +14,10 @@
   "reason_counts": {
     "missing_abstract": 86,
     "missing_authors": 2,
-    "weak_date_evidence": 487
+    "weak_date_evidence": 488
   },
   "recent_candidates": 500,
-  "recent_candidates_before_limit": 554,
+  "recent_candidates_before_limit": 556,
   "recent_window_start": "2026-11-18",
   "records": [
     {
@@ -189,7 +189,7 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S0954349X26002109?dgcid=rss_sd_all"
     },
     {
-      "date_confidence": "A",
+      "date_confidence": "C",
       "doi": "10.1016/j.jmoneco.2026.104036",
       "first_seen": "2026-12-16T20:08:16+00:00",
       "historical_backfill": false,
@@ -203,7 +203,8 @@
         1
       ],
       "reasons": [
-        "missing_abstract"
+        "missing_abstract",
+        "weak_date_evidence"
       ],
       "recency_basis": "official_date",
       "source_id": null,
@@ -2587,6 +2588,29 @@
     },
     {
       "date_confidence": "C",
+      "doi": "10.1016/j.jeem.2026.103463",
+      "first_seen": "2026-12-16T20:08:32+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.jeem.2026.103463",
+      "journal": "Journal of Environmental Economics and Management",
+      "official_date": "2026-12-16",
+      "priority": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Adapting to natural disasters through better information: Evidence from the home seller disclosure requirement",
+      "url": "https://doi.org/10.1016/j.jeem.2026.103463"
+    },
+    {
+      "date_confidence": "C",
       "doi": "10.1016/j.jinteco.2026.104363",
       "first_seen": "2026-12-16T20:07:51+00:00",
       "historical_backfill": false,
@@ -2722,6 +2746,29 @@
       "source_type": "journal",
       "title": "The Shadows of a Shattered Economy: How Persistent Are Increases in Extremist Voting?",
       "url": "https://doi.org/10.1017/s0022050726101685"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1093/rfs/hhag105",
+      "first_seen": "2026-12-17T05:30:33+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1093/rfs/hhag105",
+      "journal": "Review of Financial Studies",
+      "official_date": "2026-12-16",
+      "priority": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets",
+      "url": "https://doi.org/10.1093/rfs/hhag105"
     },
     {
       "date_confidence": "C",
@@ -11565,58 +11612,9 @@
       "source_type": "journal",
       "title": "Proud to Belong: The Impact of Ethics Training on Police Officers in Ghana",
       "url": "https://www.aeaweb.org/articles?id=10.1257/app.20250977"
-    },
-    {
-      "date_confidence": "F",
-      "doi": "10.1257/jel.20260027",
-      "expected_metadata_gaps": {
-        "abstract": "book_review"
-      },
-      "first_seen": "2026-11-23T16:20:44+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/jel.20260027",
-      "journal": "Journal of Economic Literature",
-      "official_date": null,
-      "priority": [
-        0,
-        1,
-        1,
-        24
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "first_seen",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "The Hidden Victims: Civilian Casualties of the Two World Wars by Cormac Ó Gráda",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20260027"
-    },
-    {
-      "date_confidence": "F",
-      "doi": "10.1257/mic.20240264",
-      "first_seen": "2026-11-23T16:20:51+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/mic.20240264",
-      "journal": "American Economic Journal: Microeconomics",
-      "official_date": null,
-      "priority": [
-        0,
-        1,
-        1,
-        24
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "first_seen",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Revealed Incomplete Preferences",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/mic.20240264"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 5996,
+  "total_candidates_before_limit": 5998,
   "truncated": true
 }
