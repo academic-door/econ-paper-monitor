@@ -2,7 +2,7 @@
   "categories": {
     "needs_investigation": 1
   },
-  "checked_at": "2026-12-17T19:26:10.082986+08:00",
+  "checked_at": "2026-12-17T21:18:34.876477+08:00",
   "source_health_degraded_count": 1,
   "source_status_failures": [
     {
@@ -23,12 +23,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
+      "source": "priority-toc:journal:european-review-of-agricultural-economics"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
+      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
     },
     {
       "category": "needs_investigation",
@@ -38,7 +38,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-economics-and-statistics"
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
     },
     {
       "category": "needs_investigation",
@@ -51,8 +56,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 14 via official-generated; Australian Journal of Agricultural and Resource Economics: 67 via official-generated; Applied Economic Perspectives",
+      "category": "needs_investigation",
+      "sample_error": "feeds=34/46; Journal of Economic History: 11 via configured; Journal of International Economics: 41 via official-generated; Journal of Finance: 38 via official-generated; Journal of Financial Economic",
       "source": "rss"
     },
     {
@@ -67,7 +72,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=2; nber: 30 via specialized-api; iza: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:",
+      "sample_error": "partial_success failures=2; nber: 12 via specialized-api; iza: HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:",
       "source": "working-papers"
     }
   ],
@@ -90,7 +95,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 13
+    "degraded_source_failures": 14
   },
   "total_degraded": 1
 }
