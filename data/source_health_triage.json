@@ -1,29 +1,40 @@
 {
   "categories": {
-    "needs_investigation": 10
+    "needs_investigation": 2,
+    "permanently_unavailable": 1
   },
-  "checked_at": "2026-12-18T07:01:27.654360+08:00",
-  "source_health_degraded_count": 10,
+  "checked_at": "2026-12-18T09:59:19.518925+08:00",
+  "source_health_degraded_count": 3,
   "source_status_failures": [
     {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=7; Journal of Finance: 4; Journal of Financial Economics: 10; Review of Financial Studies: 6; Journal of Development Economics: 13; Economic Development and Cultural Change: 0",
+      "category": "needs_investigation",
+      "sample_error": "partial_success successful=5/6; 中国农村经济: 9; 世界经济: 7; 经济研究: 11; 管理世界: 0; 中国工业经济: 9; 数量经济技术经济研究: 9",
+      "source": "cn-journals"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "partial_success failures=1; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 12; Land Economics: 6; Land Use Policy: 43; European Review of Agricultural",
       "source": "crossref"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
+      "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:economic-journal"
+      "source": "priority-toc:journal:applied-economics"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:european-review-of-agricultural-economics"
+      "source": "priority-toc:journal:international-journal-of-game-theory"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
     },
     {
       "category": "needs_investigation",
@@ -32,12 +43,22 @@
     },
     {
       "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
       "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
       "source": "publisher-detail"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "feeds=34/46; Journal of Economic History: 11 via configured; Journal of International Economics: 42 via official-generated; Journal of Finance: 38 via official-generated; Journal of Financial Economic",
+      "category": "page_structure_change",
+      "sample_error": "feeds=87/123; Canadian Journal of Agricultural Economics: 14 via official-generated; Australian Journal of Agricultural and Resource Economics: 67 via official-generated; Applied Economic Perspectives",
       "source": "rss"
     },
     {
@@ -47,7 +68,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 19 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -57,27 +78,13 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "economic-modelling",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Economic Modelling",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
-      "sample_error": "NETWORK_FAILURE",
+      "sample_error": "CHALLENGE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
-      "status_source": "priority-toc:jare",
+      "status_source": "crossref",
       "usable_paths": [
+        "crossref",
         "openalex-recall"
       ]
     },
@@ -97,114 +104,24 @@
       ]
     },
     {
-      "category": "needs_investigation",
+      "category": "permanently_unavailable",
       "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "structural-change-and-economic-dynamics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Structural Change and Economic Dynamics",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-679eaa2a0c",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "世界经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-f69300dae2",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "中国农村经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-bf2aa9381f",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "中国工业经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-edcb877d78",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "数量经济技术经济研究",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
+        "permanently_unavailable": 1
       },
       "journal_id": "journal-379b4022ce",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
+      "sample_error": "CBPT/CNKI returned captcha or validation page; needs authenticated or alternate source",
       "source": "管理世界",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": "needs_investigation",
+      "status_source": "cn-journals",
       "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-ba9f46c919",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "经济研究",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
+        "crossref",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 9
+    "degraded_source_failures": 13
   },
-  "total_degraded": 10
+  "total_degraded": 3
 }
