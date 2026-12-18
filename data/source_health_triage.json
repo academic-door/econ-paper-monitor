@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 2
   },
-  "checked_at": "2026-12-18T18:51:50.499392+08:00",
+  "checked_at": "2026-12-19T00:35:53.128437+08:00",
   "source_health_degraded_count": 2,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=1; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 12; Land Economics: 6; Land Use Policy: 43; European Review of Agricultural",
+      "sample_error": "partial_success failures=2; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 12; Land Economics: 6; Land Use Policy: 44; European Review of Agricultural",
       "source": "crossref"
     },
     {
@@ -18,7 +18,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:economic-journal"
+      "source": "priority-toc:journal:applied-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:european-review-of-agricultural-economics"
     },
     {
       "category": "needs_investigation",
@@ -33,7 +38,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
       "category": "needs_investigation",
@@ -57,7 +67,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 19 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -73,7 +83,6 @@
       "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -82,20 +91,20 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-bf2aa9381f",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "中国工业经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "journal_id": "journal-of-economic-behavior-and-organization",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Economic Behavior and Organization",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
-        "cn-journals",
+        "rss",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 11
+    "degraded_source_failures": 13
   },
   "total_degraded": 2
 }
