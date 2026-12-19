@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 6
+    "needs_investigation": 3
   },
-  "checked_at": "2026-12-19T05:19:53.694996+08:00",
-  "source_health_degraded_count": 6,
+  "checked_at": "2026-12-19T08:47:21.765578+08:00",
+  "source_health_degraded_count": 3,
   "source_status_failures": [
     {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Journal of Finance: 4; Journal of Financial Economics: 10; Review of Financial Studies: 5; Journal of Development Economics: 14; Economic Development and Cultural Change: 0",
+      "category": "needs_investigation",
+      "sample_error": "partial_success failures=1; Journal of Finance: 4; Journal of Financial Economics: 10; Review of Financial Studies: 5; Journal of Development Economics: 14; Economic Development and Cultural Change: 0",
       "source": "crossref"
     },
     {
@@ -43,7 +43,17 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-economic-design"
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-financial-studies"
     },
     {
       "category": "needs_investigation",
@@ -102,65 +112,20 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-679eaa2a0c",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "世界经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "journal_id": "journal-of-economic-behavior-and-organization",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Economic Behavior and Organization",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-f69300dae2",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "中国农村经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-bf2aa9381f",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "中国工业经济",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-379b4022ce",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "管理世界",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "cn-journals",
+        "rss",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 12
+    "degraded_source_failures": 14
   },
-  "total_degraded": 6
+  "total_degraded": 3
 }

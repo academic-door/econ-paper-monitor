@@ -10,17 +10,17 @@
     "missing_abstract_today": 0,
     "missing_authors_today_journals": 0,
     "recent72_missing": 0,
-    "seen": 14272,
+    "seen": 14274,
     "source_crossref_only": 0,
-    "source_degraded": 6,
-    "source_healthy": 97,
+    "source_degraded": 3,
+    "source_healthy": 99,
     "today": 0
   },
   "date": "2026-12-19",
   "failures": [],
-  "generated_at": "2026-12-18T21:21:01+00:00",
+  "generated_at": "2026-12-19T00:48:18+00:00",
   "local_cnki": {
-    "age_hours": 89.14,
+    "age_hours": 92.6,
     "count": 96,
     "fresh": false,
     "freshness_code": "stale",
@@ -40,7 +40,7 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-18T21:19:53+00:00",
+    "checked_at": "2026-12-19T00:47:21+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -59,6 +59,16 @@
           "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "The University of Chicago Press",
+          "usable_paths": [
+            "crossref",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Environmental and Resource Economics",
+          "journal_id": "environmental-and-resource-economics",
+          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
+          "publisher": "Springer-Verlag",
           "usable_paths": [
             "crossref",
             "openalex-recall"
@@ -87,47 +97,20 @@
       ],
       "single_path_degraded": [
         {
+          "journal": "Journal of Economic Behavior and Organization",
+          "journal_id": "journal-of-economic-behavior-and-organization",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
           "journal": "Journal of Agricultural and Resource Economics",
           "journal_id": "journal-of-agricultural-and-resource-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "管理世界",
-          "journal_id": "journal-379b4022ce",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "cn-journals",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "世界经济",
-          "journal_id": "journal-679eaa2a0c",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "cn-journals",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "中国工业经济",
-          "journal_id": "journal-bf2aa9381f",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "cn-journals",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "中国农村经济",
-          "journal_id": "journal-f69300dae2",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "cn-journals",
             "openalex-recall"
           ]
         },
@@ -146,10 +129,10 @@
   "warnings": [
     {
       "code": "formal_sources_crossref_plus_recall",
-      "count": 4
+      "count": 5
     },
     {
-      "age_hours": 89.14,
+      "age_hours": 92.6,
       "code": "local_cnki_stale",
       "state": "stale"
     }
