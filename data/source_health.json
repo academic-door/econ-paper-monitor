@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-19T20:06:41+00:00",
+  "checked_at": "2026-12-19T22:16:28+00:00",
   "counts": {
-    "degraded": 3,
-    "healthy": 100,
+    "degraded": 5,
+    "healthy": 97,
     "stale": 0,
-    "supplemental-closed": 3,
+    "supplemental-closed": 4,
     "unavailable": 0
   },
   "coverage_counts": {
@@ -37,20 +37,20 @@
         ]
       },
       {
-        "journal": "Journal of Agricultural and Resource Economics",
-        "journal_id": "journal-of-agricultural-and-resource-economics",
+        "journal": "Environmental and Resource Economics",
+        "journal_id": "environmental-and-resource-economics",
         "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-        "publisher": "Western Agricultural Economics Association",
+        "publisher": "Springer-Verlag",
         "usable_paths": [
           "crossref",
           "openalex-recall"
         ]
       },
       {
-        "journal": "世界经济",
-        "journal_id": "journal-679eaa2a0c",
+        "journal": "Journal of Agricultural and Resource Economics",
+        "journal_id": "journal-of-agricultural-and-resource-economics",
         "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-        "publisher": "中国社会科学院、中国世界经济学会与世界经济与政治研究所",
+        "publisher": "Western Agricultural Economics Association",
         "usable_paths": [
           "crossref",
           "openalex-recall"
@@ -91,7 +91,25 @@
         "journal_id": "journal-679eaa2a0c",
         "next_action": "add or verify an independent fallback path",
         "usable_paths": [
-          "crossref",
+          "cn-journals",
+          "openalex-recall"
+        ]
+      },
+      {
+        "journal": "数量经济技术经济研究",
+        "journal_id": "journal-edcb877d78",
+        "next_action": "add or verify an independent fallback path",
+        "usable_paths": [
+          "cn-journals",
+          "openalex-recall"
+        ]
+      },
+      {
+        "journal": "中国农村经济",
+        "journal_id": "journal-f69300dae2",
+        "next_action": "add or verify an independent fallback path",
+        "usable_paths": [
+          "cn-journals",
           "openalex-recall"
         ]
       }
@@ -155,16 +173,11 @@
     },
     {
       "checked_age_days": 0.0,
-      "coverage": "supplemental",
+      "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "ok",
-      "degradation_reason": "failed_path",
-      "failed_paths": [
-        {
-          "message": "missing output",
-          "path": "cn-journals"
-        }
-      ],
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
       "journal": "世界经济",
       "journal_id": "journal-679eaa2a0c",
       "last_checked_at": "2026-12-20",
@@ -172,14 +185,70 @@
       "publisher": "中国社会科学院、中国世界经济学会与世界经济与政治研究所",
       "registry_age_days": 0,
       "rss_count": 0,
-      "rss_status": "discovered",
-      "specialized_paths": [],
+      "rss_status": "none",
+      "specialized_paths": [
+        "cn-journals"
+      ],
       "supplemental_closed_note": null,
       "supplemental_paths": [
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
+      "journal": "数量经济技术经济研究",
+      "journal_id": "journal-edcb877d78",
+      "last_checked_at": "2026-12-20",
+      "level": "degraded",
+      "publisher": "中国社会科学院数量经济与技术经济研究所",
+      "registry_age_days": 0,
+      "rss_count": 0,
+      "rss_status": "none",
+      "specialized_paths": [
+        "cn-journals"
+      ],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "cn-journals",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
+      "journal": "中国农村经济",
+      "journal_id": "journal-f69300dae2",
+      "last_checked_at": "2026-12-20",
+      "level": "degraded",
+      "publisher": "中国社会科学院农村发展研究所",
+      "registry_age_days": 0,
+      "rss_count": 0,
+      "rss_status": "none",
+      "specialized_paths": [
+        "cn-journals"
+      ],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "cn-journals",
         "openalex-recall"
       ]
     }
@@ -218,7 +287,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 13,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -246,7 +315,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 22,
+      "crossref_count": 3,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -277,7 +346,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 22,
+      "crossref_count": 7,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -303,7 +372,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 11,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -334,7 +403,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 12,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -365,7 +434,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 4,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -396,7 +465,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 43,
+      "crossref_count": 14,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -422,7 +491,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 5,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -582,7 +651,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -636,7 +705,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 35,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -693,7 +762,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 30,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -825,7 +894,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 3,
+      "crossref_count": 1,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -962,7 +1031,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 40,
+      "crossref_count": 10,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1071,7 +1140,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 20,
+      "crossref_count": 9,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1175,7 +1244,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 6,
+      "crossref_count": 1,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1253,7 +1322,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 40,
+      "crossref_count": 4,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1331,7 +1400,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 12,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1357,7 +1426,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 26,
+      "crossref_count": 10,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1383,7 +1452,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 13,
+      "crossref_count": 4,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -1414,7 +1483,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 44,
+      "crossref_count": 14,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1440,7 +1509,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 8,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1466,7 +1535,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 40,
+      "crossref_count": 10,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1492,7 +1561,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 14,
+      "crossref_count": 1,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1518,7 +1587,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 5,
+      "crossref_count": 4,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1544,7 +1613,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 10,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -1767,7 +1836,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 40,
+      "crossref_count": 11,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1976,7 +2045,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 21,
+      "crossref_count": 11,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2028,7 +2097,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 18,
+      "crossref_count": 9,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2054,7 +2123,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 39,
+      "crossref_count": 11,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2158,7 +2227,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 8,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2184,7 +2253,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 26,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2262,7 +2331,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 12,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -2292,7 +2361,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 6,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2318,7 +2387,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 43,
+      "crossref_count": 16,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2374,26 +2443,25 @@
     },
     {
       "checked_age_days": 0.0,
-      "coverage": "official_or_specialized",
-      "crossref_count": 8,
+      "coverage": "supplemental",
+      "crossref_count": 2,
       "crossref_status": "ok",
-      "degradation_reason": null,
+      "degradation_reason": "single_path",
       "failed_paths": [],
       "journal": "Environmental and Resource Economics",
       "journal_id": "environmental-and-resource-economics",
       "last_checked_at": "2026-12-20",
-      "level": "healthy",
+      "level": "supplemental-closed",
       "publisher": "Springer-Verlag",
       "registry_age_days": 0,
-      "rss_count": 20,
+      "rss_count": 0,
       "rss_status": "configured",
       "specialized_paths": [],
-      "supplemental_closed_note": null,
+      "supplemental_closed_note": "Springer search.rss 在 CI IP 返回挑战页（ParseError，2026-08-06 复测持续）；本地/住宅 IP 可抓取，Crossref 兜底",
       "supplemental_paths": [
         "openalex-recall"
       ],
       "usable_paths": [
-        "rss",
         "crossref",
         "openalex-recall"
       ]
@@ -2564,16 +2632,11 @@
     },
     {
       "checked_age_days": 0.0,
-      "coverage": "supplemental",
+      "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "ok",
-      "degradation_reason": "failed_path",
-      "failed_paths": [
-        {
-          "message": "missing output",
-          "path": "cn-journals"
-        }
-      ],
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
       "journal": "世界经济",
       "journal_id": "journal-679eaa2a0c",
       "last_checked_at": "2026-12-20",
@@ -2581,14 +2644,16 @@
       "publisher": "中国社会科学院、中国世界经济学会与世界经济与政治研究所",
       "registry_age_days": 0,
       "rss_count": 0,
-      "rss_status": "discovered",
-      "specialized_paths": [],
+      "rss_status": "none",
+      "specialized_paths": [
+        "cn-journals"
+      ],
       "supplemental_closed_note": null,
       "supplemental_paths": [
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
+        "cn-journals",
         "openalex-recall"
       ]
     },
@@ -2596,13 +2661,13 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "ok",
-      "degradation_reason": null,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
       "failed_paths": [],
       "journal": "数量经济技术经济研究",
       "journal_id": "journal-edcb877d78",
       "last_checked_at": "2026-12-20",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "中国社会科学院数量经济与技术经济研究所",
       "registry_age_days": 0,
       "rss_count": 0,
@@ -2615,7 +2680,6 @@
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
         "cn-journals",
         "openalex-recall"
       ]
@@ -2652,13 +2716,13 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "ok",
-      "degradation_reason": null,
+      "crossref_status": "rate_limited",
+      "degradation_reason": "single_path",
       "failed_paths": [],
       "journal": "中国农村经济",
       "journal_id": "journal-f69300dae2",
       "last_checked_at": "2026-12-20",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "中国社会科学院农村发展研究所",
       "registry_age_days": 0,
       "rss_count": 0,
@@ -2671,7 +2735,6 @@
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
         "cn-journals",
         "openalex-recall"
       ]
@@ -3051,7 +3114,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 10,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -3081,7 +3144,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 12,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -3100,6 +3163,31 @@
       "rss_status": "none",
       "specialized_paths": [],
       "supplemental_closed_note": "UChicago 平台未提供 JAERE 的 etoc RSS（jc=jaere 404），Crossref + OpenAlex recall 兜底",
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "supplemental",
+      "crossref_count": 2,
+      "crossref_status": "ok",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
+      "journal": "Environmental and Resource Economics",
+      "journal_id": "environmental-and-resource-economics",
+      "last_checked_at": "2026-12-20",
+      "level": "supplemental-closed",
+      "publisher": "Springer-Verlag",
+      "registry_age_days": 0,
+      "rss_count": 0,
+      "rss_status": "configured",
+      "specialized_paths": [],
+      "supplemental_closed_note": "Springer search.rss 在 CI IP 返回挑战页（ParseError，2026-08-06 复测持续）；本地/住宅 IP 可抓取，Crossref 兜底",
       "supplemental_paths": [
         "openalex-recall"
       ],
