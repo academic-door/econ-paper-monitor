@@ -1,8 +1,8 @@
 {
   "after": {
     "abstracts": {
-      "full": 11674,
-      "missing": 290,
+      "full": 11677,
+      "missing": 287,
       "preview": 340
     },
     "authors": {
@@ -10,7 +10,7 @@
       "missing": 17
     },
     "canonical_records": 12304,
-    "checked_at": "2026-12-20T01:08:26+00:00",
+    "checked_at": "2026-12-20T10:27:33+00:00",
     "integrity": {
       "boilerplate_abstracts": 0,
       "canonical_detail_key_duplicate": 0,
@@ -19,7 +19,7 @@
       "daily_same_source_title_duplicate_records": 0,
       "daily_seen_orphan_keys": 0,
       "ledger_orphan_keys": 0,
-      "machine_path_leaks": 5331,
+      "machine_path_leaks": 5379,
       "metadata_missing_status": {
         "abstract": 0,
         "authors": 0,
@@ -39,25 +39,25 @@
     "official_dates": {
       "available": 12019,
       "confidence_counts": {
-        "A": 7530,
-        "B": 147,
-        "C": 3412,
+        "A": 7526,
+        "B": 163,
+        "C": 3400,
         "D": 519,
         "F": 696
       },
       "missing": 285,
-      "weak_confidence": 4627
+      "weak_confidence": 4615
     },
     "retry_queues": {
       "ingestion_pending": 1,
       "ingestion_resolved": 10,
-      "metadata_pending": 496,
+      "metadata_pending": 500,
       "metadata_total_before_limit": 6072
     },
     "source_health": {
       "counts": {
-        "degraded": 8,
-        "healthy": 95,
+        "degraded": 1,
+        "healthy": 102,
         "stale": 0,
         "supplemental-closed": 3,
         "unavailable": 0
@@ -72,8 +72,8 @@
   },
   "before": {
     "abstracts": {
-      "full": 11670,
-      "missing": 294,
+      "full": 11677,
+      "missing": 287,
       "preview": 340
     },
     "authors": {
@@ -81,7 +81,7 @@
       "missing": 17
     },
     "canonical_records": 12304,
-    "checked_at": "2026-12-20T01:04:13+00:00",
+    "checked_at": "2026-12-20T10:26:05+00:00",
     "integrity": {
       "boilerplate_abstracts": 0,
       "canonical_detail_key_duplicate": 0,
@@ -90,7 +90,7 @@
       "daily_same_source_title_duplicate_records": 0,
       "daily_seen_orphan_keys": 0,
       "ledger_orphan_keys": 0,
-      "machine_path_leaks": 5331,
+      "machine_path_leaks": 5379,
       "metadata_missing_status": {
         "abstract": 0,
         "authors": 0,
@@ -110,14 +110,14 @@
     "official_dates": {
       "available": 12019,
       "confidence_counts": {
-        "A": 7530,
+        "A": 7526,
         "B": 122,
-        "C": 3437,
+        "C": 3441,
         "D": 519,
         "F": 696
       },
       "missing": 285,
-      "weak_confidence": 4652
+      "weak_confidence": 4656
     },
     "retry_queues": {
       "ingestion_pending": 1,
@@ -127,8 +127,8 @@
     },
     "source_health": {
       "counts": {
-        "degraded": 8,
-        "healthy": 95,
+        "degraded": 1,
+        "healthy": 102,
         "stale": 0,
         "supplemental-closed": 3,
         "unavailable": 0
@@ -142,10 +142,10 @@
     }
   },
   "candidates": 200,
-  "checked_at": "2026-12-20T01:08:26+00:00",
+  "checked_at": "2026-12-20T10:27:33+00:00",
   "daily_occurrences": 200,
   "date_confidence_changes": {
-    "B": 25
+    "B": 41
   },
   "doi_candidates": 150,
   "errors": {
@@ -154,22 +154,19 @@
     "pii_only": 50
   },
   "failure_reasons": {
-    "api_no_usable_metadata": 121,
+    "api_no_usable_metadata": 109,
     "pii_no_usable_metadata": 50
   },
   "field_attribution": {
-    "abstract": {
-      "elsevier": 4
-    },
     "date_quality_upgrade": {
-      "openalex+crossref": 25
+      "openalex+crossref": 41
     }
   },
   "files": {
-    "daily_changed": 24,
+    "daily_changed": 31,
     "ledger_resolved": 0,
-    "queue_resolved": 4,
-    "seen_updated": 29
+    "queue_resolved": 0,
+    "seen_updated": 41
   },
   "mode": "write",
   "pii_candidates": 50,
@@ -177,8 +174,8 @@
   "provider_health": {
     "crossref": {
       "attempts": 150,
-      "available": 88,
-      "empty": 62,
+      "available": 91,
+      "empty": 59,
       "empty_burst": false,
       "failed": 0,
       "rate_limited": 0,
@@ -190,8 +187,8 @@
     "elsevier": {
       "api_key_configured": true,
       "attempts": 150,
-      "available": 76,
-      "empty": 74,
+      "available": 72,
+      "empty": 78,
       "empty_burst": false,
       "failed": 0,
       "inst_token_configured": true,
@@ -200,7 +197,7 @@
       "skipped": 0,
       "skipped_not_needed": 0,
       "statuses": {
-        "available": 76
+        "available": 72
       }
     },
     "elsevier-pii": {
@@ -215,8 +212,8 @@
     },
     "openalex": {
       "attempts": 150,
-      "available": 99,
-      "empty": 51,
+      "available": 115,
+      "empty": 35,
       "empty_burst": false,
       "failed": 0,
       "rate_limited": 0,
@@ -228,7 +225,7 @@
     "semantic-scholar": {
       "api_key_configured": true,
       "attempts": 150,
-      "available": 36,
+      "available": 4,
       "control": {
         "circuit_open": true,
         "client_target_rps": 0.2,
@@ -243,42 +240,40 @@
         "min_interval_seconds": 5.0,
         "provider": "semantic-scholar",
         "provider_rate_limit_rps": 1.0,
-        "rate_limited_count": 4,
-        "recent_attempts": 20,
+        "rate_limited_count": 2,
+        "recent_attempts": 6,
         "recent_rate_limited": 2,
-        "recent_rate_limited_ratio": 0.1,
+        "recent_rate_limited_ratio": 0.3333,
         "recent_window": 20,
         "skip_after": 20,
         "workload_class": "metadata_recovery"
       },
       "empty": 0,
       "empty_burst": false,
-      "failed": 114,
-      "rate_limited": 4,
+      "failed": 146,
+      "rate_limited": 2,
       "retried_after_empty": false,
-      "skipped": 108,
+      "skipped": 144,
       "skipped_not_needed": 0,
       "statuses": {
-        "not_found": 2,
-        "rate_limited": 4,
-        "skipped_rate_limited": 108
+        "rate_limited": 2,
+        "skipped_rate_limited": 144
       }
     }
   },
   "providers": {
-    "crossref": 88,
-    "elsevier": 76,
-    "openalex": 99,
-    "semantic-scholar": 36
+    "crossref": 91,
+    "elsevier": 72,
+    "openalex": 115,
+    "semantic-scholar": 4
   },
   "recovered": {
-    "abstract": 4,
-    "date": 25
+    "date": 41
   },
   "shortfall": {
-    "abstract_not_recovered": 146,
-    "authors_not_recovered": 4,
-    "date_not_recovered": 52,
+    "abstract_not_recovered": 150,
+    "authors_not_recovered": 8,
+    "date_not_recovered": 44,
     "pii_abstract_not_recovered": 5,
     "pii_date_not_recovered": 48
   }
