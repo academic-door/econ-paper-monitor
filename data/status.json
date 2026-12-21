@@ -350,30 +350,10 @@
       "ok": true,
       "selected_sources": 6,
       "successful_sources": 6,
-      "updated_at": "2026-12-20T22:11:36+00:00"
+      "updated_at": "2026-12-21T04:10:35+00:00"
     },
     "publisher-detail": {
       "publishers": [
-        {
-          "ab_dates": 0,
-          "attempted": 110,
-          "changed": 12,
-          "degraded": true,
-          "failures": 110,
-          "fallbacks": [
-            "crossref-doi",
-            "openalex"
-          ],
-          "message": "elsevier-metadata-only:104, HTTPError:5, crossref-doi-fallback:1",
-          "publisher": "Elsevier",
-          "retryable": true,
-          "statuses": {
-            "HTTPError": 5,
-            "crossref-doi-fallback": 1,
-            "elsevier-metadata-only": 104
-          },
-          "success_rate": 0.0
-        },
         {
           "ab_dates": 0,
           "attempted": 1,
@@ -384,31 +364,47 @@
             "crossref-doi",
             "openalex"
           ],
-          "message": "crossref-doi-fallback:1",
-          "publisher": "OUP",
+          "message": "abstract-present:1",
+          "publisher": "Elsevier",
           "retryable": true,
           "statuses": {
-            "crossref-doi-fallback": 1
+            "abstract-present": 1
           },
           "success_rate": 0.0
         },
         {
           "ab_dates": 0,
-          "attempted": 9,
-          "changed": 2,
-          "degraded": true,
-          "failures": 9,
+          "attempted": 0,
+          "changed": 0,
+          "degraded": false,
+          "failures": 0,
           "fallbacks": [
             "crossref-doi",
             "openalex"
           ],
-          "message": "crossref-doi-fallback:9",
+          "message": "",
+          "publisher": "OUP",
+          "retryable": false,
+          "statuses": {},
+          "success_rate": 0
+        },
+        {
+          "ab_dates": 3,
+          "attempted": 3,
+          "changed": 3,
+          "degraded": false,
+          "failures": 0,
+          "fallbacks": [
+            "crossref-doi",
+            "openalex"
+          ],
+          "message": "abstract-present:3",
           "publisher": "Other",
-          "retryable": true,
+          "retryable": false,
           "statuses": {
-            "crossref-doi-fallback": 9
+            "abstract-present": 3
           },
-          "success_rate": 0.0
+          "success_rate": 1.0
         },
         {
           "ab_dates": 0,
@@ -428,22 +424,24 @@
         },
         {
           "ab_dates": 0,
-          "attempted": 0,
-          "changed": 0,
-          "degraded": false,
-          "failures": 0,
+          "attempted": 1,
+          "changed": 1,
+          "degraded": true,
+          "failures": 1,
           "fallbacks": [
             "crossref-doi",
             "openalex"
           ],
-          "message": "",
+          "message": "abstract-present:1",
           "publisher": "Wiley",
-          "retryable": false,
-          "statuses": {},
-          "success_rate": 0
+          "retryable": true,
+          "statuses": {
+            "abstract-present": 1
+          },
+          "success_rate": 0.0
         }
       ],
-      "updated_at": "2026-12-21T01:44:23+00:00"
+      "updated_at": "2026-12-21T04:11:37+00:00"
     }
   },
   "sources": {
@@ -501,10 +499,10 @@
       "updated_at": "2026-09-07T08:31:57+00:00"
     },
     "china-relevance": {
-      "count": 4270,
-      "message": "candidates=788 changed=3",
+      "count": 4276,
+      "message": "candidates=788 changed=2",
       "ok": true,
-      "updated_at": "2026-12-21T03:52:04+00:00"
+      "updated_at": "2026-12-21T04:12:27+00:00"
     },
     "clean-cn-noise": {
       "count": 0,
@@ -528,7 +526,7 @@
       "count": 96,
       "message": "经济研究: accepted=15 filtered=5 stale=0 latest_research=2026-11-20; 管理世界: accepted=13 filtered=7 stale=0 latest_research=2026-12-05; 世界经济: accepted=16 filtered=4 stale=0 latest_research=2026-12-10; 数量经济技术经济研究: accepted=16 filtered=4 stale=0 latest_research=2026-11-15; 中国工业经济: accepted=20 filtered=0 stale=0 latest_research=2026-12-17; 中国农村经济: accepted=16 filtered=4 stale=0 latest_research=2026-11-18",
       "ok": true,
-      "updated_at": "2026-12-20T22:11:36+00:00"
+      "updated_at": "2026-12-21T04:10:35+00:00"
     },
     "crossref": {
       "count": 217,
@@ -591,9 +589,9 @@
     },
     "formal-journal-audit": {
       "count": 106,
-      "message": "formal=106 raw_today=58 daily_today=0 missed=0",
+      "message": "formal=106 raw_today=10 daily_today=0 missed=0",
       "ok": true,
-      "updated_at": "2026-12-21T03:50:52+00:00"
+      "updated_at": "2026-12-21T04:12:30+00:00"
     },
     "historical-backfill-quarantine": {
       "count": 1,
@@ -614,16 +612,16 @@
       "updated_at": "2026-12-21T03:50:50+00:00"
     },
     "local-cnki-publish": {
-      "count": 1,
-      "message": "published to origin/main",
-      "ok": true,
-      "updated_at": "2026-12-20T22:13:38+00:00"
+      "count": 0,
+      "message": "pending",
+      "ok": false,
+      "updated_at": "2026-12-21T04:12:31+00:00"
     },
     "local-cnki-run": {
       "count": 1,
       "message": "finished; log=local_admin/logs/local-cnki-update.log",
       "ok": true,
-      "updated_at": "2026-12-20T22:13:24+00:00"
+      "updated_at": "2026-12-21T04:12:31+00:00"
     },
     "manual-overrides": {
       "count": 6,
@@ -632,10 +630,10 @@
       "updated_at": "2026-12-21T03:50:05+00:00"
     },
     "normalize-records": {
-      "count": 447,
-      "message": "files=157 duplicates_removed=1 duplicate_files=1 seen_source_types=0 seen_abstracts=0 public_integrity_repairs=1",
+      "count": 454,
+      "message": "files=159 duplicates_removed=1 duplicate_files=1 seen_source_types=0 seen_abstracts=0 public_integrity_repairs=3",
       "ok": true,
-      "updated_at": "2026-12-21T03:51:41+00:00"
+      "updated_at": "2026-12-21T04:12:07+00:00"
     },
     "openalex-recall": {
       "count": 112,
@@ -1351,23 +1349,23 @@
       "updated_at": "2026-12-21T03:38:30+00:00"
     },
     "publisher-detail": {
-      "attempted": 120,
-      "count": 15,
-      "failures": 120,
+      "attempted": 5,
+      "count": 5,
+      "failures": 2,
       "fallbacks": [
         "crossref-doi",
         "openalex"
       ],
-      "message": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Economics of Education Review: elsevier-metadata-only; seen Economics of Education Review: elsevier-metadata-only",
+      "message": "attempted=5; seen 管理世界: abstract-present; seen American Journal of Agricultural Economics: abstract-present; 2026-12-21 VoxEU / CEPR Columns: abstract-present; 2026-12-21 VoxEU / CEPR Columns: abstract-present; seen Economic Modelling: abstract-present",
       "ok": false,
       "retryable": true,
-      "updated_at": "2026-12-21T01:44:23+00:00"
+      "updated_at": "2026-12-21T04:11:37+00:00"
     },
     "recent72-coverage-audit": {
       "count": 0,
-      "message": "dates=2026-12-21,2026-12-20,2026-12-19 raw=2046 daily=34 covered=34 seen=1964 missing=0",
+      "message": "dates=2026-12-21,2026-12-20,2026-12-19 raw=162 daily=34 covered=0 seen=156 missing=0",
       "ok": true,
-      "updated_at": "2026-12-21T03:50:53+00:00"
+      "updated_at": "2026-12-21T04:12:30+00:00"
     },
     "remove-seen-backflow": {
       "count": 0,
@@ -1528,9 +1526,18 @@
   },
   "workflow": {
     "date": "2026-12-21",
-    "event": "workflow_dispatch",
-    "finished_at": "2026-12-21T03:52:16+00:00",
+    "event": "local-cnki",
+    "finished_at": "2026-12-21T04:12:31+00:00",
     "history": [
+      {
+        "event": "local-cnki",
+        "finished_at": "2026-12-21T04:12:31+00:00",
+        "mode": "light",
+        "mode_label": "本地中文补充",
+        "run_id": "",
+        "run_url": "",
+        "schedule": ""
+      },
       {
         "event": "workflow_dispatch",
         "finished_at": "2026-12-21T03:52:16+00:00",
@@ -1791,24 +1798,15 @@
         "run_id": "50275766792",
         "run_url": "https://github.com/academic-door/econ-paper-monitor/actions/runs/50275766792",
         "schedule": "0 4 * * *"
-      },
-      {
-        "event": "schedule",
-        "finished_at": "2026-12-18T09:48:54+00:00",
-        "mode": "light",
-        "mode_label": "快速监测",
-        "run_id": "50266229384",
-        "run_url": "https://github.com/academic-door/econ-paper-monitor/actions/runs/50266229384",
-        "schedule": "7 0-3,5-9,11-15,17-21,23 * * *"
       }
     ],
     "last_full_finished_at": "2026-12-21T01:50:02+00:00",
     "last_light_finished_at": "2026-12-21T03:52:16+00:00",
     "mode": "light",
-    "mode_label": "快速监测",
-    "run_id": "50722209815",
-    "run_url": "https://github.com/academic-door/econ-paper-monitor/actions/runs/50722209815",
+    "mode_label": "本地中文补充",
+    "run_id": "",
+    "run_url": "",
     "schedule": "",
-    "updated_at": "2026-12-21T03:52:16+00:00"
+    "updated_at": "2026-12-21T04:12:31+00:00"
   }
 }
