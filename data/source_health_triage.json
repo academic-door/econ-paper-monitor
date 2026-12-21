@@ -2,9 +2,14 @@
   "categories": {
     "needs_investigation": 2
   },
-  "checked_at": "2026-12-22T06:31:31.193518+08:00",
+  "checked_at": "2026-12-22T06:52:47.706401+08:00",
   "source_health_degraded_count": 2,
   "source_status_failures": [
+    {
+      "category": "rate_limited",
+      "sample_error": "partial_success failures=1; Journal of Finance: 1; Journal of Financial Economics: 10; Review of Financial Studies: 2; Journal of Development Economics: 15; Economic Development and Cultural Change: 0",
+      "source": "crossref"
+    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
@@ -28,6 +33,11 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
@@ -39,6 +49,11 @@
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-economic-design"
     },
     {
       "category": "needs_investigation",
@@ -100,7 +115,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 12
+    "degraded_source_failures": 15
   },
   "total_degraded": 2
 }
