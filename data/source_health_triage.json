@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 1
+    "needs_investigation": 2
   },
-  "checked_at": "2026-12-21T22:27:35.767714+08:00",
-  "source_health_degraded_count": 1,
+  "checked_at": "2026-12-21T23:20:24.486076+08:00",
+  "source_health_degraded_count": 2,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=1; Journal of Finance: 4; Journal of Financial Economics: 10; Review of Financial Studies: 7; Journal of Development Economics: 14; Economic Development and Cultural Change: 0",
+      "sample_error": "partial_success failures=2; Journal of Finance: 1; Journal of Financial Economics: 10; Review of Financial Studies: 4; Journal of Development Economics: 14; Economic Development and Cultural Change: 0",
       "source": "crossref"
     },
     {
@@ -18,22 +18,7 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:applied-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:economic-journal"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:european-review-of-agricultural-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:international-journal-of-game-theory"
     },
     {
       "category": "needs_investigation",
@@ -43,7 +28,7 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
@@ -54,6 +39,11 @@
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
     },
     {
       "category": "needs_investigation",
@@ -96,11 +86,26 @@
         "crossref",
         "openalex-recall"
       ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-economic-behavior-and-organization",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Economic Behavior and Organization",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 15
+    "degraded_source_failures": 13
   },
-  "total_degraded": 1
+  "total_degraded": 2
 }
