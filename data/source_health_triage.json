@@ -1,19 +1,24 @@
 {
   "categories": {
-    "needs_investigation": 3
+    "needs_investigation": 5
   },
-  "checked_at": "2026-12-21T14:54:31.999671+08:00",
-  "source_health_degraded_count": 3,
+  "checked_at": "2026-12-21T16:11:46.066962+08:00",
+  "source_health_degraded_count": 5,
   "source_status_failures": [
     {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=1; Journal of Finance: 4; Journal of Financial Economics: 10; Review of Financial Studies: 6; Journal of Development Economics: 14; Economic Development and Cultural Change: 0",
+      "category": "needs_investigation",
+      "sample_error": "partial_success failures=2; Journal of Finance: 4; Journal of Financial Economics: 10; Review of Financial Studies: 6; Journal of Development Economics: 14; Economic Development and Cultural Change: 0",
       "source": "crossref"
     },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:applied-economics"
     },
     {
       "category": "needs_investigation",
@@ -33,7 +38,7 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
     },
     {
       "category": "needs_investigation",
@@ -106,6 +111,36 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-economic-behavior-and-organization",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Economic Behavior and Organization",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-the-european-economic-association",
+      "sample_error": "HTTP_BLOCK",
+      "source": "Journal of the European Economic Association",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "structural-change-and-economic-dynamics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Structural Change and Economic Dynamics",
@@ -119,7 +154,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 13
+    "degraded_source_failures": 14
   },
-  "total_degraded": 3
+  "total_degraded": 5
 }
