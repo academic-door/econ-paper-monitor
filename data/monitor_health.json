@@ -7,24 +7,24 @@
     "external_sentinel_out_of_scope_references": 3,
     "formal_journal_missing": 0,
     "formal_journals": 106,
-    "missing_abstract_today": 1,
+    "missing_abstract_today": 0,
     "missing_authors_today_journals": 0,
     "recent72_missing": 0,
-    "seen": 14334,
+    "seen": 14345,
     "source_crossref_only": 0,
-    "source_degraded": 6,
-    "source_healthy": 98,
-    "today": 17
+    "source_degraded": 1,
+    "source_healthy": 102,
+    "today": 27
   },
   "date": "2026-12-21",
   "failures": [],
-  "generated_at": "2026-12-21T10:13:07+00:00",
+  "generated_at": "2026-12-21T10:58:43+00:00",
   "local_cnki": {
-    "age_hours": 6.01,
+    "age_hours": 0.75,
     "count": 96,
     "fresh": true,
     "freshness_code": "fresh",
-    "last_success_at": "2026-12-21T04:12:45+00:00",
+    "last_success_at": "2026-12-21T10:13:29+00:00",
     "ok": true,
     "source_health": {
       "failed_sources": 0,
@@ -44,35 +44,17 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-21T09:34:41+00:00",
+    "checked_at": "2026-12-21T10:52:33+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
-        {
-          "journal": "Theoretical Economics",
-          "journal_id": "theoretical-economics",
-          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-          "publisher": "The Econometric Society",
-          "usable_paths": [
-            "crossref",
-            "openalex-recall"
-          ]
-        },
         {
           "journal": "Review of Economics and Statistics",
           "journal_id": "review-of-economics-and-statistics",
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "MIT Press",
           "usable_paths": [
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Quantitative Economics",
-          "journal_id": "quantitative-economics",
-          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-          "publisher": "The Econometric Society",
-          "usable_paths": [
+            "crossref",
             "openalex-recall"
           ]
         },
@@ -92,6 +74,7 @@
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "Western Agricultural Economics Association",
           "usable_paths": [
+            "crossref",
             "openalex-recall"
           ]
         },
@@ -108,53 +91,11 @@
       ],
       "single_path_degraded": [
         {
-          "journal": "Theoretical Economics",
-          "journal_id": "theoretical-economics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Review of Economics and Statistics",
-          "journal_id": "review-of-economics-and-statistics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Quantitative Economics",
-          "journal_id": "quantitative-economics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Structural Change and Economic Dynamics",
-          "journal_id": "structural-change-and-economic-dynamics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "rss",
-            "openalex-recall"
-          ]
-        },
-        {
           "journal": "Journal of Agricultural and Resource Economics",
           "journal_id": "journal-of-agricultural-and-resource-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Economic Modelling",
-          "journal_id": "economic-modelling",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "rss",
+            "crossref",
             "openalex-recall"
           ]
         }
@@ -164,11 +105,7 @@
   "warnings": [
     {
       "code": "formal_sources_crossref_plus_recall",
-      "count": 6
-    },
-    {
-      "code": "missing_abstract_today",
-      "count": 1
+      "count": 4
     }
   ]
 }
