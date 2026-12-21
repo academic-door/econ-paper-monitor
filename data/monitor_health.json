@@ -1,30 +1,30 @@
 {
   "counts": {
     "duplicates": 0,
-    "external_sentinel_broader_relevant_candidates": 16,
+    "external_sentinel_broader_relevant_candidates": 15,
     "external_sentinel_econ_expand_candidates": 0,
     "external_sentinel_missing": 0,
-    "external_sentinel_out_of_scope_references": 4,
+    "external_sentinel_out_of_scope_references": 3,
     "formal_journal_missing": 0,
     "formal_journals": 106,
     "missing_abstract_today": 0,
     "missing_authors_today_journals": 0,
     "recent72_missing": 0,
-    "seen": 14319,
+    "seen": 14318,
     "source_crossref_only": 0,
-    "source_degraded": 2,
-    "source_healthy": 100,
+    "source_degraded": 4,
+    "source_healthy": 99,
     "today": 2
   },
   "date": "2026-12-21",
   "failures": [],
-  "generated_at": "2026-12-21T04:12:31+00:00",
+  "generated_at": "2026-12-21T04:49:31+00:00",
   "local_cnki": {
-    "age_hours": 5.98,
+    "age_hours": 0.61,
     "count": 96,
     "fresh": true,
     "freshness_code": "fresh",
-    "last_success_at": "2026-12-20T22:13:38+00:00",
+    "last_success_at": "2026-12-21T04:12:45+00:00",
     "ok": true,
     "source_health": {
       "failed_sources": 0,
@@ -37,14 +37,14 @@
   "sentinel": {
     "checked_at": null,
     "counts": {
-      "broader_relevant_candidates": 16,
+      "broader_relevant_candidates": 15,
       "econ_expand_candidates": 0,
       "formal_scope_missing": 0,
-      "out_of_scope_references": 4
+      "out_of_scope_references": 3
     }
   },
   "source_health": {
-    "checked_at": "2026-12-21T03:50:54+00:00",
+    "checked_at": "2026-12-21T04:45:01+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -53,16 +53,6 @@
           "journal_id": "review-of-economics-and-statistics",
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "MIT Press",
-          "usable_paths": [
-            "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Journal of Population Economics",
-          "journal_id": "journal-of-population-economics",
-          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-          "publisher": "Springer-Verlag",
           "usable_paths": [
             "crossref",
             "openalex-recall"
@@ -84,7 +74,6 @@
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "Western Agricultural Economics Association",
           "usable_paths": [
-            "crossref",
             "openalex-recall"
           ]
         },
@@ -110,11 +99,28 @@
           ]
         },
         {
+          "journal": "Structural Change and Economic Dynamics",
+          "journal_id": "structural-change-and-economic-dynamics",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
           "journal": "Journal of Agricultural and Resource Economics",
           "journal_id": "journal-of-agricultural-and-resource-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
-            "crossref",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Economic Modelling",
+          "journal_id": "economic-modelling",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
             "openalex-recall"
           ]
         }
@@ -124,7 +130,7 @@
   "warnings": [
     {
       "code": "formal_sources_crossref_plus_recall",
-      "count": 5
+      "count": 4
     }
   ]
 }
