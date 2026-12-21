@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 4
+    "needs_investigation": 2
   },
-  "checked_at": "2026-12-21T10:45:17.493476+08:00",
-  "source_health_degraded_count": 4,
+  "checked_at": "2026-12-21T11:50:54.113863+08:00",
+  "source_health_degraded_count": 2,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Journal of Finance: 4; Journal of Financial Economics: error TimeoutError: The read operation timed out; Review of Financial Studies: 6; Journal of Development Economics: 1",
+      "sample_error": "partial_success failures=4; Journal of Finance: 4; Journal of Financial Economics: 10; Review of Financial Studies: 6; Journal of Development Economics: 14; Economic Development and Cultural Change: 0",
       "source": "crossref"
     },
     {
@@ -38,17 +38,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
+      "source": "priority-toc:journal:review-of-economic-design"
     },
     {
       "category": "needs_investigation",
@@ -97,41 +92,11 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-financial-economics",
+      "journal_id": "journal-of-economic-behavior-and-organization",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Financial Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-the-european-economic-association",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Journal of the European Economic Association",
+      "source": "Journal of Economic Behavior and Organization",
       "status_category": null,
       "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "the-world-economy",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "The World Economy",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -140,7 +105,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 14
+    "degraded_source_failures": 13
   },
-  "total_degraded": 4
+  "total_degraded": 2
 }
