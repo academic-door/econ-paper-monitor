@@ -1,24 +1,14 @@
 {
   "categories": {
-    "needs_investigation": 3
+    "needs_investigation": 1
   },
-  "checked_at": "2026-12-23T06:50:32.215690+08:00",
-  "source_health_degraded_count": 3,
+  "checked_at": "2026-12-23T07:54:52.642714+08:00",
+  "source_health_degraded_count": 1,
   "source_status_failures": [
-    {
-      "category": "needs_investigation",
-      "sample_error": "partial_success failures=2; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 14; Land Economics: 6; Land Use Policy: 42; European Review of Agricultural",
-      "source": "crossref"
-    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:applied-economics"
     },
     {
       "category": "needs_investigation",
@@ -43,6 +33,11 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
@@ -52,12 +47,12 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-financial-studies"
+      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
+      "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 9 via official-generated; Australian Journal of Agricultural and Resource Economics: 69 via official-generated; Applied Economic Perspectives ",
+      "category": "needs_investigation",
+      "sample_error": "feeds=34/46; Journal of Economic History: 11 via configured; Journal of International Economics: 42 via official-generated; Journal of Finance: 39 via official-generated; Journal of Financial Economic",
       "source": "rss"
     },
     {
@@ -67,7 +62,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
       "source": "working-papers"
     }
   ],
@@ -81,46 +76,16 @@
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
-      "status_source": "crossref",
+      "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-economic-behavior-and-organization",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Economic Behavior and Organization",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-political-economy",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Political Economy",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 13
+    "degraded_source_failures": 12
   },
-  "total_degraded": 3
+  "total_degraded": 1
 }

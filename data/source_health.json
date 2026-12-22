@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-22T22:50:32+00:00",
+  "checked_at": "2026-12-22T23:54:52+00:00",
   "counts": {
-    "degraded": 3,
-    "healthy": 100,
+    "degraded": 1,
+    "healthy": 102,
     "stale": 0,
     "supplemental-closed": 3,
     "unavailable": 0
@@ -59,24 +59,6 @@
     ],
     "single_path_degraded": [
       {
-        "journal": "Journal of Political Economy",
-        "journal_id": "journal-of-political-economy",
-        "next_action": "add or verify an independent fallback path",
-        "usable_paths": [
-          "rss",
-          "openalex-recall"
-        ]
-      },
-      {
-        "journal": "Journal of Economic Behavior and Organization",
-        "journal_id": "journal-of-economic-behavior-and-organization",
-        "next_action": "add or verify an independent fallback path",
-        "usable_paths": [
-          "rss",
-          "openalex-recall"
-        ]
-      },
-      {
         "journal": "Journal of Agricultural and Resource Economics",
         "journal_id": "journal-of-agricultural-and-resource-economics",
         "next_action": "add or verify an independent fallback path",
@@ -88,56 +70,6 @@
     ]
   },
   "degraded": [
-    {
-      "checked_age_days": 0.0,
-      "coverage": "official_or_specialized",
-      "crossref_count": 0,
-      "crossref_status": "error",
-      "degradation_reason": "single_path",
-      "failed_paths": [],
-      "journal": "Journal of Political Economy",
-      "journal_id": "journal-of-political-economy",
-      "last_checked_at": "2026-12-23",
-      "level": "degraded",
-      "publisher": "The University of Chicago Press",
-      "registry_age_days": 0,
-      "rss_count": 19,
-      "rss_status": "configured",
-      "specialized_paths": [],
-      "supplemental_closed_note": null,
-      "supplemental_paths": [
-        "openalex-recall"
-      ],
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "checked_age_days": 0.0,
-      "coverage": "official_or_specialized",
-      "crossref_count": 0,
-      "crossref_status": "rate_limited",
-      "degradation_reason": "single_path",
-      "failed_paths": [],
-      "journal": "Journal of Economic Behavior and Organization",
-      "journal_id": "journal-of-economic-behavior-and-organization",
-      "last_checked_at": "2026-12-23",
-      "level": "degraded",
-      "publisher": "Elsevier",
-      "registry_age_days": 0,
-      "rss_count": 48,
-      "rss_status": "official-generated",
-      "specialized_paths": [],
-      "supplemental_closed_note": null,
-      "supplemental_paths": [
-        "openalex-recall"
-      ],
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
@@ -203,7 +135,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 13,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -231,12 +163,12 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 22,
+      "crossref_count": 7,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
-          "message": "RATE_LIMITED, HTTP_BLOCK",
+          "message": "HTTP_BLOCK, RATE_LIMITED",
           "path": "priority-toc"
         }
       ],
@@ -262,14 +194,14 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 0,
-      "crossref_status": "error",
-      "degradation_reason": "single_path",
+      "crossref_count": 6,
+      "crossref_status": "ok",
+      "degradation_reason": null,
       "failed_paths": [],
       "journal": "Journal of Political Economy",
       "journal_id": "journal-of-political-economy",
       "last_checked_at": "2026-12-23",
-      "level": "degraded",
+      "level": "healthy",
       "publisher": "The University of Chicago Press",
       "registry_age_days": 0,
       "rss_count": 19,
@@ -281,13 +213,14 @@
       ],
       "usable_paths": [
         "rss",
+        "crossref",
         "openalex-recall"
       ]
     },
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 10,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -318,7 +251,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 13,
+      "crossref_count": 3,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -349,7 +282,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 5,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -380,7 +313,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 44,
+      "crossref_count": 13,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -406,7 +339,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 5,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -566,7 +499,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -620,7 +553,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 35,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -677,7 +610,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 32,
+      "crossref_count": 10,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -809,7 +742,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 3,
+      "crossref_count": 1,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -946,14 +879,14 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 0,
-      "crossref_status": "rate_limited",
-      "degradation_reason": "single_path",
+      "crossref_count": 10,
+      "crossref_status": "ok",
+      "degradation_reason": null,
       "failed_paths": [],
       "journal": "Journal of Economic Behavior and Organization",
       "journal_id": "journal-of-economic-behavior-and-organization",
       "last_checked_at": "2026-12-23",
-      "level": "degraded",
+      "level": "healthy",
       "publisher": "Elsevier",
       "registry_age_days": 0,
       "rss_count": 48,
@@ -965,6 +898,7 @@
       ],
       "usable_paths": [
         "rss",
+        "crossref",
         "openalex-recall"
       ]
     },
@@ -1054,7 +988,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 21,
+      "crossref_count": 10,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1158,7 +1092,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 8,
+      "crossref_count": 3,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1236,7 +1170,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 40,
+      "crossref_count": 5,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1314,7 +1248,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 13,
+      "crossref_count": 5,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1340,7 +1274,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 27,
+      "crossref_count": 10,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1366,7 +1300,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 14,
+      "crossref_count": 6,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -1397,7 +1331,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 47,
+      "crossref_count": 15,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1423,7 +1357,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 8,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1449,7 +1383,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 40,
+      "crossref_count": 12,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1475,7 +1409,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 11,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1501,7 +1435,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 6,
+      "crossref_count": 5,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1527,7 +1461,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 10,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -1750,7 +1684,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 40,
+      "crossref_count": 12,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1960,7 +1894,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 21,
+      "crossref_count": 11,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2012,7 +1946,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 18,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2038,7 +1972,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 39,
+      "crossref_count": 11,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2142,7 +2076,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 3,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2168,7 +2102,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 29,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2246,7 +2180,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 14,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -2302,7 +2236,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 42,
+      "crossref_count": 16,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2359,7 +2293,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 8,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2564,7 +2498,7 @@
       "publisher": "中国社会科学院、中国世界经济学会与世界经济与政治研究所",
       "registry_age_days": 0,
       "rss_count": 0,
-      "rss_status": "discovered",
+      "rss_status": "none",
       "specialized_paths": [
         "cn-journals",
         "cnki-rss"
@@ -3045,7 +2979,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 10,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -3075,7 +3009,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 14,
+      "crossref_count": 8,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
