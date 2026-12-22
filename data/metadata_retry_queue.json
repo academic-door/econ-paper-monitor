@@ -13,14 +13,38 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 61,
-    "missing_authors": 2,
-    "weak_date_evidence": 487
+    "missing_abstract": 62,
+    "missing_authors": 3,
+    "weak_date_evidence": 486
   },
   "recent_candidates": 500,
-  "recent_candidates_before_limit": 560,
+  "recent_candidates_before_limit": 562,
   "recent_window_start": "2026-11-23",
   "records": [
+    {
+      "date_confidence": "A",
+      "doi": "10.1093/ej/ueag156",
+      "first_seen": "2026-12-22T14:55:27+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1093/ej/ueag156",
+      "journal": "Economic Journal",
+      "official_date": "2026-12-22",
+      "priority": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "missing_abstract",
+        "missing_authors"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "The Algo Taming Effect: Mitigating Negative Reactions to Unfavourable Work Decisions",
+      "url": "https://academic.oup.com/ej/advance-article/doi/10.1093/ej/ueag156/9271418?rss=1"
+    },
     {
       "date_confidence": "F",
       "doi": null,
@@ -1568,6 +1592,29 @@
       "source_type": "journal",
       "title": "Investor activism and the green transition",
       "url": "https://doi.org/10.1016/j.jfineco.2026.104427"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1111/twec.70191",
+      "first_seen": "2026-12-22T15:33:11+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1111/twec.70191",
+      "journal": "The World Economy",
+      "official_date": "2026-12-22",
+      "priority": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "reasons": [
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Owning More of the Chain: Capital Subsidies and Firm‐Level Upstream Shifts in China",
+      "url": "https://doi.org/10.1111/twec.70191"
     },
     {
       "date_confidence": "C",
@@ -11547,55 +11594,9 @@
       "source_type": "journal",
       "title": "Smart compute deployment and firms’ digital technology innovation: an infrastructure–organization complementarity perspective",
       "url": "https://doi.org/10.1080/00036846.2026.2770063"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1080/00036846.2026.2770071",
-      "first_seen": "2026-11-28T11:08:29+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1080/00036846.2026.2770071",
-      "journal": "Applied Economics",
-      "official_date": "2026-11-28",
-      "priority": [
-        0,
-        1,
-        1,
-        24
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Monetary policy shocks, managerial characteristics and corporate financial distress: evidence from an abnormal risk perspective",
-      "url": "https://doi.org/10.1080/00036846.2026.2770071"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1080/00036846.2026.2770075",
-      "first_seen": "2026-11-28T11:08:29+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1080/00036846.2026.2770075",
-      "journal": "Applied Economics",
-      "official_date": "2026-11-28",
-      "priority": [
-        0,
-        1,
-        1,
-        24
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "True friends in adversity? Strategic alliances and organizational resilience during crises",
-      "url": "https://doi.org/10.1080/00036846.2026.2770075"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 6063,
+  "total_candidates_before_limit": 6065,
   "truncated": true
 }
