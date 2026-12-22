@@ -1,9 +1,9 @@
 {
   "categories": {
-    "needs_investigation": 14
+    "needs_investigation": 15
   },
-  "checked_at": "2026-12-22T14:56:18.617723+08:00",
-  "source_health_degraded_count": 14,
+  "checked_at": "2026-12-22T16:07:23.711831+08:00",
+  "source_health_degraded_count": 15,
   "source_status_failures": [
     {
       "category": "transient_network",
@@ -33,12 +33,22 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:international-journal-of-game-theory"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-law-economics-and-organization"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
@@ -53,11 +63,16 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-financial-studies"
+      "source": "priority-toc:journal:review-of-economics-and-statistics"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "feeds=34/46; Journal of Economic History: 11 via configured; Journal of International Economics: 42 via official-generated; Journal of Finance: 38 via official-generated; Journal of Financial Economic",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-financial-studies"
+    },
+    {
+      "category": "permanently_unavailable",
+      "sample_error": "feeds=33/45; Journal of International Economics: 42 via official-generated; Journal of Finance: 38 via official-generated; Journal of Financial Economics: 14 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -72,6 +87,21 @@
     }
   ],
   "sources": [
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "american-journal-of-agricultural-economics",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "American Journal of Agricultural Economics",
+      "status_category": "permanently_unavailable",
+      "status_source": "rss",
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -155,7 +185,7 @@
       "journal_id": "journal-of-econometrics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Econometrics",
-      "status_category": "needs_investigation",
+      "status_category": "permanently_unavailable",
       "status_source": "rss",
       "usable_paths": [
         "rss",
@@ -284,7 +314,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 13
+    "degraded_source_failures": 16
   },
-  "total_degraded": 14
+  "total_degraded": 15
 }
