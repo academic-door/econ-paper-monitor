@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 13
+    "needs_investigation": 14
   },
-  "checked_at": "2026-12-22T13:34:53.606467+08:00",
-  "source_health_degraded_count": 13,
+  "checked_at": "2026-12-22T14:56:18.617723+08:00",
+  "source_health_degraded_count": 14,
   "source_status_failures": [
     {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=11; Journal of Finance: 4; Journal of Financial Economics: 10; Review of Financial Studies: 7; Journal of Development Economics: 15; Economic Development and Cultural Change: ",
+      "category": "transient_network",
+      "sample_error": "partial_success failures=6; Econometrica: 0; American Economic Review: 0; Review of Economic Studies: 7; Journal of Political Economy: error TimeoutError: The read operation timed out; Quarterly Journ",
       "source": "crossref"
     },
     {
@@ -43,22 +43,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-economic-design"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
-      "source": "priority-toc:journal:review-of-economic-studies"
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
     },
     {
       "category": "needs_investigation",
@@ -87,41 +77,11 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "american-economic-review",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
-      "source": "American Economic Review",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "aea-toc",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "economic-inquiry",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Economic Inquiry",
       "status_category": null,
       "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "economic-journal",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Economic Journal",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -195,8 +155,8 @@
       "journal_id": "journal-of-econometrics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Econometrics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": "needs_investigation",
+      "status_source": "rss",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -207,10 +167,10 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-monetary-economics",
+      "journal_id": "journal-of-finance",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Monetary Economics",
-      "status_category": "rate_limited",
+      "source": "Journal of Finance",
+      "status_category": "transient_network",
       "status_source": "crossref",
       "usable_paths": [
         "rss",
@@ -222,11 +182,41 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-the-european-economic-association",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Journal of the European Economic Association",
-      "status_category": null,
-      "status_source": null,
+      "journal_id": "journal-of-financial-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Financial Economics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-political-economy",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Political Economy",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-public-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Public Economics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -240,25 +230,10 @@
       "journal_id": "quantitative-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=priority-toc,openalex-recall",
       "source": "Quantitative Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "priority-toc",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "quarterly-journal-of-economics",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Quarterly Journal of Economics",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "rss",
+        "priority-toc",
         "openalex-recall"
       ]
     },
@@ -270,16 +245,46 @@
       "journal_id": "review-of-economics-and-statistics",
       "sample_error": "HTTP_BLOCK",
       "source": "Review of Economics and Statistics",
-      "status_category": "rate_limited",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "review-of-financial-studies",
+      "sample_error": "HTTP_BLOCK",
+      "source": "Review of Financial Studies",
+      "status_category": "transient_network",
       "status_source": "crossref",
       "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "the-world-economy",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "The World Economy",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 15
+    "degraded_source_failures": 13
   },
-  "total_degraded": 13
+  "total_degraded": 14
 }
