@@ -10,14 +10,38 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 61,
-    "missing_authors": 2,
-    "weak_date_evidence": 487
+    "missing_abstract": 62,
+    "missing_authors": 3,
+    "weak_date_evidence": 486
   },
   "recent_candidates": 500,
-  "recent_candidates_before_limit": 566,
+  "recent_candidates_before_limit": 567,
   "recent_window_start": "2026-11-24",
   "records": [
+    {
+      "date_confidence": "A",
+      "doi": "10.1093/jeea/jvag086",
+      "first_seen": "2026-12-23T15:06:11+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1093/jeea/jvag086",
+      "journal": "Journal of the European Economic Association",
+      "official_date": "2026-12-23",
+      "priority": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "missing_abstract",
+        "missing_authors"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Microfinance can Raise Incomes: Evidence from a Randomized Controlled Trial in China",
+      "url": "https://academic.oup.com/jeea/advance-article/doi/10.1093/jeea/jvag086/9280091?rss=1"
+    },
     {
       "date_confidence": "F",
       "doi": null,
@@ -11560,32 +11584,9 @@
       "source_type": "journal",
       "title": "Berman, Jillian. Sunk Cost: Who’s to Blame for the Nation’s Broken Student Loan System and How to Fix It",
       "url": "https://doi.org/10.1257/jel.64.4.reviews.r3"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1257/jel.64.4.reviews.r4",
-      "first_seen": "2026-11-30T15:24:11+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/jel.64.4.reviews.r4",
-      "journal": "Journal of Economic Literature",
-      "official_date": "2026-12-01",
-      "priority": [
-        0,
-        1,
-        1,
-        22
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Diermeier, Daniel, and Brett C. Sweet. Mission and Margin: A Practical Guide to University Finances",
-      "url": "https://doi.org/10.1257/jel.64.4.reviews.r4"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 6086,
+  "total_candidates_before_limit": 6087,
   "truncated": true
 }
