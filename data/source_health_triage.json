@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 17
+    "needs_investigation": 18
   },
-  "checked_at": "2026-12-24T05:21:56.571604+08:00",
-  "source_health_degraded_count": 17,
+  "checked_at": "2026-12-24T06:22:04.699889+08:00",
+  "source_health_degraded_count": 18,
   "source_status_failures": [
     {
-      "category": "transient_network",
-      "sample_error": "partial_success failures=5; Journal of Finance: 3; Journal of Financial Economics: 10; Review of Financial Studies: 5; Journal of Development Economics: 16; Economic Development and Cultural Change: e",
+      "category": "rate_limited",
+      "sample_error": "partial_success failures=6; Journal of Finance: 1; Journal of Financial Economics: error TimeoutError: The read operation timed out; Review of Financial Studies: 2; Journal of Development Economics: e",
       "source": "crossref"
     },
     {
@@ -18,12 +18,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:economic-journal"
+      "source": "priority-toc:journal:applied-economics"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:european-review-of-agricultural-economics"
+      "source": "priority-toc:journal:economic-journal"
     },
     {
       "category": "needs_investigation",
@@ -49,6 +49,11 @@
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-economic-design"
     },
     {
       "category": "needs_investigation",
@@ -97,10 +102,10 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "economic-development-and-cultural-change",
+      "journal_id": "china-economic-review",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Economic Development and Cultural Change",
-      "status_category": "transient_network",
+      "source": "China Economic Review",
+      "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
         "rss",
@@ -115,21 +120,6 @@
       "journal_id": "economica",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Economica",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "european-economic-review",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "European Economic Review",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
@@ -187,11 +177,41 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-development-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Development Economics",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-economic-psychology",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Economic Psychology",
       "status_category": null,
       "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-financial-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Financial Economics",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -262,11 +282,11 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "public-choice",
+      "journal_id": "journal-of-urban-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Public Choice",
-      "status_category": null,
-      "status_source": null,
+      "source": "Journal of Urban Economics",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -277,13 +297,13 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "quantitative-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=priority-toc,openalex-recall",
-      "source": "Quantitative Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
+      "journal_id": "public-choice",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Public Choice",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
-        "priority-toc",
+        "rss",
         "openalex-recall"
       ]
     },
@@ -307,6 +327,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "the-world-economy",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "The World Economy",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "theoretical-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=priority-toc,openalex-recall",
       "source": "Theoretical Economics",
@@ -316,26 +351,11 @@
         "priority-toc",
         "openalex-recall"
       ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "world-development",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "World Development",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 14
+    "degraded_source_failures": 15
   },
-  "total_degraded": 17
+  "total_degraded": 18
 }
