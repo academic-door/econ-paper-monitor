@@ -10,14 +10,38 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 67,
+    "missing_abstract": 68,
     "missing_authors": 2,
     "weak_date_evidence": 487
   },
   "recent_candidates": 500,
-  "recent_candidates_before_limit": 566,
+  "recent_candidates_before_limit": 567,
   "recent_window_start": "2026-11-24",
   "records": [
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.jinteco.2026.104364",
+      "first_seen": "2026-12-23T01:14:46+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.jinteco.2026.104364",
+      "journal": "Journal of International Economics",
+      "official_date": "2026-12-23",
+      "priority": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "reasons": [
+        "missing_abstract",
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Global offshore wealth, 2001–2023",
+      "url": "https://doi.org/10.1016/j.jinteco.2026.104364"
+    },
     {
       "date_confidence": "F",
       "doi": null,
@@ -11566,32 +11590,9 @@
       "source_type": "journal",
       "title": "Berman, Jillian. Sunk Cost: Who’s to Blame for the Nation’s Broken Student Loan System and How to Fix It",
       "url": "https://doi.org/10.1257/jel.64.4.reviews.r3"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1257/jel.64.4.reviews.r4",
-      "first_seen": "2026-11-30T15:24:11+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/jel.64.4.reviews.r4",
-      "journal": "Journal of Economic Literature",
-      "official_date": "2026-12-01",
-      "priority": [
-        0,
-        1,
-        1,
-        22
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Diermeier, Daniel, and Brett C. Sweet. Mission and Margin: A Practical Guide to University Finances",
-      "url": "https://doi.org/10.1257/jel.64.4.reviews.r4"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 6086,
+  "total_candidates_before_limit": 6087,
   "truncated": true
 }
