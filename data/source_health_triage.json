@@ -1,9 +1,9 @@
 {
   "categories": {
-    "needs_investigation": 45
+    "needs_investigation": 41
   },
-  "checked_at": "2026-12-24T00:23:09.434042+08:00",
-  "source_health_degraded_count": 45,
+  "checked_at": "2026-12-24T01:26:40.706553+08:00",
+  "source_health_degraded_count": 41,
   "source_status_failures": [
     {
       "category": "transient_network",
@@ -12,7 +12,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
+      "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
     },
     {
@@ -53,12 +53,12 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-european-economic-association"
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
     },
     {
       "category": "needs_investigation",
@@ -66,13 +66,8 @@
       "source": "priority-toc:journal:review-of-financial-studies"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
-      "source": "publisher-detail"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "feeds=34/44; Journal of Economic History: 11 via configured; Journal of International Economics: 44 via official-generated; Journal of Finance: 39 via official-generated; Journal of Financial Economic",
+      "category": "page_structure_change",
+      "sample_error": "feeds=88/122; Canadian Journal of Agricultural Economics: 9 via official-generated; Australian Journal of Agricultural and Resource Economics: 69 via official-generated; Applied Economic Perspectives ",
       "source": "rss"
     },
     {
@@ -82,7 +77,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -170,25 +165,10 @@
       "journal_id": "american-journal-of-agricultural-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "American Journal of Agricultural Economics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "applied-economic-perspectives-and-policy",
-      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
-      "source": "Applied Economic Perspectives and Policy",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "crossref",
+        "rss",
         "openalex-recall"
       ]
     },
@@ -215,25 +195,10 @@
       "journal_id": "economic-development-and-cultural-change",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Economic Development and Cultural Change",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "economic-inquiry",
-      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
-      "source": "Economic Inquiry",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "crossref",
+        "rss",
         "openalex-recall"
       ]
     },
@@ -260,8 +225,8 @@
       "journal_id": "environmental-and-resource-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Environmental and Resource Economics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -275,8 +240,8 @@
       "journal_id": "food-policy",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Food Policy",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -347,23 +312,8 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-agricultural-economics",
-      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
-      "source": "Journal of Agricultural Economics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
-      "usable_paths": [
-        "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
-      "sample_error": "NETWORK_FAILURE",
+      "sample_error": "CHALLENGE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
       "status_source": "priority-toc:jare",
@@ -395,8 +345,8 @@
       "journal_id": "journal-of-econometrics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Econometrics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -410,8 +360,8 @@
       "journal_id": "journal-of-economic-history",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Economic History",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -455,8 +405,8 @@
       "journal_id": "journal-of-environmental-economics-and-management",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Environmental Economics and Management",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -485,8 +435,8 @@
       "journal_id": "journal-of-financial-and-quantitative-analysis",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Financial and Quantitative Analysis",
-      "status_category": null,
-      "status_source": null,
+      "status_category": "page_structure_change",
+      "status_source": "rss",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -500,25 +450,10 @@
       "journal_id": "journal-of-health-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Health Economics",
-      "status_category": null,
-      "status_source": null,
+      "status_category": "page_structure_change",
+      "status_source": "rss",
       "usable_paths": [
         "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-industrial-economics",
-      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
-      "source": "Journal of Industrial Economics",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -530,8 +465,8 @@
       "journal_id": "journal-of-labor-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Labor Economics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -590,8 +525,8 @@
       "journal_id": "journal-of-urban-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Urban Economics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -619,8 +554,8 @@
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Land Economics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -634,8 +569,8 @@
       "journal_id": "land-use-policy",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Land Use Policy",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -707,7 +642,7 @@
         "needs_investigation": 1
       },
       "journal_id": "review-of-economic-studies",
-      "sample_error": "RATE_LIMITED, HTTP_BLOCK",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
       "source": "Review of Economic Studies",
       "status_category": "transient_network",
       "status_source": "crossref",
@@ -763,7 +698,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 16
+    "degraded_source_failures": 15
   },
-  "total_degraded": 45
+  "total_degraded": 41
 }
