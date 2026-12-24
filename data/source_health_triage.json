@@ -1,9 +1,9 @@
 {
   "categories": {
-    "needs_investigation": 42
+    "needs_investigation": 44
   },
-  "checked_at": "2026-12-24T09:44:40.157320+08:00",
-  "source_health_degraded_count": 42,
+  "checked_at": "2026-12-24T11:13:55.468153+08:00",
+  "source_health_degraded_count": 44,
   "source_status_failures": [
     {
       "category": "transient_network",
@@ -33,6 +33,11 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:international-journal-of-game-theory"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
     },
     {
@@ -52,8 +57,13 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
-      "source": "priority-toc:journal:review-of-economic-studies"
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-economic-design"
     },
     {
       "category": "needs_investigation",
@@ -66,8 +76,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "feeds=33/44; Journal of Economic History: 11 via configured; Journal of International Economics: 44 via official-generated; Journal of Finance: 39 via official-generated; Journal of Financial Economic",
+      "category": "page_structure_change",
+      "sample_error": "feeds=85/118; Australian Journal of Agricultural and Resource Economics: 69 via official-generated; Applied Economic Perspectives and Policy: HTTPError: HTTP Error 404: Not Found; Applied Economic Per",
       "source": "rss"
     },
     {
@@ -77,7 +87,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -177,6 +187,36 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "applied-economic-perspectives-and-policy",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "Applied Economic Perspectives and Policy",
+      "status_category": "page_structure_change",
+      "status_source": "rss",
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "canadian-journal-of-agricultural-economics",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "Canadian Journal of Agricultural Economics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "china-economic-review",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "China Economic Review",
@@ -225,8 +265,8 @@
       "journal_id": "energy-policy",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Energy Policy",
-      "status_category": null,
-      "status_source": null,
+      "status_category": "page_structure_change",
+      "status_source": "rss",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -297,26 +337,11 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "international-economic-review",
-      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
-      "source": "International Economic Review",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-accounting-and-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Accounting and Economics",
-      "status_category": null,
-      "status_source": null,
+      "status_category": "page_structure_change",
+      "status_source": "rss",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -390,8 +415,8 @@
       "journal_id": "journal-of-economic-history",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Economic History",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -462,11 +487,26 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-industrial-economics",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "Journal of Industrial Economics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-international-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of International Economics",
-      "status_category": "needs_investigation",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -642,7 +682,7 @@
         "needs_investigation": 1
       },
       "journal_id": "review-of-economic-studies",
-      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "sample_error": "RATE_LIMITED, HTTP_BLOCK",
       "source": "Review of Economic Studies",
       "status_category": null,
       "status_source": null,
@@ -713,7 +753,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 15
+    "degraded_source_failures": 17
   },
-  "total_degraded": 42
+  "total_degraded": 44
 }
