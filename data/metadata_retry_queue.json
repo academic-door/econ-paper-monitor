@@ -2,22 +2,44 @@
   "expected_metadata_gap_counts": {
     "abstract:book_review": 1,
     "abstract:correction_notice": 2,
-    "abstract:editorial_preface": 1,
-    "abstract:retraction_notice": 1,
-    "authors:retraction_notice": 1
+    "abstract:editorial_preface": 1
   },
   "generated_for": "2026-12-24",
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 64,
+    "missing_abstract": 66,
     "missing_authors": 2,
     "weak_date_evidence": 487
   },
   "recent_candidates": 500,
-  "recent_candidates_before_limit": 576,
+  "recent_candidates_before_limit": 578,
   "recent_window_start": "2026-11-25",
   "records": [
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.euroecorev.2026.105563",
+      "first_seen": "2026-12-24T01:09:53+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.euroecorev.2026.105563",
+      "journal": "European Economic Review",
+      "official_date": "2026-12-24",
+      "priority": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "reasons": [
+        "missing_abstract",
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Heterogeneity in tastes, productivities, and macroeconomic volatility",
+      "url": "https://doi.org/10.1016/j.euroecorev.2026.105563"
+    },
     {
       "date_confidence": "F",
       "doi": null,
@@ -89,6 +111,30 @@
       "source_type": null,
       "title": "Structural determinants of greenhouse gas emissions in Latin America: global value chains, structural transformation, and natural capital",
       "url": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.jpubeco.2026.105851",
+      "first_seen": "2026-12-24T00:25:45+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.jpubeco.2026.105851",
+      "journal": "Journal of Public Economics",
+      "official_date": "2026-12-23",
+      "priority": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "reasons": [
+        "missing_abstract",
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Incentives, targeting and the demand for prevention: Experimental evidence in El Salvador",
+      "url": "https://doi.org/10.1016/j.jpubeco.2026.105851"
     },
     {
       "date_confidence": "C",
@@ -11536,59 +11582,9 @@
       "source_type": "journal",
       "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
       "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20250473"
-    },
-    {
-      "date_confidence": "F",
-      "doi": "10.1257/aer.20251956",
-      "first_seen": "2026-07-20T18:51:19+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/aer.20251956",
-      "journal": "American Economic Review",
-      "official_date": "2026-12-01",
-      "priority": [
-        0,
-        1,
-        1,
-        23
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Predictably Unpredictable Inspections",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20251956"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1257/aer.2026notice",
-      "expected_metadata_gaps": {
-        "abstract": "retraction_notice",
-        "authors": "retraction_notice"
-      },
-      "first_seen": "2026-12-01T14:52:28+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1257/aer.2026notice",
-      "journal": "American Economic Review",
-      "official_date": "2026-12-01",
-      "priority": [
-        0,
-        1,
-        1,
-        23
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Retraction of \"The Long-Term Effects of Management and Technology Transfers\"",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.2026notice"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 6092,
+  "total_candidates_before_limit": 6094,
   "truncated": true
 }
