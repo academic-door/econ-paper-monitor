@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 38
+    "needs_investigation": 40
   },
-  "checked_at": "2026-12-24T22:07:06.236798+08:00",
-  "source_health_degraded_count": 38,
+  "checked_at": "2026-12-24T23:20:47.276057+08:00",
+  "source_health_degraded_count": 40,
   "source_status_failures": [
     {
       "category": "transient_network",
-      "sample_error": "partial_success failures=2; Econometrica: error TimeoutError: The read operation timed out; American Economic Review: 0; Review of Economic Studies: 5; Journal of Political Economy: 6; Quarterly Journ",
+      "sample_error": "partial_success failures=3; Econometrica: 0; American Economic Review: 0; Review of Economic Studies: 5; Journal of Political Economy: 6; Quarterly Journal of Economics: 4; Economic Journal: error Tim",
       "source": "crossref"
     },
     {
@@ -84,6 +84,11 @@
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
       "category": "needs_investigation",
@@ -500,6 +505,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-finance",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Finance",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-financial-intermediation",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Financial Intermediation",
@@ -700,11 +720,26 @@
         "rss",
         "openalex-recall"
       ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "world-development",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "World Development",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 26
+    "degraded_source_failures": 27
   },
-  "total_degraded": 38
+  "total_degraded": 40
 }
