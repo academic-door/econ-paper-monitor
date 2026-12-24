@@ -1,9 +1,9 @@
 {
   "categories": {
-    "needs_investigation": 44
+    "needs_investigation": 45
   },
-  "checked_at": "2026-12-24T19:13:22.437655+08:00",
-  "source_health_degraded_count": 44,
+  "checked_at": "2026-12-24T20:02:05.547214+08:00",
+  "source_health_degraded_count": 45,
   "source_status_failures": [
     {
       "category": "transient_network",
@@ -12,7 +12,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
+      "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
     },
     {
@@ -27,8 +27,13 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:economic-theory"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:environmental-and-resource-economics"
     },
     {
       "category": "needs_investigation",
@@ -38,11 +43,16 @@
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:international-journal-of-game-theory"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:international-tax-and-public-finance"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "CHALLENGE",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:journal-of-agricultural-and-resource-economics"
     },
     {
@@ -52,13 +62,23 @@
     },
     {
       "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:journal-of-economic-growth"
+    },
+    {
+      "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-law-economics-and-organization"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:journal-of-population-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:journal-of-risk-and-uncertainty"
     },
     {
       "category": "needs_investigation",
@@ -72,8 +92,13 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:public-choice"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
     },
     {
       "category": "needs_investigation",
@@ -87,12 +112,22 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "attempted=12; 2026-12-24 World Development: abstract-route-missing; seen 管理世界: abstract-present; seen Journal of Finance: abstract-present; seen The World Economy: abstract-present; seen 数量经济技术经济研究: a",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:social-choice-and-welfare"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
       "source": "publisher-detail"
     },
     {
       "category": "page_structure_change",
-      "sample_error": "feeds=87/121; Canadian Journal of Agricultural Economics: 9 via official-generated; Australian Journal of Agricultural and Resource Economics: 69 via official-generated; Applied Economic Perspectives ",
+      "sample_error": "feeds=77/123; Applied Economic Perspectives and Policy: 55 via official-generated; 世界经济: ParseError: not well-formed (invalid token): line 36, column 46; 世界经济: 0 via discovered; Management Science: 12",
       "source": "rss"
     },
     {
@@ -115,8 +150,8 @@
       "journal_id": "agricultural-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Agricultural Economics",
-      "status_category": "page_structure_change",
-      "status_source": "rss",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -310,8 +345,8 @@
       "journal_id": "energy-policy",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Energy Policy",
-      "status_category": "needs_investigation",
-      "status_source": "publisher-detail",
+      "status_category": "page_structure_change",
+      "status_source": "rss",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -323,12 +358,11 @@
         "needs_investigation": 1
       },
       "journal_id": "environmental-and-resource-economics",
-      "sample_error": "HTTP_BLOCK",
+      "sample_error": "NETWORK_FAILURE",
       "source": "Environmental and Resource Economics",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     },
@@ -383,7 +417,7 @@
         "needs_investigation": 1
       },
       "journal_id": "journal-of-agricultural-and-resource-economics",
-      "sample_error": "CHALLENGE",
+      "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
       "status_source": "priority-toc:jare",
@@ -442,6 +476,20 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-economic-growth",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "Journal of Economic Growth",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-economic-history",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Economic History",
@@ -460,8 +508,8 @@
       "journal_id": "journal-of-economic-theory",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Economic Theory",
-      "status_category": "needs_investigation",
-      "status_source": "publisher-detail",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -518,12 +566,11 @@
         "needs_investigation": 1
       },
       "journal_id": "journal-of-risk-and-uncertainty",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Risk and Uncertainty",
       "status_category": "page_structure_change",
       "status_source": "rss",
       "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     },
@@ -657,7 +704,6 @@
       "status_category": "page_structure_change",
       "status_source": "rss",
       "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     },
@@ -682,7 +728,7 @@
         "needs_investigation": 1
       },
       "journal_id": "review-of-economic-studies",
-      "sample_error": "HTTP_BLOCK, NETWORK_FAILURE",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
       "source": "Review of Economic Studies",
       "status_category": "transient_network",
       "status_source": "crossref",
@@ -768,7 +814,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 20
+    "degraded_source_failures": 27
   },
-  "total_degraded": 44
+  "total_degraded": 45
 }
