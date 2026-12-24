@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 4
   },
-  "checked_at": "2026-12-25T06:52:50.798698+08:00",
+  "checked_at": "2026-12-25T07:51:10.208952+08:00",
   "source_health_degraded_count": 4,
   "source_status_failures": [
     {
-      "category": "needs_investigation",
-      "sample_error": "partial_success failures=3; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 16; Land Economics: 6; Land Use Policy: 41; European Review of Agricultural",
+      "category": "transient_network",
+      "sample_error": "partial_success failures=2; Journal of Finance: 3; Journal of Financial Economics: 9; Review of Financial Studies: 4; Journal of Development Economics: 15; Economic Development and Cultural Change: 0;",
       "source": "crossref"
     },
     {
@@ -18,17 +18,7 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:applied-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:economic-journal"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:economic-theory"
     },
     {
       "category": "needs_investigation",
@@ -48,17 +38,7 @@
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:international-tax-and-public-finance"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:journal-of-agricultural-and-resource-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
     },
     {
       "category": "needs_investigation",
@@ -102,16 +82,6 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:review-of-accounting-studies"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:review-of-economic-design"
-    },
-    {
-      "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:review-of-financial-studies"
     },
@@ -121,8 +91,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=77/123; Applied Economic Perspectives and Policy: 55 via official-generated; 世界经济: ParseError: not well-formed (invalid token): line 36, column 46; 世界经济: 0 via discovered; Management Science: 12",
+      "category": "needs_investigation",
+      "sample_error": "feeds=33/46; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -132,7 +102,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
       "source": "working-papers"
     }
   ],
@@ -142,26 +112,11 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "economic-journal",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Economic Journal",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
-      "status_source": "crossref",
+      "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -187,11 +142,26 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "rand-journal-of-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "RAND Journal of Economics",
+      "journal_id": "quarterly-journal-of-economics",
+      "sample_error": "HTTP_BLOCK",
+      "source": "Quarterly Journal of Economics",
       "status_category": null,
       "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "world-development",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "World Development",
+      "status_category": "transient_network",
+      "status_source": "crossref",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -200,7 +170,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 26
+    "degraded_source_failures": 20
   },
   "total_degraded": 4
 }
