@@ -8,12 +8,12 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 68,
+    "missing_abstract": 69,
     "missing_authors": 14,
     "weak_date_evidence": 487
   },
   "recent_candidates": 500,
-  "recent_candidates_before_limit": 589,
+  "recent_candidates_before_limit": 590,
   "recent_window_start": "2026-11-26",
   "records": [
     {
@@ -112,6 +112,30 @@
       "source_type": null,
       "title": "Structural determinants of greenhouse gas emissions in Latin America: global value chains, structural transformation, and natural capital",
       "url": "https://www.sciencedirect.com/science/article/pii/S0954349X26002201?dgcid=rss_sd_all"
+    },
+    {
+      "date_confidence": "C",
+      "doi": "10.1016/j.jdeveco.2026.103995",
+      "first_seen": "2026-12-25T00:07:51+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1016/j.jdeveco.2026.103995",
+      "journal": "Journal of Development Economics",
+      "official_date": "2026-12-24",
+      "priority": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "reasons": [
+        "missing_abstract",
+        "weak_date_evidence"
+      ],
+      "recency_basis": "official_date",
+      "source_id": null,
+      "source_type": "journal",
+      "title": "Women leaders in community-driven development: Experimental evidence from Pakistan",
+      "url": "https://doi.org/10.1016/j.jdeveco.2026.103995"
     },
     {
       "date_confidence": "C",
@@ -11579,32 +11603,9 @@
       "source_type": "journal",
       "title": "Ranking pension reforms",
       "url": "https://doi.org/10.1016/j.jpubeco.2026.105830"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1016/j.landusepol.2026.108438",
-      "first_seen": "2026-12-01T16:59:53+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1016/j.landusepol.2026.108438",
-      "journal": "Land Use Policy",
-      "official_date": "2026-12-01",
-      "priority": [
-        0,
-        1,
-        1,
-        24
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Constrained farmland layout optimization under cultivated-land balance: A two-site test of a dimension-invariant DRL framework",
-      "url": "https://doi.org/10.1016/j.landusepol.2026.108438"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 6133,
+  "total_candidates_before_limit": 6134,
   "truncated": true
 }
