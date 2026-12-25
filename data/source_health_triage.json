@@ -1,19 +1,19 @@
 {
   "categories": {
-    "needs_investigation": 28
+    "needs_investigation": 25
   },
-  "checked_at": "2026-12-25T21:57:03.837129+08:00",
-  "source_health_degraded_count": 28,
+  "checked_at": "2026-12-25T23:08:19.691108+08:00",
+  "source_health_degraded_count": 25,
   "source_status_failures": [
-    {
-      "category": "transient_network",
-      "sample_error": "partial_success failures=3; Econometrica: 0; American Economic Review: 0; Review of Economic Studies: 4; Journal of Political Economy: 5; Quarterly Journal of Economics: 2; Economic Journal: 2; Journa",
-      "source": "crossref"
-    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:applied-economics"
     },
     {
       "category": "needs_investigation",
@@ -24,21 +24,6 @@
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:economic-theory"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:environmental-and-resource-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:european-review-of-agricultural-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:international-journal-of-game-theory"
     },
     {
       "category": "needs_investigation",
@@ -92,8 +77,18 @@
     },
     {
       "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-accounting-studies"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:review-of-economic-design"
     },
     {
       "category": "needs_investigation",
@@ -386,21 +381,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-monetary-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Monetary Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
       "sample_error": "HTTP_BLOCK",
       "source": "Journal of the Association of Environmental and Resource Economists",
@@ -512,41 +492,11 @@
       "usable_paths": [
         "openalex-recall"
       ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "review-of-financial-studies",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Review of Financial Studies",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "the-world-economy",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "The World Economy",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 24
+    "degraded_source_failures": 23
   },
-  "total_degraded": 28
+  "total_degraded": 25
 }
