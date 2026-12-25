@@ -18,9 +18,9 @@
   },
   "date": "2026-12-25",
   "failures": [],
-  "generated_at": "2026-12-25T03:07:56+00:00",
+  "generated_at": "2026-12-25T04:12:16+00:00",
   "local_cnki": {
-    "age_hours": 10.93,
+    "age_hours": 12.0,
     "count": 100,
     "fresh": true,
     "freshness_code": "fresh",
@@ -44,7 +44,7 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-25T03:02:08+00:00",
+    "checked_at": "2026-12-25T04:11:10+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -201,8 +201,17 @@
       ],
       "single_path_degraded": [
         {
-          "journal": "Review of Economic Studies",
-          "journal_id": "review-of-economic-studies",
+          "journal": "American Economic Review",
+          "journal_id": "american-economic-review",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "aea-toc",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Quarterly Journal of Economics",
+          "journal_id": "quarterly-journal-of-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -221,15 +230,6 @@
         {
           "journal": "Journal of Law, Economics & Organization",
           "journal_id": "journal-of-law-economics-and-organization",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "rss",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Journal of Finance",
-          "journal_id": "journal-of-finance",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",

@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 5
   },
-  "checked_at": "2026-12-25T11:02:08.878258+08:00",
+  "checked_at": "2026-12-25T12:11:11.049686+08:00",
   "source_health_degraded_count": 5,
   "source_status_failures": [
     {
       "category": "transient_network",
-      "sample_error": "partial_success failures=2; Econometrica: 0; American Economic Review: 0; Review of Economic Studies: error TimeoutError: The read operation timed out; Journal of Political Economy: 6; Quarterly Journ",
+      "sample_error": "partial_success failures=2; Econometrica: 0; American Economic Review: error TimeoutError: The read operation timed out; Review of Economic Studies: 5; Journal of Political Economy: 6; Quarterly Journ",
       "source": "crossref"
     },
     {
@@ -93,17 +93,17 @@
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:public-choice"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
+      "source": "priority-toc:journal:review-of-accounting-studies"
     },
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:review-of-accounting-studies"
+      "source": "priority-toc:journal:review-of-economic-design"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
     },
     {
       "category": "needs_investigation",
@@ -121,8 +121,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=76/119; Applied Economic Perspectives and Policy: 55 via official-generated; 世界经济: ParseError: not well-formed (invalid token): line 36, column 46; 世界经济: 0 via discovered; Management Science: 12",
+      "category": "needs_investigation",
+      "sample_error": "feeds=33/43; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -132,11 +132,26 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
       "source": "working-papers"
     }
   ],
   "sources": [
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "american-economic-review",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
+      "source": "American Economic Review",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "aea-toc",
+        "openalex-recall"
+      ]
+    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -172,21 +187,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-finance",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Finance",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-law-economics-and-organization",
       "sample_error": "HTTP_BLOCK",
       "source": "Journal of Law, Economics & Organization",
@@ -202,9 +202,9 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "review-of-economic-studies",
-      "sample_error": "RATE_LIMITED, HTTP_BLOCK",
-      "source": "Review of Economic Studies",
+      "journal_id": "quarterly-journal-of-economics",
+      "sample_error": "HTTP_BLOCK",
+      "source": "Quarterly Journal of Economics",
       "status_category": "transient_network",
       "status_source": "crossref",
       "usable_paths": [
