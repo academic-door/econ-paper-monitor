@@ -12,15 +12,15 @@
     "recent72_missing": 0,
     "seen": 14547,
     "source_crossref_only": 0,
-    "source_degraded": 40,
+    "source_degraded": 39,
     "source_healthy": 56,
     "today": 6
   },
   "date": "2026-12-25",
   "failures": [],
-  "generated_at": "2026-12-25T07:53:57+00:00",
+  "generated_at": "2026-12-25T09:05:38+00:00",
   "local_cnki": {
-    "age_hours": 15.69,
+    "age_hours": 16.89,
     "count": 100,
     "fresh": true,
     "freshness_code": "fresh",
@@ -44,19 +44,10 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-25T07:53:07+00:00",
+    "checked_at": "2026-12-25T09:04:40+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
-        {
-          "journal": "International Economic Review",
-          "journal_id": "international-economic-review",
-          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-          "publisher": "Wiley (Blackwell Publishing)",
-          "usable_paths": [
-            "openalex-recall"
-          ]
-        },
         {
           "journal": "International Journal of Game Theory",
           "journal_id": "international-journal-of-game-theory",
@@ -123,6 +114,7 @@
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "MIT Press",
           "usable_paths": [
+            "crossref",
             "openalex-recall"
           ]
         },
@@ -206,15 +198,6 @@
           ]
         },
         {
-          "journal": "Review of Economic Studies",
-          "journal_id": "review-of-economic-studies",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "rss",
-            "openalex-recall"
-          ]
-        },
-        {
           "journal": "Journal of Political Economy",
           "journal_id": "journal-of-political-economy",
           "next_action": "add or verify an independent fallback path",
@@ -226,6 +209,15 @@
         {
           "journal": "Quarterly Journal of Economics",
           "journal_id": "quarterly-journal-of-economics",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Economic Journal",
+          "journal_id": "economic-journal",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -255,6 +247,7 @@
           "journal_id": "international-economic-review",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
+            "rss",
             "openalex-recall"
           ]
         },
@@ -315,15 +308,6 @@
         {
           "journal": "Journal of Law, Economics & Organization",
           "journal_id": "journal-of-law-economics-and-organization",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "rss",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Journal of Public Economics",
-          "journal_id": "journal-of-public-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -421,14 +405,6 @@
           ]
         },
         {
-          "journal": "Review of Economics and Statistics",
-          "journal_id": "review-of-economics-and-statistics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "openalex-recall"
-          ]
-        },
-        {
           "journal": "American Economic Journal: Applied Economics",
           "journal_id": "american-economic-journal-applied-economics",
           "next_action": "add or verify an independent fallback path",
@@ -447,20 +423,29 @@
           ]
         },
         {
-          "journal": "Quantitative Economics",
-          "journal_id": "quantitative-economics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "priority-toc",
-            "openalex-recall"
-          ]
-        },
-        {
           "journal": "Journal of Urban Economics",
           "journal_id": "journal-of-urban-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Journal of Monetary Economics",
+          "journal_id": "journal-of-monetary-economics",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "American Economic Journal: Macroeconomics",
+          "journal_id": "american-economic-journal-macroeconomics",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "aea-toc",
             "openalex-recall"
           ]
         },
@@ -558,7 +543,7 @@
   "warnings": [
     {
       "code": "formal_sources_crossref_plus_recall",
-      "count": 15
+      "count": 14
     }
   ]
 }
