@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 4
+    "needs_investigation": 8
   },
-  "checked_at": "2026-12-25T13:10:45.015843+08:00",
-  "source_health_degraded_count": 4,
+  "checked_at": "2026-12-25T14:20:25.780095+08:00",
+  "source_health_degraded_count": 8,
   "source_status_failures": [
     {
       "category": "transient_network",
-      "sample_error": "partial_success failures=2; Econometrica: 0; American Economic Review: error TimeoutError: The read operation timed out; Review of Economic Studies: 5; Journal of Political Economy: 6; Quarterly Journ",
+      "sample_error": "partial_success failures=6; Econometrica: 0; American Economic Review: error TimeoutError: The read operation timed out; Review of Economic Studies: error TimeoutError: The read operation timed out; J",
       "source": "crossref"
     },
     {
@@ -107,11 +107,6 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
-      "source": "priority-toc:journal:review-of-economic-studies"
-    },
-    {
-      "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:review-of-financial-studies"
     },
@@ -126,8 +121,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=77/121; Applied Economic Perspectives and Policy: 55 via official-generated; 世界经济: ParseError: not well-formed (invalid token): line 36, column 46; 世界经济: 0 via discovered; Management Science: 12",
+      "category": "needs_investigation",
+      "sample_error": "feeds=32/44; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -137,7 +132,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
       "source": "working-papers"
     }
   ],
@@ -162,6 +157,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "economic-journal",
+      "sample_error": "HTTP_BLOCK",
+      "source": "Economic Journal",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
@@ -169,6 +179,36 @@
       "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-economic-behavior-and-organization",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Economic Behavior and Organization",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-finance",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Finance",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -192,9 +232,24 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "quarterly-journal-of-economics",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Quarterly Journal of Economics",
+      "journal_id": "journal-of-public-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Public Economics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "review-of-economic-studies",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "Review of Economic Studies",
       "status_category": "transient_network",
       "status_source": "crossref",
       "usable_paths": [
@@ -205,7 +260,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 27
+    "degraded_source_failures": 26
   },
-  "total_degraded": 4
+  "total_degraded": 8
 }
