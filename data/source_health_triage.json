@@ -1,19 +1,19 @@
 {
   "categories": {
-    "needs_investigation": 2
+    "needs_investigation": 4
   },
-  "checked_at": "2026-12-25T08:35:02.337505+08:00",
-  "source_health_degraded_count": 2,
+  "checked_at": "2026-12-25T09:41:28.117458+08:00",
+  "source_health_degraded_count": 4,
   "source_status_failures": [
+    {
+      "category": "transient_network",
+      "sample_error": "partial_success failures=2; Econometrica: 0; American Economic Review: 0; Review of Economic Studies: error TimeoutError: The read operation timed out; Journal of Political Economy: 6; Quarterly Journ",
+      "source": "crossref"
+    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:applied-economics"
     },
     {
       "category": "needs_investigation",
@@ -47,13 +47,13 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "CHALLENGE",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:journal-of-agricultural-and-resource-economics"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:journal-of-economic-growth"
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
     },
     {
       "category": "needs_investigation",
@@ -64,6 +64,11 @@
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:journal-of-population-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:journal-of-risk-and-uncertainty"
     },
     {
       "category": "needs_investigation",
@@ -82,6 +87,11 @@
     },
     {
       "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:quarterly-journal-of-economics"
+    },
+    {
+      "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-accounting-studies"
     },
@@ -89,6 +99,11 @@
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-economic-design"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-financial-studies"
     },
     {
       "category": "needs_investigation",
@@ -102,7 +117,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "feeds=32/46; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
+      "sample_error": "feeds=33/44; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -123,12 +138,27 @@
         "needs_investigation": 1
       },
       "journal_id": "journal-of-agricultural-and-resource-economics",
-      "sample_error": "CHALLENGE",
+      "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
       "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-finance",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Finance",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -146,11 +176,26 @@
         "rss",
         "openalex-recall"
       ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "review-of-economic-studies",
+      "sample_error": "RATE_LIMITED, HTTP_BLOCK",
+      "source": "Review of Economic Studies",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 22
+    "degraded_source_failures": 25
   },
-  "total_degraded": 2
+  "total_degraded": 4
 }
