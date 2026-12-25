@@ -1,9 +1,9 @@
 {
   "categories": {
-    "needs_investigation": 28
+    "needs_investigation": 27
   },
-  "checked_at": "2026-12-25T19:07:29.909664+08:00",
-  "source_health_degraded_count": 28,
+  "checked_at": "2026-12-25T20:07:28.899627+08:00",
+  "source_health_degraded_count": 27,
   "source_status_failures": [
     {
       "category": "transient_network",
@@ -87,11 +87,6 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-european-economic-association"
-    },
-    {
-      "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:public-choice"
     },
@@ -112,22 +107,22 @@
     },
     {
       "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
+    },
+    {
+      "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:review-of-financial-studies"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:social-choice-and-welfare"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "attempted=9; 2026-12-25 European Economic Review: abstract-route-missing; seen 管理世界: abstract-present; 2026-12-25 VoxEU / CEPR Columns: abstract-present; 2026-12-25 Journal of Environmental Economics ",
+      "sample_error": "attempted=120; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-only; seen Energy Economics: elsevier-metadata-onl",
       "source": "publisher-detail"
     },
     {
       "category": "page_structure_change",
-      "sample_error": "feeds=76/122; Applied Economic Perspectives and Policy: 55 via official-generated; 世界经济: ParseError: not well-formed (invalid token): line 36, column 46; 世界经济: 0 via discovered; Management Science: 12",
+      "sample_error": "feeds=77/123; Applied Economic Perspectives and Policy: 55 via official-generated; 世界经济: ParseError: not well-formed (invalid token): line 36, column 46; 世界经济: 0 via discovered; Management Science: 12",
       "source": "rss"
     },
     {
@@ -195,8 +190,8 @@
       "journal_id": "economics-letters",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Economics Letters",
-      "status_category": "needs_investigation",
-      "status_source": "publisher-detail",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -403,25 +398,10 @@
       "journal_id": "journal-of-mathematical-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Mathematical Economics",
-      "status_category": "needs_investigation",
-      "status_source": "publisher-detail",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-money-credit-and-banking",
-      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
-      "source": "Journal of Money, Credit and Banking",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "crossref",
+        "rss",
         "openalex-recall"
       ]
     },
@@ -534,7 +514,7 @@
         "needs_investigation": 1
       },
       "journal_id": "review-of-economic-studies",
-      "sample_error": "HTTP_BLOCK, PARSER_FAILURE",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
       "source": "Review of Economic Studies",
       "status_category": null,
       "status_source": null,
@@ -561,7 +541,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 27
+    "degraded_source_failures": 26
   },
-  "total_degraded": 28
+  "total_degraded": 27
 }
