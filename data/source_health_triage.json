@@ -1,10 +1,15 @@
 {
   "categories": {
-    "needs_investigation": 25
+    "needs_investigation": 26
   },
-  "checked_at": "2026-12-25T23:08:19.691108+08:00",
-  "source_health_degraded_count": 25,
+  "checked_at": "2026-12-26T00:35:24.164850+08:00",
+  "source_health_degraded_count": 26,
   "source_status_failures": [
+    {
+      "category": "transient_network",
+      "sample_error": "partial_success failures=1; Econometrica: 0; American Economic Review: 0; Review of Economic Studies: 5; Journal of Political Economy: 5; Quarterly Journal of Economics: 3; Economic Journal: 3; Journa",
+      "source": "crossref"
+    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
@@ -24,6 +29,21 @@
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:economic-theory"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:environmental-and-resource-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:european-review-of-agricultural-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:international-journal-of-game-theory"
     },
     {
       "category": "needs_investigation",
@@ -53,11 +73,6 @@
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:journal-of-population-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:journal-of-risk-and-uncertainty"
     },
     {
@@ -74,16 +89,6 @@
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:public-choice"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:review-of-accounting-studies"
     },
     {
       "category": "needs_investigation",
@@ -107,7 +112,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "feeds=33/46; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
+      "sample_error": "feeds=32/46; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -321,6 +326,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-finance",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Finance",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-financial-and-quantitative-analysis",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Financial and Quantitative Analysis",
@@ -496,7 +516,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 23
+    "degraded_source_failures": 24
   },
-  "total_degraded": 25
+  "total_degraded": 26
 }
