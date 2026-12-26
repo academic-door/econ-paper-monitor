@@ -12,15 +12,15 @@
     "recent72_missing": 0,
     "seen": 14558,
     "source_crossref_only": 0,
-    "source_degraded": 35,
-    "source_healthy": 63,
+    "source_degraded": 39,
+    "source_healthy": 59,
     "today": 0
   },
   "date": "2026-12-26",
   "failures": [],
-  "generated_at": "2026-12-26T07:27:09+00:00",
+  "generated_at": "2026-12-26T08:53:53+00:00",
   "local_cnki": {
-    "age_hours": 3.24,
+    "age_hours": 4.68,
     "count": 100,
     "fresh": true,
     "freshness_code": "fresh",
@@ -44,7 +44,7 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-26T07:26:19+00:00",
+    "checked_at": "2026-12-26T08:52:44+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -63,16 +63,6 @@
           "journal_id": "economic-theory",
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "Springer-Verlag",
-          "usable_paths": [
-            "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "RAND Journal of Economics",
-          "journal_id": "rand-journal-of-economics",
-          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-          "publisher": "Wiley (Blackwell Publishing)",
           "usable_paths": [
             "crossref",
             "openalex-recall"
@@ -112,16 +102,6 @@
           "journal_id": "international-tax-and-public-finance",
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "Springer-Verlag",
-          "usable_paths": [
-            "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "The World Economy",
-          "journal_id": "the-world-economy",
-          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
-          "publisher": "Wiley",
           "usable_paths": [
             "crossref",
             "openalex-recall"
@@ -206,8 +186,26 @@
       ],
       "single_path_degraded": [
         {
-          "journal": "Journal of the European Economic Association",
-          "journal_id": "journal-of-the-european-economic-association",
+          "journal": "American Economic Review",
+          "journal_id": "american-economic-review",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "aea-toc",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Review of Economic Studies",
+          "journal_id": "review-of-economic-studies",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Economic Journal",
+          "journal_id": "economic-journal",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -233,15 +231,6 @@
           ]
         },
         {
-          "journal": "RAND Journal of Economics",
-          "journal_id": "rand-journal-of-economics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
           "journal": "American Economic Journal: Microeconomics",
           "journal_id": "american-economic-journal-microeconomics",
           "next_action": "add or verify an independent fallback path",
@@ -253,6 +242,15 @@
         {
           "journal": "Journal of Economic Psychology",
           "journal_id": "journal-of-economic-psychology",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Journal of Public Economics",
+          "journal_id": "journal-of-public-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -286,6 +284,15 @@
           ]
         },
         {
+          "journal": "Journal of International Economics",
+          "journal_id": "journal-of-international-economics",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
           "journal": "Review of International Economics",
           "journal_id": "review-of-international-economics",
           "next_action": "add or verify an independent fallback path",
@@ -295,8 +302,8 @@
           ]
         },
         {
-          "journal": "Journal of Financial Economics",
-          "journal_id": "journal-of-financial-economics",
+          "journal": "Journal of Finance",
+          "journal_id": "journal-of-finance",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -313,11 +320,20 @@
           ]
         },
         {
+          "journal": "World Development",
+          "journal_id": "world-development",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
           "journal": "The World Economy",
           "journal_id": "the-world-economy",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
-            "crossref",
+            "rss",
             "openalex-recall"
           ]
         },
@@ -348,11 +364,11 @@
           ]
         },
         {
-          "journal": "American Economic Journal: Macroeconomics",
-          "journal_id": "american-economic-journal-macroeconomics",
+          "journal": "Journal of Monetary Economics",
+          "journal_id": "journal-of-monetary-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
-            "aea-toc",
+            "rss",
             "openalex-recall"
           ]
         },
@@ -521,7 +537,7 @@
   "warnings": [
     {
       "code": "formal_sources_crossref_plus_recall",
-      "count": 16
+      "count": 14
     }
   ]
 }
