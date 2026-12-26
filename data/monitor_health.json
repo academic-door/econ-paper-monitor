@@ -12,15 +12,15 @@
     "recent72_missing": 0,
     "seen": 14564,
     "source_crossref_only": 0,
-    "source_degraded": 23,
-    "source_healthy": 71,
+    "source_degraded": 24,
+    "source_healthy": 70,
     "today": 5
   },
   "date": "2026-12-26",
   "failures": [],
-  "generated_at": "2026-12-26T13:15:10+00:00",
+  "generated_at": "2026-12-26T14:31:07+00:00",
   "local_cnki": {
-    "age_hours": 9.04,
+    "age_hours": 10.3,
     "count": 100,
     "fresh": true,
     "freshness_code": "fresh",
@@ -44,7 +44,7 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-26T13:14:21+00:00",
+    "checked_at": "2026-12-26T14:29:47+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -105,6 +105,15 @@
           "publisher": "Springer-Verlag",
           "usable_paths": [
             "crossref",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "The World Economy",
+          "journal_id": "the-world-economy",
+          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
+          "publisher": "Wiley",
+          "usable_paths": [
             "openalex-recall"
           ]
         },
@@ -190,17 +199,8 @@
       ],
       "single_path_degraded": [
         {
-          "journal": "American Economic Review",
-          "journal_id": "american-economic-review",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "aea-toc",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Journal of Economic Behavior and Organization",
-          "journal_id": "journal-of-economic-behavior-and-organization",
+          "journal": "Review of Economic Studies",
+          "journal_id": "review-of-economic-studies",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -208,8 +208,8 @@
           ]
         },
         {
-          "journal": "Journal of Development Economics",
-          "journal_id": "journal-of-development-economics",
+          "journal": "European Economic Review",
+          "journal_id": "european-economic-review",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "journal": "World Development",
-          "journal_id": "world-development",
+          "journal": "Journal of Public Economics",
+          "journal_id": "journal-of-public-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "rss",
@@ -226,11 +226,28 @@
           ]
         },
         {
-          "journal": "American Economic Journal: Applied Economics",
-          "journal_id": "american-economic-journal-applied-economics",
+          "journal": "Journal of Financial Economics",
+          "journal_id": "journal-of-financial-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
-            "aea-toc",
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Review of Financial Studies",
+          "journal_id": "review-of-financial-studies",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "The World Economy",
+          "journal_id": "the-world-economy",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
             "openalex-recall"
           ]
         },
@@ -401,7 +418,7 @@
   "warnings": [
     {
       "code": "formal_sources_crossref_plus_recall",
-      "count": 14
+      "count": 15
     }
   ]
 }
