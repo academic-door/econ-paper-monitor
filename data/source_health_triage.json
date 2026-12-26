@@ -2,7 +2,7 @@
   "categories": {
     "needs_investigation": 2
   },
-  "checked_at": "2026-12-27T05:37:33.175857+08:00",
+  "checked_at": "2026-12-27T05:59:52.222235+08:00",
   "source_health_degraded_count": 2,
   "source_status_failures": [
     {
@@ -17,8 +17,23 @@
     },
     {
       "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:economic-journal"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:economic-theory"
+    },
+    {
+      "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:environmental-and-resource-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:european-review-of-agricultural-economics"
     },
     {
       "category": "needs_investigation",
@@ -53,6 +68,11 @@
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:journal-of-population-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:journal-of-risk-and-uncertainty"
     },
     {
@@ -72,11 +92,6 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
-    },
-    {
-      "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-accounting-studies"
     },
@@ -84,6 +99,11 @@
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-economic-design"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
     },
     {
       "category": "needs_investigation",
@@ -150,7 +170,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 22
+    "degraded_source_failures": 26
   },
   "total_degraded": 2
 }
