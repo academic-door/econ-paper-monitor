@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 23
   },
-  "checked_at": "2026-12-26T20:28:28.892466+08:00",
+  "checked_at": "2026-12-26T21:14:21.522638+08:00",
   "source_health_degraded_count": 23,
   "source_status_failures": [
     {
       "category": "transient_network",
-      "sample_error": "partial_success failures=6; Econometrica: error TimeoutError: The read operation timed out; American Economic Review: 0; Review of Economic Studies: 5; Journal of Political Economy: 5; Quarterly Journ",
+      "sample_error": "partial_success failures=6; Econometrica: 0; American Economic Review: error TimeoutError: The read operation timed out; Review of Economic Studies: 3; Journal of Political Economy: 4; Quarterly Journ",
       "source": "crossref"
     },
     {
@@ -59,6 +59,11 @@
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:journal-of-economic-growth"
     },
     {
       "category": "needs_investigation",
@@ -122,7 +127,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "feeds=32/45; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
+      "sample_error": "feeds=33/46; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -137,6 +142,51 @@
     }
   ],
   "sources": [
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "american-economic-journal-applied-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
+      "source": "American Economic Journal: Applied Economics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "aea-toc",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "american-economic-journal-macroeconomics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
+      "source": "American Economic Journal: Macroeconomics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "aea-toc",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "american-economic-review",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
+      "source": "American Economic Review",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "aea-toc",
+        "openalex-recall"
+      ]
+    },
     {
       "category": "needs_investigation",
       "category_counts": {
@@ -179,21 +229,6 @@
       "status_source": null,
       "usable_paths": [
         "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "econometrica",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=priority-toc,openalex-recall",
-      "source": "Econometrica",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "priority-toc",
         "openalex-recall"
       ]
     },
@@ -322,9 +357,9 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-financial-economics",
+      "journal_id": "journal-of-economic-behavior-and-organization",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Financial Economics",
+      "source": "Journal of Economic Behavior and Organization",
       "status_category": "transient_network",
       "status_source": "crossref",
       "usable_paths": [
@@ -357,21 +392,6 @@
       "source": "Journal of Health Economics",
       "status_category": null,
       "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-international-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of International Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -441,21 +461,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "review-of-financial-studies",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Review of Financial Studies",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "structural-change-and-economic-dynamics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Structural Change and Economic Dynamics",
@@ -471,9 +476,9 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "the-world-economy",
+      "journal_id": "world-development",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "The World Economy",
+      "source": "World Development",
       "status_category": "transient_network",
       "status_source": "crossref",
       "usable_paths": [
@@ -484,7 +489,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 26
+    "degraded_source_failures": 27
   },
   "total_degraded": 23
 }
