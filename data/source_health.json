@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-26T16:49:43+00:00",
+  "checked_at": "2026-12-26T17:52:06+00:00",
   "counts": {
-    "degraded": 19,
-    "healthy": 76,
+    "degraded": 22,
+    "healthy": 73,
     "stale": 0,
     "supplemental-closed": 11,
     "unavailable": 0
@@ -157,6 +157,24 @@
     ],
     "single_path_degraded": [
       {
+        "journal": "Journal of Political Economy",
+        "journal_id": "journal-of-political-economy",
+        "next_action": "add or verify an independent fallback path",
+        "usable_paths": [
+          "rss",
+          "openalex-recall"
+        ]
+      },
+      {
+        "journal": "Quarterly Journal of Economics",
+        "journal_id": "quarterly-journal-of-economics",
+        "next_action": "add or verify an independent fallback path",
+        "usable_paths": [
+          "rss",
+          "openalex-recall"
+        ]
+      },
+      {
         "journal": "European Economic Review",
         "journal_id": "european-economic-review",
         "next_action": "add or verify an independent fallback path",
@@ -168,6 +186,15 @@
       {
         "journal": "International Economic Review",
         "journal_id": "international-economic-review",
+        "next_action": "add or verify an independent fallback path",
+        "usable_paths": [
+          "rss",
+          "openalex-recall"
+        ]
+      },
+      {
+        "journal": "Review of Financial Studies",
+        "journal_id": "review-of-financial-studies",
         "next_action": "add or verify an independent fallback path",
         "usable_paths": [
           "rss",
@@ -335,6 +362,61 @@
       "crossref_status": "error",
       "degradation_reason": "single_path",
       "failed_paths": [],
+      "journal": "Journal of Political Economy",
+      "journal_id": "journal-of-political-economy",
+      "last_checked_at": "2026-12-27",
+      "level": "degraded",
+      "publisher": "The University of Chicago Press",
+      "registry_age_days": 0,
+      "rss_count": 19,
+      "rss_status": "configured",
+      "specialized_paths": [],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "error",
+      "degradation_reason": "failed_path",
+      "failed_paths": [
+        {
+          "message": "HTTP_BLOCK",
+          "path": "priority-toc"
+        }
+      ],
+      "journal": "Quarterly Journal of Economics",
+      "journal_id": "quarterly-journal-of-economics",
+      "last_checked_at": "2026-12-27",
+      "level": "degraded",
+      "publisher": "Oxford University Press",
+      "registry_age_days": 0,
+      "rss_count": 3,
+      "rss_status": "configured",
+      "specialized_paths": [],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "error",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
       "journal": "European Economic Review",
       "journal_id": "european-economic-review",
       "last_checked_at": "2026-12-27",
@@ -368,6 +450,36 @@
       "registry_age_days": 0,
       "rss_count": 48,
       "rss_status": "official-generated",
+      "specialized_paths": [],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "error",
+      "degradation_reason": "failed_path",
+      "failed_paths": [
+        {
+          "message": "HTTP_BLOCK",
+          "path": "priority-toc"
+        }
+      ],
+      "journal": "Review of Financial Studies",
+      "journal_id": "review-of-financial-studies",
+      "last_checked_at": "2026-12-27",
+      "level": "degraded",
+      "publisher": "Oxford University Press",
+      "registry_age_days": 0,
+      "rss_count": 2,
+      "rss_status": "configured",
       "specialized_paths": [],
       "supplemental_closed_note": null,
       "supplemental_paths": [
@@ -594,7 +706,7 @@
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
-          "message": "CHALLENGE",
+          "message": "NETWORK_FAILURE",
           "path": "priority-toc"
         }
       ],
@@ -828,7 +940,7 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "error",
+      "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
       "journal": "Econometrica",
@@ -848,6 +960,7 @@
       ],
       "usable_paths": [
         "rss",
+        "crossref",
         "priority-toc",
         "openalex-recall"
       ]
@@ -888,7 +1001,7 @@
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
-          "message": "HTTP_BLOCK, NETWORK_FAILURE",
+          "message": "RATE_LIMITED, HTTP_BLOCK",
           "path": "priority-toc"
         }
       ],
@@ -898,7 +1011,7 @@
       "level": "healthy",
       "publisher": "Oxford University Press",
       "registry_age_days": 0,
-      "rss_count": 2,
+      "rss_count": 14,
       "rss_status": "configured",
       "specialized_paths": [],
       "supplemental_closed_note": null,
@@ -914,14 +1027,14 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 5,
-      "crossref_status": "ok",
-      "degradation_reason": null,
+      "crossref_count": 0,
+      "crossref_status": "error",
+      "degradation_reason": "single_path",
       "failed_paths": [],
       "journal": "Journal of Political Economy",
       "journal_id": "journal-of-political-economy",
       "last_checked_at": "2026-12-27",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "The University of Chicago Press",
       "registry_age_days": 0,
       "rss_count": 19,
@@ -933,15 +1046,14 @@
       ],
       "usable_paths": [
         "rss",
-        "crossref",
         "openalex-recall"
       ]
     },
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 3,
-      "crossref_status": "ok",
+      "crossref_count": 0,
+      "crossref_status": "error",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
@@ -952,7 +1064,7 @@
       "journal": "Quarterly Journal of Economics",
       "journal_id": "quarterly-journal-of-economics",
       "last_checked_at": "2026-12-27",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "Oxford University Press",
       "registry_age_days": 0,
       "rss_count": 3,
@@ -964,14 +1076,13 @@
       ],
       "usable_paths": [
         "rss",
-        "crossref",
         "openalex-recall"
       ]
     },
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 3,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -1599,7 +1710,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 12,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1708,7 +1819,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 10,
+      "crossref_count": 13,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1980,7 +2091,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 3,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2006,7 +2117,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 13,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2032,8 +2143,8 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 2,
-      "crossref_status": "ok",
+      "crossref_count": 0,
+      "crossref_status": "error",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
@@ -2044,7 +2155,7 @@
       "journal": "Review of Financial Studies",
       "journal_id": "review-of-financial-studies",
       "last_checked_at": "2026-12-27",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "Oxford University Press",
       "registry_age_days": 0,
       "rss_count": 2,
@@ -2056,14 +2167,13 @@
       ],
       "usable_paths": [
         "rss",
-        "crossref",
         "openalex-recall"
       ]
     },
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 15,
+      "crossref_count": 18,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2115,7 +2225,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 12,
+      "crossref_count": 15,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2222,7 +2332,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 11,
+      "crossref_count": 13,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2415,7 +2525,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 9,
+      "crossref_count": 13,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -3112,7 +3222,7 @@
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
-          "message": "CHALLENGE",
+          "message": "NETWORK_FAILURE",
           "path": "priority-toc"
         }
       ],
@@ -3233,7 +3343,7 @@
       "publisher": "中国社会科学院、中国世界经济学会与世界经济与政治研究所",
       "registry_age_days": 0,
       "rss_count": 0,
-      "rss_status": "discovered",
+      "rss_status": "none",
       "specialized_paths": [
         "cn-journals",
         "cnki-rss"
