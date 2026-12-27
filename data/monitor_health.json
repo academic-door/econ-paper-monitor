@@ -13,14 +13,14 @@
     "seen": 14573,
     "source_crossref_only": 0,
     "source_degraded": 4,
-    "source_healthy": 90,
+    "source_healthy": 88,
     "today": 0
   },
   "date": "2026-12-28",
   "failures": [],
-  "generated_at": "2026-12-27T22:04:54+00:00",
+  "generated_at": "2026-12-27T22:30:29+00:00",
   "local_cnki": {
-    "age_hours": 17.86,
+    "age_hours": 18.29,
     "count": 101,
     "fresh": true,
     "freshness_code": "fresh",
@@ -44,7 +44,7 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-27T22:03:37+00:00",
+    "checked_at": "2026-12-27T22:29:23+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -144,6 +144,7 @@
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "The University of Chicago Press",
           "usable_paths": [
+            "crossref",
             "openalex-recall"
           ]
         },
@@ -163,6 +164,7 @@
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
           "publisher": "Springer-Verlag",
           "usable_paths": [
+            "crossref",
             "openalex-recall"
           ]
         },
@@ -209,10 +211,20 @@
       ],
       "single_path_degraded": [
         {
-          "journal": "Journal of the Association of Environmental and Resource Economists",
-          "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
+          "journal": "Journal of Finance",
+          "journal_id": "journal-of-finance",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
+            "rss",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "Review of Financial Studies",
+          "journal_id": "review-of-financial-studies",
+          "next_action": "add or verify an independent fallback path",
+          "usable_paths": [
+            "rss",
             "openalex-recall"
           ]
         },
@@ -222,14 +234,6 @@
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
             "crossref",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "Environmental and Resource Economics",
-          "journal_id": "environmental-and-resource-economics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
             "openalex-recall"
           ]
         },

@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 4
   },
-  "checked_at": "2026-12-28T06:03:38.085106+08:00",
+  "checked_at": "2026-12-28T06:29:23.508514+08:00",
   "source_health_degraded_count": 4,
   "source_status_failures": [
     {
-      "category": "transient_network",
-      "sample_error": "partial_success failures=2; Journal of Finance: 2; Journal of Financial Economics: 9; Review of Financial Studies: 2; Journal of Development Economics: 15; Economic Development and Cultural Change: 0;",
+      "category": "rate_limited",
+      "sample_error": "partial_success failures=4; Journal of Finance: error TimeoutError: The read operation timed out; Journal of Financial Economics: 9; Review of Financial Studies: error TimeoutError: The read operation",
       "source": "crossref"
     },
     {
@@ -108,11 +108,6 @@
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:review-of-accounting-studies"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-economic-design"
     },
     {
@@ -152,20 +147,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "environmental-and-resource-economics",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "Environmental and Resource Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
@@ -181,12 +162,13 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Journal of the Association of Environmental and Resource Economists",
-      "status_category": "transient_network",
+      "journal_id": "journal-of-finance",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Finance",
+      "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -198,17 +180,32 @@
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Land Economics",
-      "status_category": "transient_network",
+      "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
         "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "review-of-financial-studies",
+      "sample_error": "HTTP_BLOCK",
+      "source": "Review of Financial Studies",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 28
+    "degraded_source_failures": 27
   },
   "total_degraded": 4
 }

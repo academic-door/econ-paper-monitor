@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-27T22:03:37+00:00",
+  "checked_at": "2026-12-27T22:29:23+00:00",
   "counts": {
     "degraded": 4,
-    "healthy": 90,
+    "healthy": 88,
     "stale": 0,
-    "supplemental-closed": 12,
+    "supplemental-closed": 14,
     "unavailable": 0
   },
   "coverage_counts": {
@@ -112,6 +112,7 @@
         "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
         "publisher": "The University of Chicago Press",
         "usable_paths": [
+          "crossref",
           "openalex-recall"
         ]
       },
@@ -131,6 +132,7 @@
         "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
         "publisher": "Springer-Verlag",
         "usable_paths": [
+          "crossref",
           "openalex-recall"
         ]
       },
@@ -177,10 +179,20 @@
     ],
     "single_path_degraded": [
       {
-        "journal": "Journal of the Association of Environmental and Resource Economists",
-        "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
+        "journal": "Journal of Finance",
+        "journal_id": "journal-of-finance",
         "next_action": "add or verify an independent fallback path",
         "usable_paths": [
+          "rss",
+          "openalex-recall"
+        ]
+      },
+      {
+        "journal": "Review of Financial Studies",
+        "journal_id": "review-of-financial-studies",
+        "next_action": "add or verify an independent fallback path",
+        "usable_paths": [
+          "rss",
           "openalex-recall"
         ]
       },
@@ -190,14 +202,6 @@
         "next_action": "add or verify an independent fallback path",
         "usable_paths": [
           "crossref",
-          "openalex-recall"
-        ]
-      },
-      {
-        "journal": "Environmental and Resource Economics",
-        "journal_id": "environmental-and-resource-economics",
-        "next_action": "add or verify an independent fallback path",
-        "usable_paths": [
           "openalex-recall"
         ]
       },
@@ -215,7 +219,32 @@
   "degraded": [
     {
       "checked_age_days": 0.0,
-      "coverage": "supplemental",
+      "coverage": "official_or_specialized",
+      "crossref_count": 0,
+      "crossref_status": "error",
+      "degradation_reason": "single_path",
+      "failed_paths": [],
+      "journal": "Journal of Finance",
+      "journal_id": "journal-of-finance",
+      "last_checked_at": "2026-12-28",
+      "level": "degraded",
+      "publisher": "Wiley / American Finance Association",
+      "registry_age_days": 0,
+      "rss_count": 40,
+      "rss_status": "official-generated",
+      "specialized_paths": [],
+      "supplemental_closed_note": null,
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "official_or_specialized",
       "crossref_count": 0,
       "crossref_status": "error",
       "degradation_reason": "failed_path",
@@ -225,20 +254,21 @@
           "path": "priority-toc"
         }
       ],
-      "journal": "Journal of the Association of Environmental and Resource Economists",
-      "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
+      "journal": "Review of Financial Studies",
+      "journal_id": "review-of-financial-studies",
       "last_checked_at": "2026-12-28",
       "level": "degraded",
-      "publisher": "The University of Chicago Press",
+      "publisher": "Oxford University Press",
       "registry_age_days": 0,
-      "rss_count": 0,
-      "rss_status": "none",
+      "rss_count": 2,
+      "rss_status": "configured",
       "specialized_paths": [],
       "supplemental_closed_note": null,
       "supplemental_paths": [
         "openalex-recall"
       ],
       "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -264,35 +294,6 @@
       ],
       "usable_paths": [
         "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "checked_age_days": 0.0,
-      "coverage": "supplemental",
-      "crossref_count": 0,
-      "crossref_status": "error",
-      "degradation_reason": "failed_path",
-      "failed_paths": [
-        {
-          "message": "NETWORK_FAILURE",
-          "path": "priority-toc"
-        }
-      ],
-      "journal": "Environmental and Resource Economics",
-      "journal_id": "environmental-and-resource-economics",
-      "last_checked_at": "2026-12-28",
-      "level": "degraded",
-      "publisher": "Springer-Verlag",
-      "registry_age_days": 0,
-      "rss_count": 0,
-      "rss_status": "configured",
-      "specialized_paths": [],
-      "supplemental_closed_note": null,
-      "supplemental_paths": [
-        "openalex-recall"
-      ],
-      "usable_paths": [
         "openalex-recall"
       ]
     },
@@ -389,12 +390,12 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 5,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
-          "message": "PARSER_FAILURE, HTTP_BLOCK",
+          "message": "RATE_LIMITED, HTTP_BLOCK",
           "path": "priority-toc"
         }
       ],
@@ -420,7 +421,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 5,
+      "crossref_count": 1,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -477,7 +478,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 2,
+      "crossref_count": 1,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -508,7 +509,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 7,
+      "crossref_count": 3,
       "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
@@ -971,7 +972,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 1,
+      "crossref_count": 0,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1332,7 +1333,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 3,
+      "crossref_count": 2,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -1488,14 +1489,14 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 2,
-      "crossref_status": "ok",
-      "degradation_reason": null,
+      "crossref_count": 0,
+      "crossref_status": "error",
+      "degradation_reason": "single_path",
       "failed_paths": [],
       "journal": "Journal of Finance",
       "journal_id": "journal-of-finance",
       "last_checked_at": "2026-12-28",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "Wiley / American Finance Association",
       "registry_age_days": 0,
       "rss_count": 40,
@@ -1507,7 +1508,6 @@
       ],
       "usable_paths": [
         "rss",
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -1540,8 +1540,8 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 2,
-      "crossref_status": "ok",
+      "crossref_count": 0,
+      "crossref_status": "error",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
@@ -1552,7 +1552,7 @@
       "journal": "Review of Financial Studies",
       "journal_id": "review-of-financial-studies",
       "last_checked_at": "2026-12-28",
-      "level": "healthy",
+      "level": "degraded",
       "publisher": "Oxford University Press",
       "registry_age_days": 0,
       "rss_count": 2,
@@ -1564,7 +1564,6 @@
       ],
       "usable_paths": [
         "rss",
-        "crossref",
         "openalex-recall"
       ]
     },
@@ -1731,7 +1730,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 12,
+      "crossref_count": 11,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2142,7 +2141,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 8,
+      "crossref_count": 1,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2324,7 +2323,7 @@
     {
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
-      "crossref_count": 3,
+      "crossref_count": 1,
       "crossref_status": "ok",
       "degradation_reason": null,
       "failed_paths": [],
@@ -2428,8 +2427,8 @@
     {
       "checked_age_days": 0.0,
       "coverage": "supplemental",
-      "crossref_count": 0,
-      "crossref_status": "error",
+      "crossref_count": 10,
+      "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
@@ -2440,17 +2439,18 @@
       "journal": "Journal of the Association of Environmental and Resource Economists",
       "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
       "last_checked_at": "2026-12-28",
-      "level": "degraded",
+      "level": "supplemental-closed",
       "publisher": "The University of Chicago Press",
       "registry_age_days": 0,
       "rss_count": 0,
       "rss_status": "none",
       "specialized_paths": [],
-      "supplemental_closed_note": null,
+      "supplemental_closed_note": "UChicago 平台未提供 JAERE 的 etoc RSS（jc=jaere 404），Crossref + OpenAlex recall 兜底",
       "supplemental_paths": [
         "openalex-recall"
       ],
       "usable_paths": [
+        "crossref",
         "openalex-recall"
       ]
     },
@@ -2540,7 +2540,7 @@
       "checked_age_days": 0.0,
       "coverage": "supplemental",
       "crossref_count": 0,
-      "crossref_status": "error",
+      "crossref_status": "ok",
       "degradation_reason": "failed_path",
       "failed_paths": [
         {
@@ -2551,17 +2551,18 @@
       "journal": "Environmental and Resource Economics",
       "journal_id": "environmental-and-resource-economics",
       "last_checked_at": "2026-12-28",
-      "level": "degraded",
+      "level": "supplemental-closed",
       "publisher": "Springer-Verlag",
       "registry_age_days": 0,
       "rss_count": 0,
       "rss_status": "configured",
       "specialized_paths": [],
-      "supplemental_closed_note": null,
+      "supplemental_closed_note": "Springer search.rss 在 CI IP 返回挑战页（ParseError，2026-08-06 复测持续）；本地/住宅 IP 可抓取，Crossref 兜底",
       "supplemental_paths": [
         "openalex-recall"
       ],
       "usable_paths": [
+        "crossref",
         "openalex-recall"
       ]
     },
@@ -2677,7 +2678,7 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "ok",
+      "crossref_status": "rate_limited",
       "degradation_reason": null,
       "failed_paths": [],
       "journal": "经济研究",
@@ -2697,7 +2698,6 @@
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
         "cn-journals",
         "cnki-rss",
         "openalex-recall"
@@ -2707,7 +2707,7 @@
       "checked_age_days": 0.0,
       "coverage": "official_or_specialized",
       "crossref_count": 0,
-      "crossref_status": "ok",
+      "crossref_status": "rate_limited",
       "degradation_reason": null,
       "failed_paths": [],
       "journal": "管理世界",
@@ -2727,7 +2727,6 @@
         "openalex-recall"
       ],
       "usable_paths": [
-        "crossref",
         "cn-journals",
         "cnki-rss",
         "openalex-recall"
@@ -3492,6 +3491,66 @@
       ],
       "journal": "Journal of Population Economics",
       "journal_id": "journal-of-population-economics",
+      "last_checked_at": "2026-12-28",
+      "level": "supplemental-closed",
+      "publisher": "Springer-Verlag",
+      "registry_age_days": 0,
+      "rss_count": 0,
+      "rss_status": "configured",
+      "specialized_paths": [],
+      "supplemental_closed_note": "Springer search.rss 在 CI IP 返回挑战页（ParseError，2026-08-06 复测持续）；本地/住宅 IP 可抓取，Crossref 兜底",
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "supplemental",
+      "crossref_count": 10,
+      "crossref_status": "ok",
+      "degradation_reason": "failed_path",
+      "failed_paths": [
+        {
+          "message": "HTTP_BLOCK",
+          "path": "priority-toc"
+        }
+      ],
+      "journal": "Journal of the Association of Environmental and Resource Economists",
+      "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
+      "last_checked_at": "2026-12-28",
+      "level": "supplemental-closed",
+      "publisher": "The University of Chicago Press",
+      "registry_age_days": 0,
+      "rss_count": 0,
+      "rss_status": "none",
+      "specialized_paths": [],
+      "supplemental_closed_note": "UChicago 平台未提供 JAERE 的 etoc RSS（jc=jaere 404），Crossref + OpenAlex recall 兜底",
+      "supplemental_paths": [
+        "openalex-recall"
+      ],
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "checked_age_days": 0.0,
+      "coverage": "supplemental",
+      "crossref_count": 0,
+      "crossref_status": "ok",
+      "degradation_reason": "failed_path",
+      "failed_paths": [
+        {
+          "message": "NETWORK_FAILURE",
+          "path": "priority-toc"
+        }
+      ],
+      "journal": "Environmental and Resource Economics",
+      "journal_id": "environmental-and-resource-economics",
       "last_checked_at": "2026-12-28",
       "level": "supplemental-closed",
       "publisher": "Springer-Verlag",
