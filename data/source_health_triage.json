@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 14
   },
-  "checked_at": "2026-12-27T18:18:42.270780+08:00",
+  "checked_at": "2026-12-27T18:32:25.987286+08:00",
   "source_health_degraded_count": 14,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=1; Journal of Finance: 2; Journal of Financial Economics: 9; Review of Financial Studies: 2; Journal of Development Economics: 15; Economic Development and Cultural Change: 0;",
+      "sample_error": "partial_success failures=1; Journal of Finance: 2; Journal of Financial Economics: 9; Review of Financial Studies: 1; Journal of Development Economics: 15; Economic Development and Cultural Change: 0;",
       "source": "crossref"
     },
     {
@@ -24,11 +24,6 @@
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:economic-journal"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:economic-theory"
     },
     {
       "category": "needs_investigation",
@@ -52,23 +47,8 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
+      "sample_error": "CHALLENGE",
       "source": "priority-toc:journal:journal-of-agricultural-and-resource-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:journal-of-economic-growth"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
     },
     {
       "category": "needs_investigation",
@@ -97,11 +77,6 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:quarterly-journal-of-economics"
-    },
-    {
-      "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-accounting-studies"
     },
@@ -109,6 +84,11 @@
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-economic-design"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
     },
     {
       "category": "needs_investigation",
@@ -223,7 +203,7 @@
         "needs_investigation": 1
       },
       "journal_id": "journal-of-agricultural-and-resource-economics",
-      "sample_error": "NETWORK_FAILURE",
+      "sample_error": "CHALLENGE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
       "status_source": "priority-toc:jare",
@@ -353,7 +333,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 27
+    "degraded_source_failures": 23
   },
   "total_degraded": 14
 }
