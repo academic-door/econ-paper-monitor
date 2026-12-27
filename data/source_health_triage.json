@@ -1,10 +1,15 @@
 {
   "categories": {
-    "needs_investigation": 17
+    "needs_investigation": 24
   },
-  "checked_at": "2026-12-27T14:15:39.149754+08:00",
-  "source_health_degraded_count": 17,
+  "checked_at": "2026-12-27T15:41:10.873618+08:00",
+  "source_health_degraded_count": 24,
   "source_status_failures": [
+    {
+      "category": "transient_network",
+      "sample_error": "partial_success failures=7; Econometrica: error TimeoutError: The read operation timed out; American Economic Review: error TimeoutError: The read operation timed out; Review of Economic Studies: 5; J",
+      "source": "crossref"
+    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
@@ -13,7 +18,7 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:economic-journal"
+      "source": "priority-toc:journal:applied-economics"
     },
     {
       "category": "needs_investigation",
@@ -22,8 +27,8 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:european-review-of-agricultural-economics"
+      "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:environmental-and-resource-economics"
     },
     {
       "category": "needs_investigation",
@@ -38,12 +43,17 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-business-and-economic-statistics"
+      "source": "priority-toc:journal:journal-of-law-economics-and-organization"
     },
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:journal-of-economic-growth"
+      "source": "priority-toc:journal:journal-of-population-economics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
     },
     {
       "category": "needs_investigation",
@@ -63,6 +73,11 @@
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:review-of-accounting-studies"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-economic-design"
     },
     {
@@ -77,7 +92,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "feeds=32/46; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
+      "sample_error": "feeds=31/45; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
       "source": "rss"
     },
     {
@@ -102,6 +117,21 @@
       "source": "American Economic Journal: Microeconomics",
       "status_category": null,
       "status_source": null,
+      "usable_paths": [
+        "aea-toc",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "american-economic-review",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
+      "source": "American Economic Review",
+      "status_category": "transient_network",
+      "status_source": "crossref",
       "usable_paths": [
         "aea-toc",
         "openalex-recall"
@@ -187,6 +217,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "international-economic-review",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "International Economic Review",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "crossref",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "international-journal-of-industrial-organization",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "International Journal of Industrial Organization",
@@ -217,6 +262,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-development-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Development Economics",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-economic-perspectives",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
       "source": "Journal of Economic Perspectives",
@@ -224,6 +284,21 @@
       "status_source": null,
       "usable_paths": [
         "aea-toc",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-finance",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Finance",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -262,12 +337,42 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "journal-of-political-economy",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Journal of Political Economy",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "journal-of-population-economics",
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Population Economics",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "journal-of-the-european-economic-association",
+      "sample_error": "HTTP_BLOCK",
+      "source": "Journal of the European Economic Association",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
         "openalex-recall"
       ]
     },
@@ -343,11 +448,26 @@
         "rss",
         "openalex-recall"
       ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "world-development",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "World Development",
+      "status_category": "transient_network",
+      "status_source": "crossref",
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 17
+    "degraded_source_failures": 20
   },
-  "total_degraded": 17
+  "total_degraded": 24
 }

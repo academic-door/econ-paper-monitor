@@ -2,6 +2,15 @@
   "runs": [
     {
       "daily_total": 1,
+      "enriched": 152,
+      "new": 0,
+      "pruned": 18,
+      "seen": 14553,
+      "suppressed": 0,
+      "updated_at": "2026-12-27T07:40:34+00:00"
+    },
+    {
+      "daily_total": 1,
       "enriched": 172,
       "new": 0,
       "pruned": 18,
@@ -170,15 +179,6 @@
       "seen": 14548,
       "suppressed": 0,
       "updated_at": "2026-12-26T12:27:45+00:00"
-    },
-    {
-      "daily_total": 5,
-      "enriched": 415,
-      "new": 8,
-      "pruned": 18,
-      "seen": 14552,
-      "suppressed": 0,
-      "updated_at": "2026-12-26T11:13:35+00:00"
     }
   ],
   "source_groups": {
@@ -262,7 +262,7 @@
       "ok": true,
       "retry_queue": [],
       "successful": 6,
-      "updated_at": "2026-12-27T06:14:58+00:00"
+      "updated_at": "2026-12-27T07:40:30+00:00"
     },
     "cnki-rss": {
       "count": 101,
@@ -495,7 +495,7 @@
       "ok": true,
       "partial_failures": 0,
       "roster_verification": "NOT_RECONCILED",
-      "updated_at": "2026-12-27T05:59:03+00:00"
+      "updated_at": "2026-12-27T07:23:16+00:00"
     },
     "ai-china-relevance": {
       "count": 0,
@@ -505,27 +505,27 @@
     },
     "china-relevance": {
       "count": 4348,
-      "message": "candidates=818 changed=1",
+      "message": "candidates=818 changed=23",
       "ok": true,
-      "updated_at": "2026-12-27T06:16:28+00:00"
+      "updated_at": "2026-12-27T07:41:59+00:00"
     },
     "clean-cn-noise": {
       "count": 0,
       "message": "daily_removed=0 seen_removed=0",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:05+00:00"
+      "updated_at": "2026-12-27T07:40:36+00:00"
     },
     "clean-rss-backfill": {
       "count": 0,
       "message": "date=2026-12-27 moved=0 suppressed=0 files=0",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:04+00:00"
+      "updated_at": "2026-12-27T07:40:36+00:00"
     },
     "cn-journals": {
       "count": 50,
       "message": "中国农村经济: 9; 世界经济: 7; 经济研究: 11; 管理世界: 5; 中国工业经济: 9; 数量经济技术经济研究: 9",
       "ok": true,
-      "updated_at": "2026-12-27T06:14:58+00:00"
+      "updated_at": "2026-12-27T07:40:30+00:00"
     },
     "cnki-rss": {
       "count": 101,
@@ -534,36 +534,93 @@
       "updated_at": "2026-12-27T04:10:36+00:00"
     },
     "crossref": {
-      "count": 152,
-      "failure_count": 0,
-      "failures": [],
+      "count": 104,
+      "failure_count": 7,
+      "failures": [
+        {
+          "attempts": 3,
+          "error": "TimeoutError: The read operation timed out",
+          "fallback": "preserve_seen_then_use_rss_priority_toc_openalex",
+          "journal": "Econometrica",
+          "journal_id": "econometrica",
+          "retryable": false
+        },
+        {
+          "attempts": 3,
+          "error": "TimeoutError: The read operation timed out",
+          "fallback": "preserve_seen_then_use_rss_priority_toc_openalex",
+          "journal": "American Economic Review",
+          "journal_id": "american-economic-review",
+          "retryable": false
+        },
+        {
+          "attempts": 3,
+          "error": "TimeoutError: The read operation timed out",
+          "fallback": "preserve_seen_then_use_rss_priority_toc_openalex",
+          "journal": "Journal of Political Economy",
+          "journal_id": "journal-of-political-economy",
+          "retryable": false
+        },
+        {
+          "attempts": 3,
+          "error": "TimeoutError: The read operation timed out",
+          "fallback": "preserve_seen_then_use_rss_priority_toc_openalex",
+          "journal": "Journal of the European Economic Association",
+          "journal_id": "journal-of-the-european-economic-association",
+          "retryable": false
+        },
+        {
+          "attempts": 3,
+          "error": "TimeoutError: The read operation timed out",
+          "fallback": "preserve_seen_then_use_rss_priority_toc_openalex",
+          "journal": "Journal of Finance",
+          "journal_id": "journal-of-finance",
+          "retryable": false
+        },
+        {
+          "attempts": 3,
+          "error": "TimeoutError: The read operation timed out",
+          "fallback": "preserve_seen_then_use_rss_priority_toc_openalex",
+          "journal": "Journal of Development Economics",
+          "journal_id": "journal-of-development-economics",
+          "retryable": false
+        },
+        {
+          "attempts": 3,
+          "error": "TimeoutError: The read operation timed out",
+          "fallback": "preserve_seen_then_use_rss_priority_toc_openalex",
+          "journal": "World Development",
+          "journal_id": "world-development",
+          "retryable": false
+        }
+      ],
       "fallback": "preserve_seen_then_use_rss_priority_toc_openalex",
-      "message": "Econometrica: 0; American Economic Review: 0; Review of Economic Studies: 5; Journal of Political Economy: 5; Quarterly Journal of Economics: 2; Economic Journal: 2; Journal of the European Economic Association: 7; European Economic Review: 18; Journal of Economic Behavior and Organization: 12; Journal of Public Economics: 13; Journal of International Economics: 6; Journal of Finance: 2; Journal of Financial Economics: 13; Review of Financial Studies: 2; Journal of Development Economics: 19; World Development: 15; The World Economy: 5; American Economic Journal: Applied Economics: 13; Journal of Monetary Economics: 13; American Economic Journal: Macroeconomics: 0",
-      "ok": true,
+      "message": "partial_success failures=7; Econometrica: error TimeoutError: The read operation timed out; American Economic Review: error TimeoutError: The read operation timed out; Review of Economic Studies: 5; Journal of Political Economy: error TimeoutError: The read operation timed out; Quarterly Journal of Economics: 2; Economic Journal: 2; Journal of the European Economic Association: error TimeoutError: The read operation timed out; European Economic Review: 18; Journal of Economic Behavior and Organization: 12; Journal of Public Economics: 13; Journal of International Economics: 6; Journal of Finance: error TimeoutError: The read operation timed out; Journal of Financial Economics: 13; Review of Financial Studies: 2; Journal of Development Economics: error TimeoutError: The read operation timed out; World Development: error TimeoutError: The read operation timed out; The World Economy: 5; American Economic Journal: Applied Economics: 13; Journal of Monetary Economics: 13; American Economic Journal: Macroeconomics: 0",
+      "ok": false,
       "rate_limited_count": 0,
       "retry_policy": {
         "attempts": 3,
         "honor_retry_after": true
       },
-      "updated_at": "2026-12-27T06:05:48+00:00"
+      "updated_at": "2026-12-27T07:31:30+00:00"
     },
     "dedupe": {
       "count": 0,
-      "message": "daily_total=1 seen=14553 enriched=172 suppressed=0 pruned=18 repaired_seen=0",
+      "message": "daily_total=1 seen=14553 enriched=152 suppressed=0 pruned=18 repaired_seen=0",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:02+00:00"
+      "updated_at": "2026-12-27T07:40:34+00:00"
     },
     "external-sentinel:alohomora": {
       "count": 41,
       "message": "alo=165 matched=124 in_monitor=0 china_like=1 old_backflow=0 local_only=80",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:42+00:00"
+      "updated_at": "2026-12-27T07:41:14+00:00"
     },
     "formal-journal-audit": {
       "count": 106,
       "message": "formal=106 raw_today=60 daily_today=1 missed=0",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:38+00:00"
+      "updated_at": "2026-12-27T07:41:09+00:00"
     },
     "historical-backfill-quarantine": {
       "count": 1,
@@ -578,10 +635,10 @@
       "updated_at": "2026-07-24T21:53:02+00:00"
     },
     "ingestion-audit": {
-      "count": 1920,
-      "message": "raw=1920 daily=1 new_today=0 missed=0 seen=1878 suppressed=42",
+      "count": 1787,
+      "message": "raw=1787 daily=1 new_today=0 missed=0 seen=1747 suppressed=40",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:36+00:00"
+      "updated_at": "2026-12-27T07:41:08+00:00"
     },
     "local-cnki-publish": {
       "count": 1,
@@ -599,13 +656,13 @@
       "count": 5,
       "message": "files=1",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:06+00:00"
+      "updated_at": "2026-12-27T07:40:38+00:00"
     },
     "normalize-records": {
       "count": 447,
       "message": "files=157 duplicates_removed=1 duplicate_files=1 seen_source_types=0 seen_abstracts=0 public_integrity_repairs=1",
       "ok": true,
-      "updated_at": "2026-12-27T06:16:11+00:00"
+      "updated_at": "2026-12-27T07:41:43+00:00"
     },
     "openalex-recall": {
       "count": 99,
@@ -712,15 +769,15 @@
         }
       },
       "recall_only": true,
-      "updated_at": "2026-12-27T06:14:02+00:00"
+      "updated_at": "2026-12-27T07:39:42+00:00"
     },
     "priority-toc": {
-      "count": 287,
+      "count": 250,
       "journals": {
         "applied-economics": {
-          "count": 40,
-          "fallback_count": 40,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -736,9 +793,9 @@
           "publisher_ok": true
         },
         "economic-journal": {
-          "count": 0,
-          "fallback_count": 0,
-          "ok": false,
+          "count": 11,
+          "fallback_count": 11,
+          "ok": true,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -754,18 +811,18 @@
           "publisher_ok": false
         },
         "environmental-and-resource-economics": {
-          "count": 10,
-          "fallback_count": 10,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "NETWORK_FAILURE"
           ],
           "publisher_ok": false
         },
         "european-review-of-agricultural-economics": {
-          "count": 0,
-          "fallback_count": 0,
-          "ok": false,
+          "count": 3,
+          "fallback_count": 3,
+          "ok": true,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -799,18 +856,18 @@
           "publisher_ok": false
         },
         "journal-of-business-and-economic-statistics": {
-          "count": 0,
-          "fallback_count": 0,
-          "ok": false,
+          "count": 33,
+          "fallback_count": 33,
+          "ok": true,
           "outcomes": [
             "HTTP_BLOCK"
           ],
           "publisher_ok": false
         },
         "journal-of-economic-growth": {
-          "count": 0,
-          "fallback_count": 0,
-          "ok": false,
+          "count": 2,
+          "fallback_count": 2,
+          "ok": true,
           "outcomes": [
             "NETWORK_FAILURE"
           ],
@@ -826,28 +883,28 @@
           "publisher_ok": true
         },
         "journal-of-human-resources": {
-          "count": 20,
-          "fallback_count": 0,
+          "count": 26,
+          "fallback_count": 6,
           "ok": true,
           "outcomes": [
             "SUCCESS",
-            "RATE_LIMITED"
+            "PARSER_FAILURE"
           ],
           "publisher_ok": true
         },
         "journal-of-law-economics-and-organization": {
-          "count": 3,
-          "fallback_count": 3,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "HTTP_BLOCK"
           ],
           "publisher_ok": false
         },
         "journal-of-population-economics": {
-          "count": 6,
-          "fallback_count": 6,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "NETWORK_FAILURE"
           ],
@@ -863,9 +920,9 @@
           "publisher_ok": false
         },
         "journal-of-the-association-of-environmental-and-resource-economists": {
-          "count": 4,
-          "fallback_count": 4,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -908,9 +965,9 @@
           "publisher_ok": false
         },
         "review-of-accounting-studies": {
-          "count": 9,
-          "fallback_count": 9,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "NETWORK_FAILURE"
           ],
@@ -926,8 +983,8 @@
           "publisher_ok": false
         },
         "review-of-economic-studies": {
-          "count": 40,
-          "fallback_count": 40,
+          "count": 20,
+          "fallback_count": 20,
           "ok": true,
           "outcomes": [
             "HTTP_BLOCK",
@@ -972,10 +1029,10 @@
           "publisher_ok": true
         }
       },
-      "message": "journal-of-population-economics/springer_online_first: NETWORK_FAILURE; crossref fallback 6; environmental-and-resource-economics/springer_online_first: NETWORK_FAILURE; crossref fallback 10; journal-of-risk-and-uncertainty/springer_online_first: NETWORK_FAILURE; crossref fallback 1; journal-of-human-resources/jhr_early_recent: 20; journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; journal-of-human-resources/jhr_current: RATE_LIMITED; crossref fallback RATE_LIMITED; review-of-accounting-studies/springer_online_first: NETWORK_FAILURE; crossref fallback 9; review-of-economic-studies/restud_official_accepted: NETWORK_FAILURE; crossref fallback 20; journal-of-the-european-economic-association: 0; international-journal-of-game-theory: 0; quarterly-journal-of-economics: 0; journal-of-business-and-economic-statistics: 0; public-choice: 0; social-choice-and-welfare: 0; journal-of-economic-growth: 0; review-of-economic-design: 0; economic-journal: 0; economic-theory: 0; european-review-of-agricultural-economics: 0; journal-of-agricultural-and-resource-economics: 0",
+      "message": "journal-of-human-resources/jhr_early_recent: 20; journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; review-of-economic-studies/restud_official_accepted: NETWORK_FAILURE; crossref fallback RATE_LIMITED; journal-of-risk-and-uncertainty/springer_online_first: NETWORK_FAILURE; crossref fallback 1; journal-of-human-resources/jhr_current: PARSER_FAILURE; journal-of-human-resources/jhr_current: crossref fallback 6; journal-of-population-economics: 0; applied-economics: 0; journal-of-the-association-of-environmental-and-resource-economists: 0; economic-theory: 0; international-journal-of-game-theory: 0; quarterly-journal-of-economics: 0; environmental-and-resource-economics: 0; journal-of-law-economics-and-organization: 0; journal-of-the-european-economic-association: 0; review-of-economic-design: 0; social-choice-and-welfare: 0; public-choice: 0; review-of-accounting-studies: 0; journal-of-agricultural-and-resource-economics: 0",
       "ok": true,
-      "partial_failures": 14,
-      "updated_at": "2026-12-27T05:59:52+00:00"
+      "partial_failures": 16,
+      "updated_at": "2026-12-27T07:24:09+00:00"
     },
     "priority-toc:jare": {
       "count": 0,
@@ -1014,12 +1071,12 @@
       "updated_at": "2026-12-27T04:36:42+00:00"
     },
     "priority-toc:journal:applied-economics": {
-      "count": 40,
+      "count": 0,
       "journals": {
         "applied-economics": {
-          "count": 40,
-          "fallback_count": 40,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -1027,9 +1084,9 @@
         }
       },
       "message": "HTTP_BLOCK",
-      "ok": true,
-      "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:14+00:00"
+      "ok": false,
+      "partial_failures": 1,
+      "updated_at": "2026-12-27T07:23:36+00:00"
     },
     "priority-toc:journal:econometrica": {
       "count": 40,
@@ -1047,15 +1104,15 @@
       "message": "SUCCESS",
       "ok": true,
       "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:05+00:00"
+      "updated_at": "2026-12-27T07:23:23+00:00"
     },
     "priority-toc:journal:economic-journal": {
-      "count": 0,
+      "count": 11,
       "journals": {
         "economic-journal": {
-          "count": 0,
-          "fallback_count": 0,
-          "ok": false,
+          "count": 11,
+          "fallback_count": 11,
+          "ok": true,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -1063,9 +1120,9 @@
         }
       },
       "message": "HTTP_BLOCK",
-      "ok": false,
-      "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:06+00:00"
+      "ok": true,
+      "partial_failures": 0,
+      "updated_at": "2026-12-27T07:23:36+00:00"
     },
     "priority-toc:journal:economic-theory": {
       "count": 0,
@@ -1083,15 +1140,15 @@
       "message": "NETWORK_FAILURE",
       "ok": false,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:14+00:00"
+      "updated_at": "2026-12-27T07:23:37+00:00"
     },
     "priority-toc:journal:environmental-and-resource-economics": {
-      "count": 10,
+      "count": 0,
       "journals": {
         "environmental-and-resource-economics": {
-          "count": 10,
-          "fallback_count": 10,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "NETWORK_FAILURE"
           ],
@@ -1099,17 +1156,17 @@
         }
       },
       "message": "NETWORK_FAILURE",
-      "ok": true,
-      "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:21+00:00"
+      "ok": false,
+      "partial_failures": 1,
+      "updated_at": "2026-12-27T07:23:47+00:00"
     },
     "priority-toc:journal:european-review-of-agricultural-economics": {
-      "count": 0,
+      "count": 3,
       "journals": {
         "european-review-of-agricultural-economics": {
-          "count": 0,
-          "fallback_count": 0,
-          "ok": false,
+          "count": 3,
+          "fallback_count": 3,
+          "ok": true,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -1117,9 +1174,9 @@
         }
       },
       "message": "HTTP_BLOCK",
-      "ok": false,
-      "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:10+00:00"
+      "ok": true,
+      "partial_failures": 0,
+      "updated_at": "2026-12-27T07:23:48+00:00"
     },
     "priority-toc:journal:international-journal-of-game-theory": {
       "count": 0,
@@ -1137,7 +1194,7 @@
       "message": "NETWORK_FAILURE",
       "ok": false,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:14+00:00"
+      "updated_at": "2026-12-27T07:23:37+00:00"
     },
     "priority-toc:journal:international-tax-and-public-finance": {
       "count": 10,
@@ -1155,7 +1212,7 @@
       "message": "NETWORK_FAILURE",
       "ok": true,
       "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:20+00:00"
+      "updated_at": "2026-12-27T07:23:43+00:00"
     },
     "priority-toc:journal:journal-of-agricultural-and-resource-economics": {
       "count": 0,
@@ -1173,15 +1230,15 @@
       "message": "CHALLENGE",
       "ok": false,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:26+00:00"
+      "updated_at": "2026-12-27T07:23:53+00:00"
     },
     "priority-toc:journal:journal-of-business-and-economic-statistics": {
-      "count": 0,
+      "count": 33,
       "journals": {
         "journal-of-business-and-economic-statistics": {
-          "count": 0,
-          "fallback_count": 0,
-          "ok": false,
+          "count": 33,
+          "fallback_count": 33,
+          "ok": true,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -1189,17 +1246,17 @@
         }
       },
       "message": "HTTP_BLOCK",
-      "ok": false,
-      "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:13+00:00"
+      "ok": true,
+      "partial_failures": 0,
+      "updated_at": "2026-12-27T07:23:47+00:00"
     },
     "priority-toc:journal:journal-of-economic-growth": {
-      "count": 0,
+      "count": 2,
       "journals": {
         "journal-of-economic-growth": {
-          "count": 0,
-          "fallback_count": 0,
-          "ok": false,
+          "count": 2,
+          "fallback_count": 2,
+          "ok": true,
           "outcomes": [
             "NETWORK_FAILURE"
           ],
@@ -1207,9 +1264,9 @@
         }
       },
       "message": "NETWORK_FAILURE",
-      "ok": false,
-      "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:18+00:00"
+      "ok": true,
+      "partial_failures": 0,
+      "updated_at": "2026-12-27T07:23:52+00:00"
     },
     "priority-toc:journal:journal-of-financial-and-quantitative-analysis": {
       "count": 14,
@@ -1227,34 +1284,34 @@
       "message": "SUCCESS",
       "ok": true,
       "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:09+00:00"
+      "updated_at": "2026-12-27T07:23:37+00:00"
     },
     "priority-toc:journal:journal-of-human-resources": {
-      "count": 20,
+      "count": 26,
       "journals": {
         "journal-of-human-resources": {
-          "count": 20,
-          "fallback_count": 0,
+          "count": 26,
+          "fallback_count": 6,
           "ok": true,
           "outcomes": [
             "SUCCESS",
-            "RATE_LIMITED"
+            "PARSER_FAILURE"
           ],
           "publisher_ok": true
         }
       },
-      "message": "SUCCESS, RATE_LIMITED",
+      "message": "SUCCESS, PARSER_FAILURE",
       "ok": true,
-      "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:26+00:00"
+      "partial_failures": 0,
+      "updated_at": "2026-12-27T07:24:09+00:00"
     },
     "priority-toc:journal:journal-of-law-economics-and-organization": {
-      "count": 3,
+      "count": 0,
       "journals": {
         "journal-of-law-economics-and-organization": {
-          "count": 3,
-          "fallback_count": 3,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -1262,17 +1319,17 @@
         }
       },
       "message": "HTTP_BLOCK",
-      "ok": true,
-      "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:15+00:00"
+      "ok": false,
+      "partial_failures": 1,
+      "updated_at": "2026-12-27T07:23:26+00:00"
     },
     "priority-toc:journal:journal-of-population-economics": {
-      "count": 6,
+      "count": 0,
       "journals": {
         "journal-of-population-economics": {
-          "count": 6,
-          "fallback_count": 6,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "NETWORK_FAILURE"
           ],
@@ -1280,9 +1337,9 @@
         }
       },
       "message": "NETWORK_FAILURE",
-      "ok": true,
-      "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:21+00:00"
+      "ok": false,
+      "partial_failures": 1,
+      "updated_at": "2026-12-27T07:23:47+00:00"
     },
     "priority-toc:journal:journal-of-risk-and-uncertainty": {
       "count": 1,
@@ -1300,15 +1357,15 @@
       "message": "NETWORK_FAILURE",
       "ok": true,
       "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:24+00:00"
+      "updated_at": "2026-12-27T07:24:00+00:00"
     },
     "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists": {
-      "count": 4,
+      "count": 0,
       "journals": {
         "journal-of-the-association-of-environmental-and-resource-economists": {
-          "count": 4,
-          "fallback_count": 4,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "HTTP_BLOCK"
           ],
@@ -1316,9 +1373,9 @@
         }
       },
       "message": "HTTP_BLOCK",
-      "ok": true,
-      "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:18+00:00"
+      "ok": false,
+      "partial_failures": 1,
+      "updated_at": "2026-12-27T07:23:37+00:00"
     },
     "priority-toc:journal:journal-of-the-european-economic-association": {
       "count": 0,
@@ -1336,7 +1393,7 @@
       "message": "HTTP_BLOCK",
       "ok": false,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:06+00:00"
+      "updated_at": "2026-12-27T07:23:26+00:00"
     },
     "priority-toc:journal:public-choice": {
       "count": 0,
@@ -1354,7 +1411,7 @@
       "message": "NETWORK_FAILURE",
       "ok": false,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:15+00:00"
+      "updated_at": "2026-12-27T07:23:37+00:00"
     },
     "priority-toc:journal:quantitative-economics": {
       "count": 20,
@@ -1372,7 +1429,7 @@
       "message": "SUCCESS",
       "ok": true,
       "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:05+00:00"
+      "updated_at": "2026-12-27T07:23:23+00:00"
     },
     "priority-toc:journal:quarterly-journal-of-economics": {
       "count": 0,
@@ -1390,15 +1447,15 @@
       "message": "HTTP_BLOCK",
       "ok": false,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:06+00:00"
+      "updated_at": "2026-12-27T07:23:23+00:00"
     },
     "priority-toc:journal:review-of-accounting-studies": {
-      "count": 9,
+      "count": 0,
       "journals": {
         "review-of-accounting-studies": {
-          "count": 9,
-          "fallback_count": 9,
-          "ok": true,
+          "count": 0,
+          "fallback_count": 0,
+          "ok": false,
           "outcomes": [
             "NETWORK_FAILURE"
           ],
@@ -1406,9 +1463,9 @@
         }
       },
       "message": "NETWORK_FAILURE",
-      "ok": true,
-      "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:30+00:00"
+      "ok": false,
+      "partial_failures": 1,
+      "updated_at": "2026-12-27T07:23:47+00:00"
     },
     "priority-toc:journal:review-of-economic-design": {
       "count": 0,
@@ -1426,14 +1483,14 @@
       "message": "NETWORK_FAILURE",
       "ok": false,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:18+00:00"
+      "updated_at": "2026-12-27T07:23:37+00:00"
     },
     "priority-toc:journal:review-of-economic-studies": {
-      "count": 40,
+      "count": 20,
       "journals": {
         "review-of-economic-studies": {
-          "count": 40,
-          "fallback_count": 40,
+          "count": 20,
+          "fallback_count": 20,
           "ok": true,
           "outcomes": [
             "HTTP_BLOCK",
@@ -1444,8 +1501,8 @@
       },
       "message": "HTTP_BLOCK, NETWORK_FAILURE",
       "ok": true,
-      "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:52+00:00"
+      "partial_failures": 1,
+      "updated_at": "2026-12-27T07:23:56+00:00"
     },
     "priority-toc:journal:review-of-economics-and-statistics": {
       "count": 30,
@@ -1463,7 +1520,7 @@
       "message": "HTTP_BLOCK",
       "ok": true,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:08+00:00"
+      "updated_at": "2026-12-27T07:23:36+00:00"
     },
     "priority-toc:journal:review-of-financial-studies": {
       "count": 14,
@@ -1481,7 +1538,7 @@
       "message": "HTTP_BLOCK",
       "ok": true,
       "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:13+00:00"
+      "updated_at": "2026-12-27T07:23:36+00:00"
     },
     "priority-toc:journal:social-choice-and-welfare": {
       "count": 0,
@@ -1499,7 +1556,7 @@
       "message": "NETWORK_FAILURE",
       "ok": false,
       "partial_failures": 1,
-      "updated_at": "2026-12-27T05:59:15+00:00"
+      "updated_at": "2026-12-27T07:23:37+00:00"
     },
     "priority-toc:journal:theoretical-economics": {
       "count": 26,
@@ -1517,7 +1574,7 @@
       "message": "SUCCESS",
       "ok": true,
       "partial_failures": 0,
-      "updated_at": "2026-12-27T05:59:05+00:00"
+      "updated_at": "2026-12-27T07:23:23+00:00"
     },
     "publisher-detail": {
       "attempted": 120,
@@ -1534,21 +1591,21 @@
     },
     "recent72-coverage-audit": {
       "count": 0,
-      "message": "dates=2026-12-27,2026-12-26,2026-12-25 raw=2054 daily=29 covered=12 seen=1988 missing=0",
+      "message": "dates=2026-12-27,2026-12-26,2026-12-25 raw=1921 daily=29 covered=9 seen=1860 missing=0",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:39+00:00"
+      "updated_at": "2026-12-27T07:41:10+00:00"
     },
     "remove-seen-backflow": {
       "count": 0,
       "message": "date=2026-12-27 kept=1 removed=0 restored=0 future=0",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:33+00:00"
+      "updated_at": "2026-12-27T07:41:04+00:00"
     },
     "rss": {
-      "count": 959,
-      "message": "feeds=32/46; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financial Studies: 2 via configured; Journal of Development Economics: 66 via official-generated; Economic Development and Cultural Change: 25 via configured; World Development: 37 via official-generated; The World Economy: 39 via official-generated; China Economic Review: 14 via configured; Journal of Urban Economics: 12 via official-generated; Journal of Monetary Economics: 41 via official-generated; Journal of Labor Economics: 15 via configured; Journal of Econometrics: 19 via official-generated; Journal of Environmental Economics and Management: 41 via official-generated; American Journal of Agricultural Economics: 65 via official-generated; Food Policy: 31 via official-generated; Land Economics: 48 via configured; Land Use Policy: 96 via official-generated; Environmental and Resource Economics: HTTPError: HTTP Error 503: Backend is unhealthy; Environmental and Resource Economics: 0 via configured",
+      "count": 911,
+      "message": "feeds=31/45; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financial Studies: 2 via configured; Journal of Development Economics: 66 via official-generated; Economic Development and Cultural Change: 25 via configured; World Development: 37 via official-generated; The World Economy: 39 via official-generated; China Economic Review: 14 via configured; Journal of Urban Economics: 12 via official-generated; Journal of Monetary Economics: 41 via official-generated; Journal of Labor Economics: 15 via configured; Journal of Econometrics: 19 via official-generated; Journal of Environmental Economics and Management: 41 via official-generated; American Journal of Agricultural Economics: 65 via official-generated; Food Policy: 31 via official-generated; Land Economics: 48 via configured; Land Use Policy: 96 via official-generated; Environmental and Resource Economics: HTTPError: HTTP Error 503: Backend is unhealthy; Environmental and Resource Economics: 0 via configured",
       "ok": false,
-      "updated_at": "2026-12-27T05:58:32+00:00"
+      "updated_at": "2026-12-27T07:22:56+00:00"
     },
     "sciencedirect-search": {
       "count": 46,
@@ -1558,15 +1615,15 @@
     },
     "sjjj-online-first": {
       "count": 6,
-      "message": "PUBLISHER_VISIBLE_ONLINE_FIRST_ONLY as_of=2026-12-27T06:14:27.696455+00:00 count=6 sha256=79cba40ee2fe23b340afc4eb26521aa58fec5f8621c68aaa0bce1be9688fe8dc; no universal completeness claim",
+      "message": "PUBLISHER_VISIBLE_ONLINE_FIRST_ONLY as_of=2026-12-27T07:40:10.176657+00:00 count=6 sha256=79cba40ee2fe23b340afc4eb26521aa58fec5f8621c68aaa0bce1be9688fe8dc; no universal completeness claim",
       "ok": true,
-      "updated_at": "2026-12-27T06:14:27+00:00"
+      "updated_at": "2026-12-27T07:40:10+00:00"
     },
     "source-health": {
       "count": 106,
-      "message": "healthy=79 degraded=17 stale=0 unavailable=0",
+      "message": "healthy=72 degraded=24 stale=0 unavailable=0",
       "ok": true,
-      "updated_at": "2026-12-27T06:15:39+00:00"
+      "updated_at": "2026-12-27T07:41:10+00:00"
     },
     "translation": {
       "count": 27,
@@ -1578,7 +1635,7 @@
       "count": 1,
       "message": "快速监测 finished",
       "ok": true,
-      "updated_at": "2026-12-27T06:16:36+00:00"
+      "updated_at": "2026-12-27T07:42:07+00:00"
     },
     "working-paper:bank-of-england-working-papers": {
       "count": 1,
@@ -1602,7 +1659,7 @@
       "count": 0,
       "message": "RuntimeError: CEPR current listing unavailable: https://cepr.org/publications/discussion-papers/search-discussion-papers: HTTPError; https://cepr.org/publications: HTTPError; https://cepr.org/publications/discussion-papers: HTTPError; https://cepr.org/publications/publication-series/discussion-papers: HTTPError",
       "ok": false,
-      "updated_at": "2026-12-27T06:14:57+00:00"
+      "updated_at": "2026-12-27T07:40:29+00:00"
     },
     "working-paper:cesifo-working-papers": {
       "count": 30,
@@ -1626,19 +1683,19 @@
       "count": 12,
       "message": "html",
       "ok": true,
-      "updated_at": "2026-12-27T06:14:57+00:00"
+      "updated_at": "2026-12-27T07:40:29+00:00"
     },
     "working-paper:iza": {
       "count": 12,
       "message": "html",
       "ok": true,
-      "updated_at": "2026-12-27T06:14:49+00:00"
+      "updated_at": "2026-12-27T07:40:25+00:00"
     },
     "working-paper:nber": {
       "count": 12,
       "message": "specialized-api",
       "ok": true,
-      "updated_at": "2026-12-27T06:14:41+00:00"
+      "updated_at": "2026-12-27T07:40:20+00:00"
     },
     "working-paper:oecd-working-papers": {
       "count": 1,
@@ -1686,20 +1743,29 @@
       "count": 12,
       "message": "specialized-api",
       "ok": true,
-      "updated_at": "2026-12-27T06:14:54+00:00"
+      "updated_at": "2026-12-27T07:40:28+00:00"
     },
     "working-papers": {
       "count": 48,
       "message": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavailable: https://cepr.org/publications/discussion-papers/search-discussion-papers: HTTPError; https://cepr.org/publications: HTTPError; https://cepr.org/publications/discussion-papers: HTTPError; https://cepr.org/publications/publication-series/discussion-papers: HTTPError",
       "ok": false,
-      "updated_at": "2026-12-27T06:14:57+00:00"
+      "updated_at": "2026-12-27T07:40:29+00:00"
     }
   },
   "workflow": {
     "date": "2026-12-27",
     "event": "workflow_dispatch",
-    "finished_at": "2026-12-27T06:16:36+00:00",
+    "finished_at": "2026-12-27T07:42:07+00:00",
     "history": [
+      {
+        "event": "workflow_dispatch",
+        "finished_at": "2026-12-27T07:42:07+00:00",
+        "mode": "light",
+        "mode_label": "快速监测",
+        "run_id": "52072729271",
+        "run_url": "https://github.com/academic-door/econ-paper-monitor/actions/runs/52072729271",
+        "schedule": ""
+      },
       {
         "event": "workflow_dispatch",
         "finished_at": "2026-12-27T06:16:36+00:00",
@@ -1960,24 +2026,15 @@
         "run_id": "51881758256",
         "run_url": "https://github.com/academic-door/econ-paper-monitor/actions/runs/51881758256",
         "schedule": "0 22 * * *"
-      },
-      {
-        "event": "workflow_dispatch",
-        "finished_at": "2026-12-26T01:25:36+00:00",
-        "mode": "light",
-        "mode_label": "快速监测",
-        "run_id": "51875007325",
-        "run_url": "https://github.com/academic-door/econ-paper-monitor/actions/runs/51875007325",
-        "schedule": ""
       }
     ],
     "last_full_finished_at": "2026-12-27T05:23:39+00:00",
-    "last_light_finished_at": "2026-12-27T06:16:36+00:00",
+    "last_light_finished_at": "2026-12-27T07:42:07+00:00",
     "mode": "light",
     "mode_label": "快速监测",
-    "run_id": "52065065935",
-    "run_url": "https://github.com/academic-door/econ-paper-monitor/actions/runs/52065065935",
+    "run_id": "52072729271",
+    "run_url": "https://github.com/academic-door/econ-paper-monitor/actions/runs/52072729271",
     "schedule": "",
-    "updated_at": "2026-12-27T06:16:36+00:00"
+    "updated_at": "2026-12-27T07:42:07+00:00"
   }
 }
