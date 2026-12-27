@@ -2,12 +2,12 @@
   "categories": {
     "needs_investigation": 4
   },
-  "checked_at": "2026-12-28T06:29:23.508514+08:00",
+  "checked_at": "2026-12-28T07:14:25.735224+08:00",
   "source_health_degraded_count": 4,
   "source_status_failures": [
     {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=4; Journal of Finance: error TimeoutError: The read operation timed out; Journal of Financial Economics: 9; Review of Financial Studies: error TimeoutError: The read operation",
+      "category": "needs_investigation",
+      "sample_error": "partial_success failures=2; Agricultural Economics: 12; Journal of the Association of Environmental and Resource Economists: 14; Land Economics: 6; Land Use Policy: 43; European Review of Agricultural",
       "source": "crossref"
     },
     {
@@ -108,6 +108,11 @@
     {
       "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
+      "source": "priority-toc:journal:review-of-accounting-studies"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:review-of-economic-design"
     },
     {
@@ -126,8 +131,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "rate_limited",
-      "sample_error": "feeds=32/46; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financial Studies: 2 via configured; Journal of Development Economics: ",
+      "category": "page_structure_change",
+      "sample_error": "feeds=76/120; Canadian Journal of Agricultural Economics: 9 via official-generated; Australian Journal of Agricultural and Resource Economics: 70 via official-generated; Applied Economic Perspectives ",
       "source": "rss"
     },
     {
@@ -137,7 +142,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -151,7 +156,7 @@
       "sample_error": "NETWORK_FAILURE",
       "source": "Journal of Agricultural and Resource Economics",
       "status_category": "needs_investigation",
-      "status_source": "priority-toc:jare",
+      "status_source": "crossref",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -162,11 +167,26 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-finance",
+      "journal_id": "journal-of-comparative-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Finance",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "source": "Journal of Comparative Economics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "rss",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
+      "journal_id": "labour-economics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "source": "Labour Economics",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -180,32 +200,17 @@
       "journal_id": "land-economics",
       "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
       "source": "Land Economics",
-      "status_category": "rate_limited",
+      "status_category": "needs_investigation",
       "status_source": "crossref",
       "usable_paths": [
         "crossref",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "review-of-financial-studies",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Review of Financial Studies",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     }
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 27
+    "degraded_source_failures": 28
   },
   "total_degraded": 4
 }
