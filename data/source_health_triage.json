@@ -1,12 +1,12 @@
 {
   "categories": {
-    "needs_investigation": 7
+    "needs_investigation": 5
   },
-  "checked_at": "2026-12-28T02:55:31.087036+08:00",
-  "source_health_degraded_count": 7,
+  "checked_at": "2026-12-28T04:00:43.527066+08:00",
+  "source_health_degraded_count": 5,
   "source_status_failures": [
     {
-      "category": "needs_investigation",
+      "category": "rate_limited",
       "sample_error": "partial_success failures=3; Journal of Finance: 2; Journal of Financial Economics: 9; Review of Financial Studies: 2; Journal of Development Economics: 15; Economic Development and Cultural Change: 0;",
       "source": "crossref"
     },
@@ -62,8 +62,8 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "NETWORK_FAILURE",
-      "source": "priority-toc:journal:journal-of-economic-growth"
+      "sample_error": "RATE_LIMITED",
+      "source": "priority-toc:journal:journal-of-human-resources"
     },
     {
       "category": "needs_investigation",
@@ -126,8 +126,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "feeds=33/46; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financia",
+      "category": "rate_limited",
+      "sample_error": "feeds=32/46; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financial Studies: 2 via configured; Journal of Development Economics: ",
       "source": "rss"
     },
     {
@@ -150,7 +150,7 @@
       "journal_id": "applied-economics",
       "sample_error": "HTTP_BLOCK",
       "source": "Applied Economics",
-      "status_category": "needs_investigation",
+      "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
         "rss",
@@ -167,21 +167,6 @@
       "source": "Economic History Review",
       "status_category": null,
       "status_source": null,
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "economic-journal",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Economic Journal",
-      "status_category": "needs_investigation",
-      "status_source": "crossref",
       "usable_paths": [
         "rss",
         "openalex-recall"
@@ -222,28 +207,13 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-of-economic-behavior-and-organization",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Economic Behavior and Organization",
-      "status_category": null,
-      "status_source": null,
+      "journal_id": "land-economics",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=crossref,openalex-recall",
+      "source": "Land Economics",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
       "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "rand-journal-of-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "RAND Journal of Economics",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "rss",
+        "crossref",
         "openalex-recall"
       ]
     }
@@ -252,5 +222,5 @@
     "aligned": true,
     "degraded_source_failures": 27
   },
-  "total_degraded": 7
+  "total_degraded": 5
 }
