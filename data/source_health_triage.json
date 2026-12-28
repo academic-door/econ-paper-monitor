@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 44
+    "needs_investigation": 42
   },
-  "checked_at": "2026-12-28T15:37:56.484779+08:00",
-  "source_health_degraded_count": 44,
+  "checked_at": "2026-12-28T16:45:40.804837+08:00",
+  "source_health_degraded_count": 42,
   "source_status_failures": [
     {
       "category": "transient_network",
-      "sample_error": "partial_success failures=47; Journal of Finance: error TimeoutError: The read operation timed out; Journal of Financial Economics: error TimeoutError: The read operation timed out; Review of Financial",
+      "sample_error": "partial_success failures=45; Journal of Finance: error TimeoutError: The read operation timed out; Journal of Financial Economics: error TimeoutError: The read operation timed out; Review of Financial",
       "source": "crossref"
     },
     {
@@ -118,6 +118,11 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:review-of-economics-and-statistics"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:review-of-financial-studies"
     },
     {
@@ -131,8 +136,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "rate_limited",
-      "sample_error": "feeds=31/42; Journal of Finance: 40 via official-generated; Journal of Financial Economics: 15 via official-generated; Review of Financial Studies: 2 via configured; Journal of Development Economics: ",
+      "category": "permanently_unavailable",
+      "sample_error": "feeds=30/43; Journal of Financial Economics: 15 via official-generated; Review of Financial Studies: 2 via configured; Journal of Development Economics: 68 via official-generated; Economic Development",
       "source": "rss"
     },
     {
@@ -197,21 +202,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "american-economic-journal-microeconomics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
-      "source": "American Economic Journal: Microeconomics",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "aea-toc",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "american-economic-review",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
       "source": "American Economic Review",
@@ -243,12 +233,11 @@
         "needs_investigation": 1
       },
       "journal_id": "american-journal-of-agricultural-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=openalex-recall",
       "source": "American Journal of Agricultural Economics",
       "status_category": "transient_network",
       "status_source": "crossref",
       "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     },
@@ -264,21 +253,6 @@
       "status_source": "crossref",
       "usable_paths": [
         "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "econometrica",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=priority-toc,openalex-recall",
-      "source": "Econometrica",
-      "status_category": null,
-      "status_source": null,
-      "usable_paths": [
-        "priority-toc",
         "openalex-recall"
       ]
     },
@@ -720,12 +694,11 @@
         "needs_investigation": 1
       },
       "journal_id": "rand-journal-of-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=openalex-recall",
       "source": "RAND Journal of Economics",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     },
@@ -735,7 +708,7 @@
         "needs_investigation": 1
       },
       "journal_id": "review-of-economic-studies",
-      "sample_error": "HTTP_BLOCK, PARSER_FAILURE",
+      "sample_error": "HTTP_BLOCK, NETWORK_FAILURE",
       "source": "Review of Economic Studies",
       "status_category": null,
       "status_source": null,
@@ -806,7 +779,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 28
+    "degraded_source_failures": 29
   },
-  "total_degraded": 44
+  "total_degraded": 42
 }

@@ -12,15 +12,15 @@
     "recent72_missing": 0,
     "seen": 14596,
     "source_crossref_only": 0,
-    "source_degraded": 44,
-    "source_healthy": 51,
+    "source_degraded": 42,
+    "source_healthy": 53,
     "today": 22
   },
   "date": "2026-12-28",
   "failures": [],
-  "generated_at": "2026-12-28T07:39:16+00:00",
+  "generated_at": "2026-12-28T08:46:36+00:00",
   "local_cnki": {
-    "age_hours": 27.44,
+    "age_hours": 28.56,
     "count": 101,
     "fresh": true,
     "freshness_code": "fresh",
@@ -44,7 +44,7 @@
     }
   },
   "source_health": {
-    "checked_at": "2026-12-28T07:37:56+00:00",
+    "checked_at": "2026-12-28T08:45:40+00:00",
     "coverage_debt": {
       "crossref_only": [],
       "crossref_plus_supplemental": [
@@ -65,6 +65,15 @@
           "publisher": "Springer-Verlag",
           "usable_paths": [
             "crossref",
+            "openalex-recall"
+          ]
+        },
+        {
+          "journal": "RAND Journal of Economics",
+          "journal_id": "rand-journal-of-economics",
+          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
+          "publisher": "Wiley (Blackwell Publishing)",
+          "usable_paths": [
             "openalex-recall"
           ]
         },
@@ -138,6 +147,15 @@
           ]
         },
         {
+          "journal": "American Journal of Agricultural Economics",
+          "journal_id": "american-journal-of-agricultural-economics",
+          "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
+          "publisher": "Wiley (Blackwell Publishing)",
+          "usable_paths": [
+            "openalex-recall"
+          ]
+        },
+        {
           "journal": "Journal of the Association of Environmental and Resource Economists",
           "journal_id": "journal-of-the-association-of-environmental-and-resource-economists",
           "next_action": "replace or complement the recall source with an official RSS, TOC, advance, or latest-article source",
@@ -206,15 +224,6 @@
         }
       ],
       "single_path_degraded": [
-        {
-          "journal": "Econometrica",
-          "journal_id": "econometrica",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "priority-toc",
-            "openalex-recall"
-          ]
-        },
         {
           "journal": "American Economic Review",
           "journal_id": "american-economic-review",
@@ -319,16 +328,6 @@
           "journal_id": "rand-journal-of-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
-            "rss",
-            "openalex-recall"
-          ]
-        },
-        {
-          "journal": "American Economic Journal: Microeconomics",
-          "journal_id": "american-economic-journal-microeconomics",
-          "next_action": "add or verify an independent fallback path",
-          "usable_paths": [
-            "aea-toc",
             "openalex-recall"
           ]
         },
@@ -534,7 +533,6 @@
           "journal_id": "american-journal-of-agricultural-economics",
           "next_action": "add or verify an independent fallback path",
           "usable_paths": [
-            "rss",
             "openalex-recall"
           ]
         },
@@ -604,7 +602,7 @@
   "warnings": [
     {
       "code": "formal_sources_crossref_plus_recall",
-      "count": 16
+      "count": 18
     }
   ]
 }
