@@ -1,13 +1,13 @@
 {
   "categories": {
-    "needs_investigation": 42
+    "needs_investigation": 40
   },
-  "checked_at": "2026-12-28T16:45:40.804837+08:00",
-  "source_health_degraded_count": 42,
+  "checked_at": "2026-12-28T17:59:19.845890+08:00",
+  "source_health_degraded_count": 40,
   "source_status_failures": [
     {
       "category": "transient_network",
-      "sample_error": "partial_success failures=45; Journal of Finance: error TimeoutError: The read operation timed out; Journal of Financial Economics: error TimeoutError: The read operation timed out; Review of Financial",
+      "sample_error": "partial_success failures=40; Journal of Finance: error TimeoutError: The read operation timed out; Journal of Financial Economics: error TimeoutError: The read operation timed out; Review of Financial",
       "source": "crossref"
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-economics-and-statistics"
+      "sample_error": "HTTP_BLOCK, NETWORK_FAILURE",
+      "source": "priority-toc:journal:review-of-economic-studies"
     },
     {
       "category": "needs_investigation",
@@ -137,7 +137,7 @@
     },
     {
       "category": "permanently_unavailable",
-      "sample_error": "feeds=30/43; Journal of Financial Economics: 15 via official-generated; Review of Financial Studies: 2 via configured; Journal of Development Economics: 68 via official-generated; Economic Development",
+      "sample_error": "feeds=28/40; Journal of Financial Economics: 15 via official-generated; Review of Financial Studies: 2 via configured; Journal of Development Economics: 68 via official-generated; Economic Development",
       "source": "rss"
     },
     {
@@ -202,6 +202,21 @@
       "category_counts": {
         "needs_investigation": 1
       },
+      "journal_id": "american-economic-journal-microeconomics",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
+      "source": "American Economic Journal: Microeconomics",
+      "status_category": null,
+      "status_source": null,
+      "usable_paths": [
+        "aea-toc",
+        "openalex-recall"
+      ]
+    },
+    {
+      "category": "needs_investigation",
+      "category_counts": {
+        "needs_investigation": 1
+      },
       "journal_id": "american-economic-review",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=aea-toc,openalex-recall",
       "source": "American Economic Review",
@@ -246,13 +261,13 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "china-economic-review",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "China Economic Review",
-      "status_category": "transient_network",
-      "status_source": "crossref",
+      "journal_id": "econometrica",
+      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=priority-toc,openalex-recall",
+      "source": "Econometrica",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
-        "rss",
+        "priority-toc",
         "openalex-recall"
       ]
     },
@@ -351,12 +366,11 @@
         "needs_investigation": 1
       },
       "journal_id": "international-economic-review",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
+      "sample_error": "degraded coverage=supplemental level=degraded usable=openalex-recall",
       "source": "International Economic Review",
       "status_category": null,
       "status_source": null,
       "usable_paths": [
-        "rss",
         "openalex-recall"
       ]
     },
@@ -383,21 +397,6 @@
       "journal_id": "journal-of-development-economics",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
       "source": "Journal of Development Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "journal-of-econometrics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=rss,openalex-recall",
-      "source": "Journal of Econometrics",
       "status_category": "transient_network",
       "status_source": "crossref",
       "usable_paths": [
@@ -663,21 +662,6 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "quantitative-economics",
-      "sample_error": "degraded coverage=official_or_specialized level=degraded usable=priority-toc,openalex-recall",
-      "source": "Quantitative Economics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
-        "priority-toc",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
       "journal_id": "quarterly-journal-of-economics",
       "sample_error": "HTTP_BLOCK",
       "source": "Quarterly Journal of Economics",
@@ -714,20 +698,6 @@
       "status_source": null,
       "usable_paths": [
         "rss",
-        "openalex-recall"
-      ]
-    },
-    {
-      "category": "needs_investigation",
-      "category_counts": {
-        "needs_investigation": 1
-      },
-      "journal_id": "review-of-economics-and-statistics",
-      "sample_error": "HTTP_BLOCK",
-      "source": "Review of Economics and Statistics",
-      "status_category": "transient_network",
-      "status_source": "crossref",
-      "usable_paths": [
         "openalex-recall"
       ]
     },
@@ -781,5 +751,5 @@
     "aligned": true,
     "degraded_source_failures": 29
   },
-  "total_degraded": 42
+  "total_degraded": 40
 }
