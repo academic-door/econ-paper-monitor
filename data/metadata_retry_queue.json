@@ -8,14 +8,39 @@
   "historical_backfill_candidates": 0,
   "note": "Retry queue only. Missing fields remain unmodified until an authoritative source supplies evidence. Confidently expected content-type gaps do not consume retry reasons, but remain transparent on records that are queued for another actionable reason.",
   "reason_counts": {
-    "missing_abstract": 62,
-    "missing_authors": 14,
+    "missing_abstract": 63,
+    "missing_authors": 15,
     "weak_date_evidence": 488
   },
   "recent_candidates": 500,
-  "recent_candidates_before_limit": 577,
+  "recent_candidates_before_limit": 578,
   "recent_window_start": "2026-11-30",
   "records": [
+    {
+      "date_confidence": "F",
+      "doi": "10.1257/mac.20240047",
+      "first_seen": "2026-12-29T13:27:14+00:00",
+      "historical_backfill": false,
+      "identity": "doi:10.1257/mac.20240047",
+      "journal": "American Economic Journal: Macroeconomics",
+      "official_date": null,
+      "priority": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        "missing_abstract",
+        "missing_authors",
+        "weak_date_evidence"
+      ],
+      "recency_basis": "first_seen",
+      "source_id": null,
+      "source_type": null,
+      "title": "A Learning Model of Financial Instability",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20240047"
+    },
     {
       "date_confidence": "F",
       "doi": null,
@@ -11571,32 +11596,9 @@
       "source_type": "journal",
       "title": "Corporate bond flipping",
       "url": "https://www.sciencedirect.com/science/article/pii/S0304405X26001856?dgcid=api_sd_search-api-endpoint"
-    },
-    {
-      "date_confidence": "C",
-      "doi": "10.1016/j.landusepol.2026.108445",
-      "first_seen": "2026-12-02T12:39:41+00:00",
-      "historical_backfill": false,
-      "identity": "doi:10.1016/j.landusepol.2026.108445",
-      "journal": "Land Use Policy",
-      "official_date": "2026-12-02",
-      "priority": [
-        0,
-        1,
-        1,
-        27
-      ],
-      "reasons": [
-        "weak_date_evidence"
-      ],
-      "recency_basis": "official_date",
-      "source_id": null,
-      "source_type": "journal",
-      "title": "Coding governance: How institutional fragmentation creates self-reinforcing failure in urban blue-green infrastructure",
-      "url": "https://doi.org/10.1016/j.landusepol.2026.108445"
     }
   ],
   "total_candidates": 500,
-  "total_candidates_before_limit": 6152,
+  "total_candidates_before_limit": 6153,
   "truncated": true
 }
