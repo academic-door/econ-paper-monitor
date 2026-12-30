@@ -2,28 +2,23 @@
   "categories": {
     "needs_investigation": 2
   },
-  "checked_at": "2026-12-31T04:38:43.105400+08:00",
+  "checked_at": "2026-12-31T06:24:19.750149+08:00",
   "source_health_degraded_count": 2,
   "source_status_failures": [
     {
       "category": "rate_limited",
-      "sample_error": "partial_success failures=1; Journal of Finance: 2; Journal of Financial Economics: 8; Review of Financial Studies: 1; Journal of Development Economics: 11; Economic Development and Cultural Change: 0;",
+      "sample_error": "partial_success failures=1; Agricultural Economics: 13; Journal of the Association of Environmental and Resource Economists: 14; Land Economics: 6; Land Use Policy: 41; European Review of Agricultural",
       "source": "crossref"
     },
     {
       "category": "needs_investigation",
-      "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: NETWORK_FAILURE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
+      "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
       "source": "priority-toc:jare"
     },
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:applied-economics"
-    },
-    {
-      "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:economic-journal"
     },
     {
       "category": "needs_investigation",
@@ -77,11 +72,6 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:journal-of-the-european-economic-association"
-    },
-    {
-      "category": "needs_investigation",
       "sample_error": "NETWORK_FAILURE",
       "source": "priority-toc:journal:public-choice"
     },
@@ -116,8 +106,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "needs_investigation",
-      "sample_error": "feeds=34/46; Journal of Economic History: 11 via configured; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economic",
+      "category": "page_structure_change",
+      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 9 via official-generated; Australian Journal of Agricultural and Resource Economics: 70 via official-generated; Applied Economic Perspectives ",
       "source": "rss"
     },
     {
@@ -127,7 +117,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
+      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
       "source": "working-papers"
     }
   ],
@@ -138,10 +128,10 @@
         "needs_investigation": 1
       },
       "journal_id": "journal-of-agricultural-and-resource-economics",
-      "sample_error": "NETWORK_FAILURE",
+      "sample_error": "CHALLENGE",
       "source": "Journal of Agricultural and Resource Economics",
-      "status_category": "needs_investigation",
-      "status_source": "priority-toc:jare",
+      "status_category": "rate_limited",
+      "status_source": "crossref",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -152,9 +142,9 @@
       "category_counts": {
         "needs_investigation": 1
       },
-      "journal_id": "journal-ba9f46c919",
+      "journal_id": "journal-679eaa2a0c",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
-      "source": "经济研究",
+      "source": "世界经济",
       "status_category": "rate_limited",
       "status_source": "crossref",
       "usable_paths": [
@@ -165,7 +155,7 @@
   ],
   "status_json": {
     "aligned": true,
-    "degraded_source_failures": 25
+    "degraded_source_failures": 23
   },
   "total_degraded": 2
 }
