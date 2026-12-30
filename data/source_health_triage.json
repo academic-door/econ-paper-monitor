@@ -2,14 +2,9 @@
   "categories": {
     "needs_investigation": 2
   },
-  "checked_at": "2026-12-30T11:21:00.367195+08:00",
+  "checked_at": "2026-12-30T12:05:19.454370+08:00",
   "source_health_degraded_count": 2,
   "source_status_failures": [
-    {
-      "category": "rate_limited",
-      "sample_error": "partial_success failures=1; Agricultural Economics: 13; Journal of the Association of Environmental and Resource Economists: 14; Land Economics: 6; Land Use Policy: 42; European Review of Agricultural",
-      "source": "crossref"
-    },
     {
       "category": "needs_investigation",
       "sample_error": "journal-of-agricultural-and-resource-economics/jare_rest: CHALLENGE; crossref fallback 0; journal-of-agricultural-and-resource-economics: 0",
@@ -83,6 +78,11 @@
     {
       "category": "needs_investigation",
       "sample_error": "HTTP_BLOCK",
+      "source": "priority-toc:journal:journal-of-the-association-of-environmental-and-resource-economists"
+    },
+    {
+      "category": "needs_investigation",
+      "sample_error": "HTTP_BLOCK",
       "source": "priority-toc:journal:journal-of-the-european-economic-association"
     },
     {
@@ -107,8 +107,8 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "HTTP_BLOCK",
-      "source": "priority-toc:journal:review-of-financial-studies"
+      "sample_error": "HTTP_BLOCK, RATE_LIMITED",
+      "source": "priority-toc:journal:review-of-economic-studies"
     },
     {
       "category": "needs_investigation",
@@ -121,8 +121,8 @@
       "source": "publisher-detail"
     },
     {
-      "category": "page_structure_change",
-      "sample_error": "feeds=88/123; Canadian Journal of Agricultural Economics: 9 via official-generated; Australian Journal of Agricultural and Resource Economics: 70 via official-generated; Applied Economic Perspectives ",
+      "category": "needs_investigation",
+      "sample_error": "feeds=34/46; Journal of Economic History: 11 via configured; Journal of International Economics: 44 via official-generated; Journal of Finance: 40 via official-generated; Journal of Financial Economic",
       "source": "rss"
     },
     {
@@ -132,7 +132,7 @@
     },
     {
       "category": "needs_investigation",
-      "sample_error": "partial_success failures=1; nber: 30 via specialized-api; iza: 20 via html; world-bank-prwp: 30 via specialized-api; imf-working-papers: 30 via html; repec-nep-cna: 0 via html; repec-nep-dev: 0 via ht",
+      "sample_error": "partial_success failures=1; nber: 12 via specialized-api; iza: 12 via html; world-bank-prwp: 12 via specialized-api; imf-working-papers: 12 via html; cepr-dp: RuntimeError: CEPR current listing unavai",
       "source": "working-papers"
     }
   ],
@@ -145,8 +145,8 @@
       "journal_id": "journal-of-agricultural-and-resource-economics",
       "sample_error": "CHALLENGE",
       "source": "Journal of Agricultural and Resource Economics",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": "needs_investigation",
+      "status_source": "priority-toc:jare",
       "usable_paths": [
         "crossref",
         "openalex-recall"
@@ -160,8 +160,8 @@
       "journal_id": "journal-ba9f46c919",
       "sample_error": "degraded coverage=official_or_specialized level=degraded usable=cn-journals,openalex-recall",
       "source": "经济研究",
-      "status_category": "rate_limited",
-      "status_source": "crossref",
+      "status_category": null,
+      "status_source": null,
       "usable_paths": [
         "cn-journals",
         "openalex-recall"
